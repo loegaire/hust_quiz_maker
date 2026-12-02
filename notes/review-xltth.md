@@ -115,3 +115,45 @@ vì sẽ là hình không có trong nguồn.
 này: khối lượng lớn (ước tính hàng trăm câu), phải đọc từng ảnh, và phần đã khảo sát
 (tr. 3 và tr. 10 của `20231`) cho thấy có lẫn cả câu Chương 1 và câu bộ lọc số. Nếu muốn phủ
 hết, nên làm thành pack riêng và vẫn sẽ vướng cùng vấn đề thiếu khoá đáp án.
+
+---
+
+# Pack 2 — `xlth_trac_nghiem_cuoi_ki_20231.json` (11 câu)
+
+Nguồn: `Xử lý tín hiệu - cuối kì 20231.pdf` (FinalExam-2023.1, 60 câu, 3 câu/trang).
+Đề **không có khoá đáp án** và **không có lựa chọn nào được chọn** trong các ảnh chụp sạch
+(khác với file quá trình: không có cả nút radio xanh). Toàn bộ 11 đáp án được giải độc lập.
+
+## Đã làm
+
+- Đọc trang 1–10 (tương ứng câu 1–30/60) ở 100 dpi, transcribe nguyên văn.
+- Thu được 11 câu **mới** trong phạm vi Bài 1–16 (không trùng pack 1):
+  `#cfdc1e`, `#8806d2`, `#f08e5a`, `#92093c`, `#d44a7a`, `#48bcb3`, `#d90b25`, `#ffc532`,
+  `#3e261a`, `#d0c504`, `#779`.
+
+## Loại ở 10 trang đã đọc
+
+- Ngoài phạm vi (Chương 3 – bộ lọc số, Bài 17+): `#72f6ec`, `#ba2ff5` (bộ lọc tương tự),
+  `#1d7e41`, `#452558`, `#2da713`, `#c8ab91`, `#9b82bd`, `#7d496e`, `#ee7dbd`, `##7b02d5`, `#678fb4`.
+- Trùng pack 1: `#dfab72` (≈ DFT đối xứng), `#4af629` (≈ q029), `#b16e07` (≈ q010),
+  `#19da9c` (≈ q014), `#8e68a6` (≈ q008), `#34e7ae` (≈ q001), `#d6128e` (≈ q025).
+- Đề khiếm khuyết: `#09ab9d` (`(3/2)^n u(n)`: hai phương án A và D là cùng một biểu thức
+  $1/(1-1.5z^{-1})=z/(z-1.5)$ ⇒ 2 đáp án đúng), `#2ae1d2` (DFT của `{0,1,2,3}`: các phương án in
+  trùng nhau, không phân biệt được), `#016f22` (công suất trung bình: ảnh chụp cắt mất phương án
+  cuối), `#412fc` (sơ đồ khối bị cắt mất phần trên nên không đọc được hệ số).
+
+## Chưa làm (cần một phiên riêng)
+
+- Trang 11–20 = câu 31–60 của đề sạch.
+- Trang 21–68 = **ảnh chụp lại màn hình bằng điện thoại** (lóa, nghiêng, có dấu X vẽ tay của sinh
+  viên trên màn hình). Các trang này chứa mã câu khác với 20 trang đầu (ví dụ `#7d496e`,
+  `#9b82bd`, `#a3020f`, `#592093`) nên là một lượt/đề khác, chưa được transcribe.
+
+# Pack `xlth_trac_nghiem_cuoi_ki_20241` — KHÔNG tạo
+
+Đã khảo sát trang 1–11 của `Xử lý tín hiệu - cuối kì 20241.pdf` (26 trang): **toàn bộ là câu trùng
+với pack 1** (cùng một ngân hàng 45 câu, chỉ đổi mã và đảo thứ tự phương án), ví dụ
+`#fc5330`≈`#6cc6a1`, `#16f97e`≈`#7e79ae`, `#22ef99`≈`#2ef990`, `#08ae5b`≈`#5e08ae`,
+`#c968fd`≈`#aed4df` (câu đã loại), `#fa5569`≈`#adcbfa`, `#45e107`≈`#ea11ce`, `#77747c`≈`#7ca8e8`.
+Trang 12–26 chưa khảo sát. Vì vậy không tạo pack riêng cho file này; nếu cần thì nên
+gộp phần còn lại sau khi khảo sát hết.
