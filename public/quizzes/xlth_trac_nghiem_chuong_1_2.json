@@ -1,0 +1,1366 @@
+{
+  "schemaVersion": 1,
+  "quiz": {
+    "id": "xlth-trac-nghiem-chuong-1-2",
+    "title": "Xử lý tín hiệu (IT4172) – Trắc nghiệm Chương 1–2 (Bài 1–16)",
+    "description": "31 câu trắc nghiệm trích từ đề kiểm tra quá trình học kỳ 2024.1 môn IT4172 (MOOC daotao.ai): 30 câu của Kíp 1 và 1 câu của Kíp 2, giới hạn trong nội dung Chương 1 (Bài 1–6: tín hiệu, lấy mẫu, hệ thống TTBB) và Chương 2 (Bài 7–16: biến đổi Z, hàm truyền đạt, phổ, DFT/FFT, đáp ứng tần số). Đề gốc KHÔNG kèm đáp án chính thức (LMS ghi 'không hiển thị kết quả'), nên mỗi câu đã được giải lại độc lập và đối chiếu với slide IT4172 + giáo trình; các câu nằm ngoài phạm vi hoặc có đề bài khiếm khuyết được liệt kê trong notes/review-xltth.md.",
+    "language": "vi",
+    "source": {
+      "type": "extracted_from_pdf",
+      "notes": "Nguồn: 'Xử lý tín hiệu - giữa kì 20241.pdf' (ảnh chụp MOOC soict.daotao.ai, Unit DeThi_QuaTrinh_Kip1 trang 1-15 và DeThi_QuaTrinh_Kip2 trang 16-34). Đề không có khoá đáp án: file PDF không chứa annotation, không có dòng 'The correct answer is', và các nút radio trong ảnh là lựa chọn của sinh viên (nhiều câu sai so với lời giải độc lập) nên KHÔNG dùng làm đáp án. Đáp án trong pack được giải tay, kiểm tra chéo bằng tính toán; xem notes/evidence-xltth.jsonl để biết trang nguồn từng câu."
+    },
+    "settings": {
+      "shuffleQuestions": true,
+      "shuffleChoices": true,
+      "showExplanationAfterAnswer": true
+    },
+    "questions": [
+      {
+        "id": "xltth-gk20241-q001",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho hai hệ thống TTBB có đáp ứng xung lần lượt là $h_1(n)=\\delta(n)+2\\delta(n-1)$ và $h_2(n)=3\\delta(n)+\\delta(n-1)$ được mắc nối tiếp. Hãy xác định đáp ứng xung $h(n)$ của hệ thống tương đương với hai hệ thống đó?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$h(n)=3\\delta(n)+7\\delta(n-1)+2\\delta(n-2)$"
+          },
+          {
+            "id": "B",
+            "text": "$h(n)=4\\delta(n-1)+3\\delta(n-2)$"
+          },
+          {
+            "id": "C",
+            "text": "$h(n)=3\\delta(n-1)+7\\delta(n-2)+2\\delta(n-3)$"
+          },
+          {
+            "id": "D",
+            "text": "$h(n)=4\\delta(n)+3\\delta(n-1)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. $h(n)=3\\delta(n)+7\\delta(n-1)+2\\delta(n-2)$**\n\n### Lời giải từng bước\nMắc nối tiếp hai hệ thống TTBB tương đương với việc tổng chập hai đáp ứng xung: $h(n)=h_1(n)*h_2(n)$. Trên miền Z điều này là $H(z)=H_1(z)H_2(z)$.\n\nTính trực tiếp: $h(0)=1\\cdot 3=3$; $h(1)=1\\cdot 1+2\\cdot 3=7$; $h(2)=2\\cdot 1=2$; các mẫu còn lại bằng 0.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Tổng chập cho $3\\delta(n)+7\\delta(n-1)+2\\delta(n-2)$.\n**B – Sai.** Đây là kết quả dời sang phải 1 mẫu của $h$ chứ không phải tổng chập.\n**C – Sai.** Là kết quả đúng nhưng bị dời đi 1 mẫu (nhầm thứ tự chỉ số).\n**D – Sai.** Đây là đáp ứng xung khi hai hệ thống mắc **song song** ($h_1+h_2$).\n\n### Điểm dễ nhầm\nNối tiếp ⇒ tổng chập (nhân trên miền Z); song song ⇒ cộng. Phương án D chính là bẫy \"cộng đáp ứng xung\".\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 1** (mục `Câu hỏi #a81221`): nguyên văn đề bài và 4 phương án.\n- **Bài 10 – Thực hiện hệ thống trên miền Z, trang 5** (đã đọc): mắc nối tiếp $H(z)=H_1(z)\\cdot H_2(z)$, tương ứng $h(n)=h_1(n)*h_2(n)$.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-10",
+          "noi-tiep",
+          "tong-chap"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q002",
+        "type": "single_choice",
+        "question": {
+          "text": "Tín hiệu $y(n)=x(n)*\\delta(n-M)$ là tín hiệu nào dưới đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$y(n)=\\delta(n-M)$"
+          },
+          {
+            "id": "B",
+            "text": "$y(n)=x(n-M)$"
+          },
+          {
+            "id": "C",
+            "text": "$y(n)=x(n+M)$"
+          },
+          {
+            "id": "D",
+            "text": "$y(n)=x(M)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. $y(n)=x(n-M)$**\n\n### Lời giải từng bước\n$\\delta(n-M)$ là xung đơn vị đặt tại $n=M$. Tổng chập với xung đơn vị chỉ chép lại tín hiệu và dời nó: $x(n)*\\delta(n-M)=x(n-M)$.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Đây là kết quả khi $x(n)=\\delta(n)$ chứ không phải trường hợp tổng quát.\n**B – Đúng.** Tổng chập với $\\delta(n-M)$ dịch tín hiệu sang phải $M$ mẫu.\n**C – Sai.** Dời sang trái là $x(n)*\\delta(n+M)=x(n+M)$.\n**D – Sai.** $x(M)$ chỉ là một giá trị của tín hiệu, không phải cả dãy.\n\n### Điểm dễ nhầm\nNhớ quy tắc: chập với $\\delta(n-M)$ = dịch phải $M$ mẫu (không phải nhân với $M$, không phải lấy mẫu tại $M$).\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 2** (mục `Câu hỏi #ad831a`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tong-chap",
+          "xung-don-vi"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q003",
+        "type": "single_choice",
+        "question": {
+          "text": "Năng lượng của tín hiệu $x(n)=Ae^{j\\omega_0 n}$ sẽ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$A^2$"
+          },
+          {
+            "id": "B",
+            "text": "$\\infty$"
+          },
+          {
+            "id": "C",
+            "text": "$0$"
+          },
+          {
+            "id": "D",
+            "text": "$A$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. $\\infty$**\n\n### Lời giải từng bước\nNăng lượng của dãy là $E=\\sum_{n=-\\infty}^{+\\infty}|x(n)|^2$. Ở đây $|x(n)|=|A|\\cdot|e^{j\\omega_0 n}|=|A|$ với mọi $n$, nên $E=\\sum_{n=-\\infty}^{\\infty}A^2=\\infty$.\n\nTín hiệu này là tín hiệu **công suất** (power signal) với công suất trung bình $P=A^2$, không phải tín hiệu năng lượng.\n\n### Phân tích từng lựa chọn\n**A – Sai.** $A^2$ là công suất trung bình $P$, không phải năng lượng $E$.\n**B – Đúng.** Chuỗi $\\sum A^2$ phân kỳ nên năng lượng vô hạn.\n**C – Sai.** Năng lượng bằng 0 chỉ khi tín hiệu đồng nhất 0.\n**D – Sai.** $A$ là biên độ, không phải năng lượng (và thiếu bình phương).\n\n### Điểm dễ nhầm\nPhân biệt năng lượng $E=\\sum|x(n)|^2$ và công suất $P=\\lim \\frac{1}{2N+1}\\sum|x(n)|^2$. Hàm mũ phức tuần hoàn có $E=\\infty$, $P=A^2$.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 2** (mục `Câu hỏi #7e79ae`): nguyên văn đề bài và 4 phương án.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 7** (đã đọc): định nghĩa năng lượng $E_x=\\sum_{n=-\\infty}^{\\infty}|x(n)|^2=\\frac{1}{2\\pi}\\int_{-\\pi}^{\\pi}|X(\\omega)|^2 d\\omega$.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-3",
+          "nang-luong",
+          "tin-hieu-tuan-hoan"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q004",
+        "type": "single_choice",
+        "question": {
+          "text": "Xác định pha của tín hiệu rời rạc sau $x(n)=a^n$ với $a=re^{j\\Phi}$, $r$ là một số thực dương.",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$\\tan^{-1}(n\\Phi)$"
+          },
+          {
+            "id": "B",
+            "text": "$n\\Phi$"
+          },
+          {
+            "id": "C",
+            "text": "$\\Phi$"
+          },
+          {
+            "id": "D",
+            "text": "$\\tan(n\\Phi)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. $n\\Phi$**\n\n### Lời giải từng bước\nViết $a^n=\\left(re^{j\\Phi}\\right)^n=r^n e^{jn\\Phi}$. Vì $r>0$ nên $r^n>0$ và pha của $x(n)$ đúng bằng pha của thừa số $e^{jn\\Phi}$, tức $\\arg x(n)=n\\Phi$.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Không có phép lấy arctan nào ở đây; $\\tan^{-1}$ chỉ dùng khi đổi từ phần thực/ảo sang góc.\n**B – Đúng.** Pha tăng tuyến tính theo $n$ với hệ số $\\Phi$.\n**C – Sai.** $\\Phi$ là pha của $a$ (ứng với $n=1$), không phải pha của $a^n$.\n**D – Sai.** Nhầm pha với giá trị tang của góc.\n\n### Điểm dễ nhầm\nViết $a$ dạng cực trước, rồi lũy thừa: môđun $r^n$, pha $n\\Phi$. Pha không phải $\\tan(n\\Phi)$.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 2** (mục `Câu hỏi #9bd76b`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-3",
+          "so-phuc",
+          "pha"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q005",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống mô tả bởi quan hệ đầu vào ra $y(n)=x(n^3)$ là hệ thống gì?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Không tuyến tính và không bất biến"
+          },
+          {
+            "id": "B",
+            "text": "Không tuyến tính và bất biến"
+          },
+          {
+            "id": "C",
+            "text": "Tuyến tính và bất biến"
+          },
+          {
+            "id": "D",
+            "text": "Tuyến tính và không bất biến"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "D"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**D. Tuyến tính và không bất biến**\n\n### Lời giải từng bước\nTuyến tính: với $x(n)=a x_1(n)+b x_2(n)$ thì $y(n)=a x_1(n^3)+b x_2(n^3)=a y_1(n)+b y_2(n)$.\n\nBất biến: dịch đầu vào $x(n-n_0)$ cho $x\\left((n)^3-n_0\\right)$, trong khi dịch đầu ra là $y(n-n_0)=x\\left((n-n_0)^3\\right)$. Hai biểu thức khác nhau, nên hệ không bất biến (biến đổi thời gian phi tuyến $n\\mapsto n^3$).\n\n### Phân tích từng lựa chọn\n**A – Sai.** Hệ vẫn tuyến tính vì phép $n\\mapsto n^3$ không phụ thuộc biên độ tín hiệu.\n**B – Sai.** Hệ không bất biến (xem lời giải).\n**C – Sai.** Không bất biến vì $x((n-n_0)^3)\\neq x(n^3-n_0)$.\n**D – Đúng.** Tuyến tính nhưng thay đổi theo thời gian.\n\n### Điểm dễ nhầm\nMọi phép \"đổi trục thời gian\" ($n^2$, $n^3$, $2n$, $|n|$) đều phá tính bất biến nhưng thường vẫn giữ tuyến tính.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 3** (mục `Câu hỏi #b5af5b`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tinh-tuyen-tinh",
+          "tinh-bat-bien"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q006",
+        "type": "single_choice",
+        "question": {
+          "text": "Đối với một hệ thống TTBB, nếu ta có $y(n)$ là đáp ứng đối với tín hiệu vào $x(n)$ còn $y(n-n_0)$ là đáp ứng với tín hiệu vào $x(n-n_0)$ với mọi $n_0$ nguyên dương, thì hệ thống đó được gọi là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Hệ thống bất biến"
+          },
+          {
+            "id": "B",
+            "text": "Hệ thống ổn định"
+          },
+          {
+            "id": "C",
+            "text": "Hệ thống nhân quả"
+          },
+          {
+            "id": "D",
+            "text": "Hệ thống tuyến tính"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. Hệ thống bất biến**\n\n### Lời giải từng bước\nĐịnh nghĩa tính bất biến (time-invariance): dịch đầu vào bao nhiêu mẫu thì đầu ra dịch đúng bấy nhiêu mẫu, tức $x(n-n_0)\\to y(n-n_0)$ với mọi $n_0$. Đây chính là tiêu chí mô tả trong đề.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Đúng định nghĩa hệ bất biến (dịch theo thời gian).\n**B – Sai.** Ổn định (BIBO) nói về đầu ra bị chặn khi đầu vào bị chặn.\n**C – Sai.** Nhân quả nói về việc đầu ra không phụ thuộc mẫu tương lai của đầu vào.\n**D – Sai.** Tuyến tính là tính chất cộng – đồng nhất, không phải dịch thời gian.\n\n### Điểm dễ nhầm\nBốn tính chất dễ lẫn: tuyến tính (cộng/nhân hằng), bất biến (dịch), nhân quả (không dùng tương lai), ổn định (BIBO).\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 3** (mục `Câu hỏi #adcbfa`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tinh-bat-bien"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q007",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho hệ thống TTBB có đáp ứng xung $h(n)=3\\delta(n)+2\\delta(n-1)$. Với tín hiệu vào $x(n)=\\mathrm{rect}_3(n)$, hãy tính đáp ứng $y(n)$ của hệ thống.",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$y(n)=5\\delta(n)+3\\delta(n-1)+5\\delta(n-2)$"
+          },
+          {
+            "id": "B",
+            "text": "$y(n)=5\\delta(n)+3\\delta(n-1)+3\\delta(n-2)+5\\delta(n-3)$"
+          },
+          {
+            "id": "C",
+            "text": "$y(n)=3\\delta(n)+5\\delta(n-1)+3\\delta(n-2)$"
+          },
+          {
+            "id": "D",
+            "text": "$y(n)=3\\delta(n)+5\\delta(n-1)+5\\delta(n-2)+2\\delta(n-3)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "D"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**D. $y(n)=3\\delta(n)+5\\delta(n-1)+5\\delta(n-2)+2\\delta(n-3)$**\n\n### Lời giải từng bước\n$\\mathrm{rect}_3(n)=1$ với $n=0,1,2$ và bằng 0 ngoài khoảng đó. Vì $y(n)=h(n)*x(n)=3x(n)+2x(n-1)$:\n\n- $y(0)=3\\cdot1+2\\cdot0=3$\n- $y(1)=3\\cdot1+2\\cdot1=5$\n- $y(2)=3\\cdot1+2\\cdot1=5$\n- $y(3)=3\\cdot0+2\\cdot1=2$\n\n### Phân tích từng lựa chọn\n**A – Sai.** Mẫu đầu tiên phải là 3 (do $h(0)=3$), không phải 5.\n**B – Sai.** Đảo hệ số ở hai đầu (5 và 3).\n**C – Sai.** Mẫu cuối phải là 2 vì $h$ chỉ có 2 nhánh.\n**D – Đúng.** Khớp cả bốn mẫu khác 0.\n\n### Điểm dễ nhầm\nTựa vào hai đầu dãy: $y(0)=h(0)x(0)=3$, $y(3)=h(1)x(2)=2$ — chỉ phương án D thoả cả hai.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 3** (mục `Câu hỏi #0ba44e`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tong-chap",
+          "rect"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q008",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho hệ thống TTBB có đáp ứng xung $h(n)=\\delta(n-1)+3\\delta(n-2)$. Với tín hiệu vào $x(n)=\\delta(n)+2\\delta(n-1)+\\delta(n-2)$, hãy tính đáp ứng $y(n)$ của hệ thống.",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$y(n)=\\delta(n)+5\\delta(n-1)+7\\delta(n-2)+3\\delta(n-3)$"
+          },
+          {
+            "id": "B",
+            "text": "$y(n)=\\delta(n-1)+3\\delta(n-2)+4\\delta(n-3)$"
+          },
+          {
+            "id": "C",
+            "text": "$y(n)=\\delta(n-1)+5\\delta(n-2)+7\\delta(n-3)+3\\delta(n-4)$"
+          },
+          {
+            "id": "D",
+            "text": "$y(n)=\\delta(n)+3\\delta(n-1)+4\\delta(n-2)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. $y(n)=\\delta(n-1)+5\\delta(n-2)+7\\delta(n-3)+3\\delta(n-4)$**\n\n### Lời giải từng bước\n$y(n)=x(n)*h(n)=x(n-1)+3x(n-2)$.\n\n- $y(1)=x(0)=1$\n- $y(2)=x(1)+3x(0)=2+3=5$\n- $y(3)=x(2)+3x(1)=1+6=7$\n- $y(4)=3x(2)=3$\n\n### Phân tích từng lựa chọn\n**A – Sai.** Không dời tín hiệu (nhầm thành $x(n)+3x(n-1)$).\n**B – Sai.** Bỏ mất phần $3x(n-2)$ ở các mẫu giữa.\n**C – Đúng.** Bốn mẫu 1, 5, 7, 3 ứng với $n=1,2,3,4$.\n**D – Sai.** Thiếu mẫu $n=4$ và sai vị trí.\n\n### Điểm dễ nhầm\nTổng chập luôn làm dãy dài ra: $h$ dài 3 mẫu, $x$ dài 3 mẫu ⇒ kết quả dài 5 mẫu ($n=0..4$). Phương án 4 mẫu là bẫy.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 4** (mục `Câu hỏi #eaccb8`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tong-chap"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q009",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho hai hệ thống có quan hệ vào-ra lần lượt như sau:\n\n- Hệ thống thứ nhất: $y(n)=x^2(n)$\n- Hệ thống thứ hai: $y(n)=x(n^2)$\n\nPhát biểu nào sau đây về hai hệ thống là đúng?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Cả hai hệ thống là phi tuyến"
+          },
+          {
+            "id": "B",
+            "text": "Hệ thống thứ nhất là phi tuyến, hệ thống thứ hai là tuyến tính"
+          },
+          {
+            "id": "C",
+            "text": "Cả hai hệ thống là tuyến tính"
+          },
+          {
+            "id": "D",
+            "text": "Hệ thống thứ nhất là tuyến tính, hệ thống thứ hai là phi tuyến"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. Hệ thống thứ nhất là phi tuyến, hệ thống thứ hai là tuyến tính**\n\n### Lời giải từng bước\nHệ 1: $x(n)\\mapsto x^2(n)$ không tuyến tính, vì $x_1+x_2\\mapsto (x_1+x_2)^2\\neq x_1^2+x_2^2$.\n\nHệ 2: $x(n)\\mapsto x(n^2)$ là phép lấy mẫu tại chỉ số đã định trước, chỉ phụ thuộc tuyến tính vào biên độ: $a x_1(n^2)+b x_2(n^2)$ tương ứng với $a x_1(n)+b x_2(n)$. Vậy hệ 2 tuyến tính (dù không bất biến).\n\n### Phân tích từng lựa chọn\n**A – Sai.** Hệ 2 vẫn tuyến tính.\n**B – Đúng.** $x^2$ phi tuyến; $x(n^2)$ tuyến tính.\n**C – Sai.** $x^2(n)$ phá tính tuyến tính.\n**D – Sai.** Ngược với kết luận.\n\n### Điểm dễ nhầm\n\"Lấy mẫu tại chỉ số khác\" ($n^2$, $2n$, $n+1$) không làm mất tính tuyến tính — chỉ làm mất tính bất biến. Còn \"bình phương/biên độ\" mới phá tuyến tính.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 4** (mục `Câu hỏi #ea11ce`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tinh-tuyen-tinh"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q010",
+        "type": "single_choice",
+        "question": {
+          "text": "Tín hiệu rời rạc $x(n)=a^n u(n)$ sẽ có biến đổi Fourier nào sau đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$X(e^{j\\omega})=\\dfrac{1}{1-ae^{-j\\omega}}$ với $|a|<1$"
+          },
+          {
+            "id": "B",
+            "text": "$X(e^{j\\omega})=\\dfrac{1}{1+ae^{-j\\omega}}$ với $|a|<1$"
+          },
+          {
+            "id": "C",
+            "text": "$X(e^{j\\omega})=\\dfrac{1}{1-ae^{-j\\omega}}$ với $|a|>1$"
+          },
+          {
+            "id": "D",
+            "text": "$X(e^{j\\omega})=\\dfrac{1}{1+ae^{-j\\omega}}$ với $|a|>1$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. $X(e^{j\\omega})=\\dfrac{1}{1-ae^{-j\\omega}}$ với $|a|<1$**\n\n### Lời giải từng bước\n$X(e^{j\\omega})=\\sum_{n=0}^{\\infty}a^n e^{-j\\omega n}=\\sum_{n=0}^{\\infty}\\left(ae^{-j\\omega}\\right)^n$. Đây là cấp số nhân công bội $A=ae^{-j\\omega}$ với $|A|=|a|<1$, nên $X=\\dfrac{1}{1-ae^{-j\\omega}}$.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Đúng công thức và đúng điều kiện hội tụ $|a|<1$.\n**B – Sai.** Sai dấu ở mẫu.\n**C – Sai.** Công thức đúng nhưng điều kiện sai: $|a|>1$ thì chuỗi phân kỳ.\n**D – Sai.** Sai cả dấu và điều kiện hội tụ.\n\n### Điểm dễ nhầm\nĐiều kiện $|a|<1$ chính là ROC $|z|>|a|$ chứa đường tròn đơn vị — không có điều kiện này thì không tồn tại DTFT.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 4** (mục `Câu hỏi #60f4be`): nguyên văn đề bài và 4 phương án.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 7** (đã đọc): ví dụ $x(n)=a^n u(n)$ có $X(\\omega)=\\dfrac{1}{1-ae^{-j\\omega}}$.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-15",
+          "dtft",
+          "bien-doi-fourier"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q011",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho tín hiệu analog có phương trình $x_a(t)=2\\sin(120\\pi t)$. Tín hiệu $x_a(t)$ được lấy mẫu với tần số $F_s=360\\,\\mathrm{Hz}$ cho ra tín hiệu rời rạc $x(n)$. $x(n)$ tuần hoàn với chu kỳ:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "8 mẫu"
+          },
+          {
+            "id": "B",
+            "text": "4 mẫu"
+          },
+          {
+            "id": "C",
+            "text": "6 mẫu"
+          },
+          {
+            "id": "D",
+            "text": "2 mẫu"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. 6 mẫu**\n\n### Lời giải từng bước\n$x(n)=2\\sin\\left(120\\pi\\cdot\\dfrac{n}{360}\\right)=2\\sin\\left(\\dfrac{\\pi n}{3}\\right)$.\n\nTìm $N$ nhỏ nhất để $\\dfrac{\\pi (n+N)}{3}=\\dfrac{\\pi n}{3}+2\\pi k$ ⇒ $\\dfrac{\\pi N}{3}=2\\pi k$ ⇒ $N=6k$. Vậy $N=6$ mẫu (tần số số $\\omega_0=\\pi/3$ rad/mẫu).\n\n### Phân tích từng lựa chọn\n**A – Sai.** $N=8$ ứng với $\\omega_0=\\pi/4$.\n**B – Sai.** $N=4$ ứng với $\\omega_0=\\pi/2$.\n**C – Đúng.** $\\omega_0=\\pi/3$ ⇒ 6 mẫu/vòng.\n**D – Sai.** $N=2$ ứng với $\\omega_0=\\pi$ (tần số Nyquist).\n\n### Điểm dễ nhầm\nChu kỳ tính bằng số mẫu: $N=\\dfrac{2\\pi}{\\omega_0}$, với $\\omega_0=2\\pi F/F_s$. Đừng lấy $N=F_s/F$ một cách máy móc khi $\\omega_0$ chưa tối giản.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 6** (mục `Câu hỏi #dc45c6`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-2",
+          "lay-mau",
+          "tinh-tuan-hoan"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q012",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho hai hệ thống TTBB có quan hệ vào-ra như sau:\n\n- Hệ thống thứ nhất: $y(n)=x(n)+3x(n-2)$\n- Hệ thống thứ hai: $y(n)=2x(n+1)+x(n+3)$\n\nĐâu là nhận xét đúng về nhân quả của hai hệ thống?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Hệ thống thứ nhất là nhân quả, hệ thống thứ hai phản nhân quả"
+          },
+          {
+            "id": "B",
+            "text": "Cả hai hệ thống đều không nhân quả"
+          },
+          {
+            "id": "C",
+            "text": "Hệ thống thứ nhất không nhân quả, hệ thống thứ hai phản nhân quả"
+          },
+          {
+            "id": "D",
+            "text": "Cả hai hệ thống đều nhân quả"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. Hệ thống thứ nhất là nhân quả, hệ thống thứ hai phản nhân quả**\n\n### Lời giải từng bước\nHệ 1 chỉ dùng $x(n)$ và $x(n-2)$ — mẫu hiện tại và quá khứ ⇒ nhân quả.\n\nHệ 2 dùng $x(n+1)$ và $x(n+3)$ — mẫu tương lai ⇒ không nhân quả; vì toàn bộ mẫu khác 0 của $h(n)$ ứng với $n<0$ nên nó là hệ **phản nhân quả**.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Hệ 1 nhân quả, hệ 2 phản nhân quả.\n**B – Sai.** Hệ 1 vẫn nhân quả.\n**C – Sai.** Đảo ngược kết luận.\n**D – Sai.** Hệ 2 dùng mẫu tương lai nên không nhân quả.\n\n### Điểm dễ nhầm\nNhân quả ⇔ chỉ số của $x$ không vượt quá $n$ (không có $n+1$, $n+3$). Phản nhân quả là trường hợp riêng: $h(n)=0$ với $n\\ge 0$.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 6** (mục `Câu hỏi #5e08ae`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-5",
+          "nhan-qua"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q013",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho tín hiệu analog có phương trình $x_a(t)=2\\sin(120\\pi t)$. Tín hiệu $x_a(t)$ được lấy mẫu với tần số $F_s=360\\,\\mathrm{Hz}$ cho ra tín hiệu rời rạc $x(n)$. Phương trình của $x(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$2\\sin(3\\pi n)$"
+          },
+          {
+            "id": "B",
+            "text": "$6\\sin(3\\pi n)$"
+          },
+          {
+            "id": "C",
+            "text": "$6\\sin\\left(\\dfrac{\\pi n}{3}\\right)$"
+          },
+          {
+            "id": "D",
+            "text": "$2\\sin\\left(\\dfrac{\\pi n}{3}\\right)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "D"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**D. $2\\sin\\left(\\dfrac{\\pi n}{3}\\right)$**\n\n### Lời giải từng bước\nThay $t=nT_s=n/F_s$: $x(n)=2\\sin\\left(120\\pi\\cdot\\dfrac{n}{360}\\right)=2\\sin\\left(\\dfrac{\\pi n}{3}\\right)$. Biên độ giữ nguyên 2.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Tần số số bị nhân sai thành $3\\pi$.\n**B – Sai.** Biên độ bị nhân với $F_s/60$, không có cơ sở.\n**C – Sai.** Tần số đúng nhưng biên độ sai.\n**D – Đúng.** Đúng cả biên độ 2 và tần số số $\\pi/3$.\n\n### Điểm dễ nhầm\nLấy mẫu chỉ đổi trục thời gian, **không** đổi biên độ tín hiệu.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 6** (mục `Câu hỏi #2ef990`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-2",
+          "lay-mau"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q014",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho tín hiệu tương tự $x_a(t)=2\\cos(50\\pi t)+5\\sin(300\\pi t)-3\\cos(100\\pi t)$. Hãy xác định tần số lấy mẫu Nyquist (tần số lấy mẫu Shannon) đối với tín hiệu này?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$F_s=150\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "B",
+            "text": "$F_s=300\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "C",
+            "text": "$F_s=100\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "D",
+            "text": "$F_s=50\\,\\mathrm{Hz}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. $F_s=300\\,\\mathrm{Hz}$**\n\n### Lời giải từng bước\nTần số của từng thành phần: $50\\pi t\\Rightarrow F=25$ Hz; $300\\pi t\\Rightarrow F=150$ Hz; $100\\pi t\\Rightarrow F=50$ Hz. Tần số cao nhất $F_{\\max}=150$ Hz. Tần số Nyquist $F_s\\ge 2F_{\\max}=300$ Hz.\n\n### Phân tích từng lựa chọn\n**A – Sai.** 150 Hz chính là $F_{\\max}$, chưa nhân 2.\n**B – Đúng.** $2\\cdot150=300$ Hz.\n**C – Sai.** 100 Hz không liên quan.\n**D – Sai.** 50 Hz là tần số thành phần, không phải tần số lấy mẫu.\n\n### Điểm dễ nhầm\nNyquist là $2F_{\\max}$ (tần số **cao nhất**), không phải $2\\times$ tần số thấp nhất hay tổng các tần số.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 7** (mục `Câu hỏi #a5255c`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-2",
+          "nyquist",
+          "lay-mau"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q015",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống mô tả bởi quan hệ đầu vào ra $y(n)=n\\,x^2(n)$ là hệ thống gì?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Không tuyến tính và không bất biến"
+          },
+          {
+            "id": "B",
+            "text": "Không tuyến tính và bất biến"
+          },
+          {
+            "id": "C",
+            "text": "Tuyến tính và bất biến"
+          },
+          {
+            "id": "D",
+            "text": "Tuyến tính và không bất biến"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. Không tuyến tính và không bất biến**\n\n### Lời giải từng bước\nPhi tuyến vì có $x^2(n)$: $x_1+x_2\\mapsto n(x_1+x_2)^2\\neq n x_1^2+n x_2^2$.\n\nKhông bất biến vì có hệ số $n$: dịch đầu vào cho $n\\,x^2(n-n_0)$, trong khi dịch đầu ra là $(n-n_0)x^2(n-n_0)$.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Vừa phi tuyến vừa không bất biến.\n**B – Sai.** Hệ số $n$ phá tính bất biến.\n**C – Sai.** $x^2$ phá tính tuyến tính.\n**D – Sai.** Hệ không tuyến tính.\n\n### Điểm dễ nhầm\nHai dấu hiệu độc lập: bình phương biên độ ⇒ phi tuyến; hệ số phụ thuộc $n$ ⇒ không bất biến.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 7** (mục `Câu hỏi #6cc6a1`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tinh-tuyen-tinh",
+          "tinh-bat-bien"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q016",
+        "type": "single_choice",
+        "question": {
+          "text": "Tín hiệu có dạng biểu diễn sau đây là tín hiệu gì?",
+          "images": [
+            {
+              "id": "fig-1",
+              "src": "images/xlth/xltth-kip1-q016-signal.png",
+              "alt": "Đồ thị tín hiệu hình sin theo trục thời gian liên tục (s), biên độ liên tục trong khoảng -1 đến 1"
+            }
+          ]
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Tín hiệu số"
+          },
+          {
+            "id": "B",
+            "text": "Tín hiệu rời rạc"
+          },
+          {
+            "id": "C",
+            "text": "Tín hiệu lượng tử hóa"
+          },
+          {
+            "id": "D",
+            "text": "Tín hiệu liên tục"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "D"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**D. Tín hiệu liên tục**\n\n### Lời giải từng bước\nĐồ thị trong đề có trục hoành là **thời gian (s)** liên tục và đường cong liền mạch (không phải các que rời rạc), biên độ nhận mọi giá trị trong $[-1,1]$. Đó là tín hiệu liên tục (tương tự).\n\n### Phân tích từng lựa chọn\n**A – Sai.** Tín hiệu số vừa rời rạc thời gian vừa rời rạc (lượng tử hóa) biên độ.\n**B – Sai.** Tín hiệu rời rạc chỉ xác định tại các mẫu nguyên $n$, đồ thị là các que.\n**C – Sai.** Lượng tử hóa là biên độ bị làm tròn theo bậc; đồ thị sẽ là bậc thang.\n**D – Đúng.** Thời gian liên tục, biên độ liên tục.\n\n### Điểm dễ nhầm\nNhìn **trục hoành**: đơn vị giây (s) liên tục + nét cong liền ⇒ tín hiệu liên tục. Nếu trục là $n$ và có các que ⇒ rời rạc.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 8** (mục `Câu hỏi #c93d39`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-1",
+          "phan-loai-tin-hieu"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q017",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho hai hệ thống TTBB có đáp ứng xung lần lượt là $h_1(n)=\\delta(n)+2\\delta(n-1)$ và $h_2(n)=3\\delta(n)+\\delta(n-1)$ được mắc song song. Hãy xác định đáp ứng xung $h(n)$ của hệ thống tương đương với 2 hệ thống đó?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$h(n)=4\\delta(n)+3\\delta(n-1)$"
+          },
+          {
+            "id": "B",
+            "text": "$h(n)=3\\delta(n)+7\\delta(n-1)+2\\delta(n-2)$"
+          },
+          {
+            "id": "C",
+            "text": "$h(n)=4\\delta(n-1)+3\\delta(n-2)$"
+          },
+          {
+            "id": "D",
+            "text": "$h(n)=3\\delta(n-1)+7\\delta(n-2)+2\\delta(n-3)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. $h(n)=4\\delta(n)+3\\delta(n-1)$**\n\n### Lời giải từng bước\nMắc song song thì hai nhánh cùng nhận $x(n)$ và đầu ra cộng lại: $h(n)=h_1(n)+h_2(n)$ (trên miền Z: $H=H_1+H_2$).\n\n$\\left[\\delta(n)+2\\delta(n-1)\\right]+\\left[3\\delta(n)+\\delta(n-1)\\right]=4\\delta(n)+3\\delta(n-1)$.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Cộng hai đáp ứng xung.\n**B – Sai.** Đây là kết quả **nối tiếp** (tổng chập).\n**C – Sai.** Cộng đúng nhưng dời sai vị trí.\n**D – Sai.** Vừa là tổng chập vừa bị dời.\n\n### Điểm dễ nhầm\nSong song ⇒ $h_1+h_2$ (dãy chỉ dài 2 mẫu); nối tiếp ⇒ $h_1*h_2$ (dãy dài 3 mẫu). Nhìn độ dài là phân biệt được.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 9** (mục `Câu hỏi #0ee605`): nguyên văn đề bài và 4 phương án.\n- **Bài 10 – Thực hiện hệ thống trên miền Z, trang 6** (đã đọc): mắc song song $H(z)=H_1(z)+H_2(z)$.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-10",
+          "song-song",
+          "tong-chap"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q018",
+        "type": "single_choice",
+        "question": {
+          "text": "Mối quan hệ giữa tín hiệu và thông tin là gì?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Không có đáp án nào đúng"
+          },
+          {
+            "id": "B",
+            "text": "Thông tin và tín hiệu đều được biểu diễn dưới dạng vật lý cụ thể"
+          },
+          {
+            "id": "C",
+            "text": "Tín hiệu là biểu hiện vật lý của thông tin"
+          },
+          {
+            "id": "D",
+            "text": "Thông tin là biểu diễn vật lý của tín hiệu"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. Tín hiệu là biểu hiện vật lý của thông tin**\n\n### Lời giải từng bước\nTheo quan điểm của môn học: thông tin là nội dung trừu tượng cần truyền, còn tín hiệu là dạng vật lý (điện áp, dòng điện, sóng…) mang thông tin đó. Vì vậy phát biểu đúng là \"tín hiệu là biểu hiện vật lý của thông tin\".\n\n### Phân tích từng lựa chọn\n**A – Sai.** Đã có phương án đúng.\n**B – Sai.** Thông tin là khái niệm trừu tượng, không nhất thiết biểu diễn vật lý.\n**C – Đúng.** Đúng chiều quan hệ: thông tin → tín hiệu.\n**D – Sai.** Đảo ngược quan hệ nhân quả.\n\n### Điểm dễ nhầm\nChiều đúng: **thông tin** (nội dung) được **tín hiệu** (dạng vật lý) mang đi. Phương án D đảo ngược chiều này.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 9** (mục `Câu hỏi #c1dd58`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-1",
+          "khai-niem"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q019",
+        "type": "single_choice",
+        "question": {
+          "text": "Một hệ thống TTBB mô tả bởi phương trình sai phân sau: $y(n)=a\\,y(n-1)+b\\,x(n)$, $0<a<1$. Hãy lựa chọn đáp ứng tần số của hệ thống.",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$H(e^{j\\omega})=\\dfrac{be^{-j\\omega}}{e^{-j\\omega}+a}$"
+          },
+          {
+            "id": "B",
+            "text": "$H(e^{j\\omega})=\\dfrac{be^{j\\omega}}{e^{j\\omega}-a}$"
+          },
+          {
+            "id": "C",
+            "text": "$H(e^{j\\omega})=\\dfrac{be^{-j\\omega}}{e^{-j\\omega}-a}$"
+          },
+          {
+            "id": "D",
+            "text": "$H(e^{j\\omega})=\\dfrac{be^{j\\omega}}{e^{j\\omega}+a}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. $H(e^{j\\omega})=\\dfrac{be^{j\\omega}}{e^{j\\omega}-a}$**\n\n### Lời giải từng bước\nLấy biến đổi Z: $Y(z)=a z^{-1}Y(z)+bX(z)$ ⇒ $H(z)=\\dfrac{b}{1-az^{-1}}=\\dfrac{bz}{z-a}$.\n\nThay $z=e^{j\\omega}$: $H(e^{j\\omega})=\\dfrac{be^{j\\omega}}{e^{j\\omega}-a}$, đồng nhất với $\\dfrac{b}{1-ae^{-j\\omega}}$ (nhân cả tử và mẫu với $e^{j\\omega}$).\n\n### Phân tích từng lựa chọn\n**A – Sai.** Nhân tử và mẫu với $e^{-j\\omega}$ nhưng đổi dấu $a$ thành $+a$.\n**B – Đúng.** Đúng dạng $bz/(z-a)$ tại $z=e^{j\\omega}$.\n**C – Sai.** $\\dfrac{be^{-j\\omega}}{e^{-j\\omega}-a}=\\dfrac{b}{1-ae^{j\\omega}}$ — sai dấu mũ của $a$.\n**D – Sai.** Sai cả dấu mũ và dấu của $a$.\n\n### Điểm dễ nhầm\nCách chắc ăn: rút $H(z)=\\dfrac{bz}{z-a}$ rồi thay $z=e^{j\\omega}$; chỉ phương án B cho đúng $\\dfrac{be^{j\\omega}}{e^{j\\omega}-a}$.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 10** (mục `Câu hỏi #06403e`): nguyên văn đề bài và 4 phương án.\n- **Bài 16 – Biểu diễn hệ thống rời rạc trên miền tần số, trang 8** (đã đọc): $H(e^{j\\omega})=\\dfrac{\\sum_{k=0}^{M}b_k e^{-j\\omega k}}{\\sum_{k=0}^{N}a_k e^{-j\\omega k}}$.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-16",
+          "dap-ung-tan-so",
+          "ham-truyen-dat"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "xltth-gk20241-q020",
+        "type": "single_choice",
+        "question": {
+          "text": "Một tín hiệu hình sin được lấy mẫu với tần số lấy mẫu $F_s=1\\,\\mathrm{kHz}$ và có dạng biểu diễn sau lấy mẫu như sau (xem hình). Xác định tần số của tín hiệu sin.",
+          "images": [
+            {
+              "id": "fig-1",
+              "src": "images/xlth/xltth-kip1-q020-sine.png",
+              "alt": "Dãy mẫu hình sin biên độ 100, lặp lại chu kỳ 20 mẫu, trục hoành là số mẫu 0 đến 50"
+            }
+          ]
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$100\\pi\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "B",
+            "text": "$100\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "C",
+            "text": "$1000\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "D",
+            "text": "$50\\,\\mathrm{Hz}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "D"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**D. $50\\,\\mathrm{Hz}$**\n\n### Lời giải từng bước\nTừ đồ thị, tín hiệu lặp lại sau 20 mẫu: các đỉnh dương nằm ở $n=5,\\ 25,\\ 45$, các điểm không ở $n=0,10,20,30,40$. Vậy chu kỳ $N=20$ mẫu.\n\n$F=\\dfrac{F_s}{N}=\\dfrac{1000}{20}=50\\,\\mathrm{Hz}$.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Đơn vị Hz không đi với $\\pi$; đây là bẫy đơn vị.\n**B – Sai.** 100 Hz ứng với chu kỳ 10 mẫu — đồ thị không lặp sau 10 mẫu.\n**C – Sai.** 1000 Hz là chính $F_s$ (chu kỳ 1 mẫu).\n**D – Đúng.** 20 mẫu/vòng ở $F_s=1$ kHz ⇒ 50 Hz.\n\n### Điểm dễ nhầm\nĐọc chu kỳ bằng **số mẫu giữa hai đỉnh liên tiếp** (20), rồi chia $F_s/N$. Đừng chọn $F_s/2$ hay $F_s/10$ theo cảm giác.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 10** (mục `Câu hỏi #9c274`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-2",
+          "lay-mau",
+          "xac-dinh-tan-so"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q021",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho tín hiệu $x(n)$ có dạng như sau (hình trên) và tín hiệu $y(n)$ có dạng như sau (hình dưới). Xác định mối quan hệ giữa 2 tín hiệu $x(n)$ và $y(n)$.",
+          "images": [
+            {
+              "id": "fig-1",
+              "src": "images/xlth/xltth-kip1-q021-xn.png",
+              "alt": "Đồ thị x(n): các mẫu 1,1,1,2,3 tại n = -1,0,1,2,3"
+            },
+            {
+              "id": "fig-2",
+              "src": "images/xlth/xltth-kip1-q021-yn.png",
+              "alt": "Đồ thị y(n): các mẫu 3,2,1,1,1 tại n = -2,-1,0,1,2"
+            }
+          ]
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$y(n)=x(1-n)$"
+          },
+          {
+            "id": "B",
+            "text": "$y(n)=x(n+1)$"
+          },
+          {
+            "id": "C",
+            "text": "$x(n)=y(n-1)$"
+          },
+          {
+            "id": "D",
+            "text": "$y(n)=x(n-1)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. $y(n)=x(1-n)$**\n\n### Lời giải từng bước\nĐọc hình: $x(n)$ có giá trị $1,1,1,2,3$ tại $n=-1,0,1,2,3$; $y(n)$ có giá trị $3,2,1,1,1$ tại $n=-2,-1,0,1,2$ — tức là dãy của $x$ bị **đảo ngược** và dời đi.\n\nKiểm tra $y(n)=x(1-n)$: $y(-2)=x(3)=3$; $y(-1)=x(2)=2$; $y(0)=x(1)=1$; $y(1)=x(0)=1$; $y(2)=x(-1)=1$ — khớp toàn bộ.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Đảo trục thời gian kèm dời 1 mẫu.\n**B – Sai.** $y(n)=x(n+1)$ chỉ dời sang trái, giữ nguyên chiều dãy (dạng 1,1,1,2,3).\n**C – Sai.** $x(n)=y(n-1)\\Leftrightarrow y(n)=x(n+1)$, cũng là phép dời, không đảo.\n**D – Sai.** $y(n)=x(n-1)$ là dời sang phải.\n\n### Điểm dễ nhầm\nDãy $y$ có thứ tự **ngược** (3,2,1,1,1) ⇒ phải có phép đảo $x(-n)$; chỉ A chứa $x(1-n)$.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 11** (mục `Câu hỏi #dcd0`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-3",
+          "dao-truc",
+          "dich-tin-hieu"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q022",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống mô tả bởi quan hệ đầu vào ra $y(n)=x^3(n)$ là hệ thống gì?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Không tuyến tính và không bất biến"
+          },
+          {
+            "id": "B",
+            "text": "Không tuyến tính và bất biến"
+          },
+          {
+            "id": "C",
+            "text": "Tuyến tính và bất biến"
+          },
+          {
+            "id": "D",
+            "text": "Tuyến tính và không bất biến"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. Không tuyến tính và bất biến**\n\n### Lời giải từng bước\nPhi tuyến: $(x_1+x_2)^3\\neq x_1^3+x_2^3$; cũng không thoả tính đồng nhất $x\\mapsto (kx)^3=k^3x^3\\neq k\\,x^3$.\n\nBất biến: dịch đầu vào $x(n-n_0)$ cho $x^3(n-n_0)$, đúng bằng $y(n-n_0)$ — hệ số không phụ thuộc $n$.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Hệ vẫn bất biến.\n**B – Đúng.** $x^3$ phi tuyến nhưng không phụ thuộc thời gian.\n**C – Sai.** $x^3$ phá tính tuyến tính.\n**D – Sai.** Ngược kết luận.\n\n### Điểm dễ nhầm\nLũy thừa bậc $\\neq 1$ của biên độ ⇒ phi tuyến. Chỉ số thời gian không đổi ⇒ vẫn bất biến.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 12** (mục `Câu hỏi #b`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tinh-tuyen-tinh",
+          "tinh-bat-bien"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q023",
+        "type": "single_choice",
+        "question": {
+          "text": "Hãy chọn phổ của tín hiệu $x(n)$ có phổ pha bằng 0 trong các đáp án sau:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$X(e^{j\\omega})=-|X(e^{j\\omega})|e^{j\\omega}$"
+          },
+          {
+            "id": "B",
+            "text": "$X(e^{j\\omega})=|X(e^{j\\omega})|$"
+          },
+          {
+            "id": "C",
+            "text": "$X(e^{j\\omega})=-|X(e^{j\\omega})|$"
+          },
+          {
+            "id": "D",
+            "text": "$X(e^{j\\omega})=|X(e^{j\\omega})|e^{j\\omega}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. $X(e^{j\\omega})=|X(e^{j\\omega})|$**\n\n### Lời giải từng bước\nViết dạng cực $X(e^{j\\omega})=|X(e^{j\\omega})|e^{j\\varphi(\\omega)}$. Phổ pha bằng 0 nghĩa là $\\varphi(\\omega)=0$ với mọi $\\omega$, tức $e^{j\\varphi}=1$ và $X(e^{j\\omega})=|X(e^{j\\omega})|$ (một số thực không âm).\n\n### Phân tích từng lựa chọn\n**A – Sai.** Pha bằng $\\omega$ (và dấu trừ ứng với pha $\\omega+\\pi$).\n**B – Đúng.** Không còn thừa số pha.\n**C – Sai.** Pha bằng $\\pi$ (giá trị âm), không phải 0.\n**D – Sai.** Pha bằng $\\omega$.\n\n### Điểm dễ nhầm\nPha bằng 0 ⇒ biểu thức phải là số thực **không âm**, không còn $e^{j\\dots}$ và không có dấu trừ.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 12** (mục `Câu hỏi #63e`): nguyên văn đề bài và 4 phương án.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 4** (đã đọc): $X(e^{j\\omega})=R(\\omega)e^{j\\varphi(\\omega)}$ với $\\varphi(\\omega)=\\arg X(e^{j\\omega})$.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-15",
+          "pho-pha",
+          "dtft"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q024",
+        "type": "single_choice",
+        "question": {
+          "text": "Một tín hiệu tương tự được lấy mẫu với tần số $F_s=50\\,\\mathrm{Hz}$. Giả thiết có hiện tượng trùm phổ. Vậy tần số tương tự $10\\,\\mathrm{Hz}$ bị trùm phổ với tần số nào sau đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$50\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "B",
+            "text": "$45\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "C",
+            "text": "$60\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "D",
+            "text": "$35\\,\\mathrm{Hz}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. $60\\,\\mathrm{Hz}$**\n\n### Lời giải từng bước\nHai tần số tương tự $F$ và $F+kF_s$ cho cùng dãy mẫu. Với $F=10$ Hz, $F_s=50$ Hz: $10+50=60$ Hz. Kiểm tra: $\\sin(2\\pi\\cdot60\\,n/50)=\\sin(2\\pi\\cdot10\\,n/50+2\\pi n)$ — trùng dãy mẫu.\n\n### Phân tích từng lựa chọn\n**A – Sai.** 50 Hz là $F_s$: lấy mẫu tín hiệu 50 Hz sẽ cho dãy hằng bằng 0, khác dãy của 10 Hz.\n**B – Sai.** 45 Hz cho $45\\bmod 50\\to -5$ Hz, tức 5 Hz sau trùm phổ.\n**C – Đúng.** $60=10+50$ cho cùng dãy mẫu.\n**D – Sai.** 35 Hz cho $35-50=-15$ Hz, tức 15 Hz.\n\n### Điểm dễ nhầm\nCông thức $F_{\\text{alias}}=|F\\pm kF_s|$; chọn $k=1$ rồi so với các phương án. Đừng chỉ lấy $F_s-F$ (ở đây $50-10=40$ Hz, không có trong đáp án).\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 13** (mục `Câu hỏi #205f12`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-2",
+          "trum-pho",
+          "lay-mau"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q025",
+        "type": "single_choice",
+        "question": {
+          "text": "Thành phần $\\varphi(\\omega)$ trong công thức $H(e^{j\\omega})=|H(e^{j\\omega})|e^{j\\varphi(\\omega)}$ biểu diễn đại lượng nào sau đây:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Đáp ứng tần số của hệ thống"
+          },
+          {
+            "id": "B",
+            "text": "Pha của tín hiệu"
+          },
+          {
+            "id": "C",
+            "text": "Đáp ứng pha của hệ thống"
+          },
+          {
+            "id": "D",
+            "text": "Đáp ứng biên độ của hệ thống"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. Đáp ứng pha của hệ thống**\n\n### Lời giải từng bước\nTrong $H(e^{j\\omega})=|H(e^{j\\omega})|e^{j\\varphi(\\omega)}$: $|H(e^{j\\omega})|$ là **đáp ứng biên độ** (magnitude response), còn $\\varphi(\\omega)=\\arg H(e^{j\\omega})$ là **đáp ứng pha** (phase response) của hệ thống.\n\n### Phân tích từng lựa chọn\n**A – Sai.** $H(e^{j\\omega})$ mới là đáp ứng tần số (bao gồm cả biên độ và pha).\n**B – Sai.** Đây là pha của hệ thống, không phải pha của tín hiệu vào.\n**C – Đúng.** $\\varphi(\\omega)$ là đáp ứng pha.\n**D – Sai.** Đáp ứng biên độ là $|H(e^{j\\omega})|$.\n\n### Điểm dễ nhầm\n$H$ = đáp ứng tần số; $|H|$ = đáp ứng biên độ; $\\arg H$ = đáp ứng pha. Ba khái niệm này hay bị gộp làm một.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 13** (mục `Câu hỏi #5dbf88`): nguyên văn đề bài và 4 phương án.\n- **Bài 16 – Biểu diễn hệ thống rời rạc trên miền tần số, trang 5** (đã đọc): $H(\\omega)=H_R(\\omega)+jH_I(\\omega)=|H(\\omega)|e^{j\\theta(\\omega)}$, $\\theta(\\omega)=\\tan^{-1}\\frac{H_I}{H_R}$.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-16",
+          "dap-ung-tan-so",
+          "dap-ung-pha"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q026",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho tín hiệu $x=\\cos(2\\pi500t)$ được lấy mẫu ở tần số $F_s=400\\,\\mathrm{Hz}$. Tín hiệu rời rạc đầu ra sẽ là tín hiệu nào dưới đây",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Không có đáp án nào đúng"
+          },
+          {
+            "id": "B",
+            "text": "$s=\\cos(2\\pi100n)$"
+          },
+          {
+            "id": "C",
+            "text": "$s=\\cos(2\\pi0.25n)$"
+          },
+          {
+            "id": "D",
+            "text": "$s=\\cos(2\\pi500n)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. $s=\\cos(2\\pi0.25n)$**\n\n### Lời giải từng bước\n$x(n)=\\cos\\left(2\\pi\\cdot500\\cdot\\dfrac{n}{400}\\right)=\\cos(2.5\\pi n)$. Vì $\\cos$ tuần hoàn chu kỳ $2\\pi$: $\\cos(2.5\\pi n)=\\cos(0.5\\pi n)=\\cos(2\\pi\\cdot0.25\\,n)$.\n\nTần số số là $0.25$ vòng/mẫu, tương ứng tần số tương tự $0.25\\cdot400=100$ Hz — đúng bằng ảnh trùm phổ của 500 Hz ($500-400$).\n\n### Phân tích từng lựa chọn\n**A – Sai.** Đã có phương án đúng.\n**B – Sai.** $\\cos(2\\pi100n)$ là hàm của chỉ số $n$ với \"tần số\" 100 vòng/mẫu — không phải dãy thu được.\n**C – Đúng.** $\\cos(0.5\\pi n)=\\cos(2\\pi\\cdot0.25n)$.\n**D – Sai.** $\\cos(2\\pi500n)=1$ với mọi $n$ (dãy hằng).\n\n### Điểm dễ nhầm\nSau khi lấy mẫu, tần số phải viết theo **vòng/mẫu** (0.25), không viết theo Hz lẫn với biến $n$.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 14** (mục `Câu hỏi #7ca8e8`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-2",
+          "trum-pho",
+          "lay-mau"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q027",
+        "type": "single_choice",
+        "question": {
+          "text": "Trong các hệ thống được biểu diễn bằng phương trình vào ra sau, hệ thống nào không tuyến tính?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$y(n)=x^3(n)$"
+          },
+          {
+            "id": "B",
+            "text": "$y(n)=x(2n+1)$"
+          },
+          {
+            "id": "C",
+            "text": "$y(n)=x(n^2+1)$"
+          },
+          {
+            "id": "D",
+            "text": "$y(n)=x(n)-2x(n-1)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. $y(n)=x^3(n)$**\n\n### Lời giải từng bước\nBa phương án còn lại đều là tổ hợp tuyến tính của các mẫu của $x$ (hệ số hằng, chỉ số cố định), nên tuyến tính. Riêng $y(n)=x^3(n)$ không thoả: $(x_1+x_2)^3\\neq x_1^3+x_2^3$ và $(kx)^3\\neq k x^3$.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** $x^3$ là hệ phi tuyến.\n**B – Sai.** $x(2n+1)$ tuyến tính (chỉ không bất biến).\n**C – Sai.** $x(n^2+1)$ tuyến tính (chỉ không bất biến).\n**D – Sai.** Đây là hệ FIR tuyến tính, bất biến.\n\n### Điểm dễ nhầm\nChỉ số phức tạp ($2n+1$, $n^2+1$) **không** làm mất tuyến tính; chỉ lũy thừa/tích của tín hiệu mới làm mất.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 14** (mục `Câu hỏi #ea284a`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tinh-tuyen-tinh"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q028",
+        "type": "single_choice",
+        "question": {
+          "text": "Chọn đáp án đúng về tính chất của DFT với $x(n)$ là tín hiệu thực rời rạc và $X(k)$ là biến đổi DFT $N$ điểm ($X^*(k)$ là liên hợp phức của $X(k)$)?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Tất cả các đáp án trên đều đúng"
+          },
+          {
+            "id": "B",
+            "text": "$X(N-k)=X^*(k)$"
+          },
+          {
+            "id": "C",
+            "text": "$X(-k)=X^*(k)$"
+          },
+          {
+            "id": "D",
+            "text": "$X(N-k)=X(-k)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. Tất cả các đáp án trên đều đúng**\n\n### Lời giải từng bước\nVới $x(n)$ thực: $X^*(k)=\\left(\\sum_n x(n)W_N^{nk}\\right)^*=\\sum_n x(n)W_N^{-nk}=X(-k)$. Do DFT tuần hoàn chu kỳ $N$, $X(-k)=X(N-k)$. Từ đó $X(N-k)=X^*(k)$ và $X(-k)=X^*(k)$, đồng thời $X(N-k)=X(-k)$.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Cả ba đẳng thức đều là hệ quả của tính đối xứng liên hợp.\n**B – Đúng nhưng chưa đủ.** Chỉ là một trong ba tính chất.\n**C – Đúng nhưng chưa đủ.**\n**D – Đúng nhưng chưa đủ.**\n\n### Điểm dễ nhầm\nKhi đề có phương án \"tất cả các đáp án trên đều đúng\" và các đáp án kia đều là biến thể của cùng một tính chất đối xứng, hãy chọn \"tất cả\".\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 14** (mục `Câu hỏi #dbbe7a`): nguyên văn đề bài và 4 phương án.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 10** (đã đọc): định nghĩa DFT $X(k)=\\sum_{n=0}^{N-1}x(n)e^{-j\\frac{2\\pi}{N}nk}$; tính đối xứng $X(N-k)=X^*(k)$ suy ra trực tiếp từ $x(n)$ thực.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-15",
+          "dft",
+          "doi-xung"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "xltth-gk20241-q029",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho hai hệ thống có quan hệ vào-ra lần lượt như sau:\n\n- Hệ thống thứ nhất: $y(n)=2x(n)+x(n-1)$\n- Hệ thống thứ hai: $y(n)=2x(n)+2$\n\nPhát biểu nào sau đây về hai hệ thống là đúng?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Hệ thống thứ nhất là tuyến tính, hệ thống thứ hai là phi tuyến"
+          },
+          {
+            "id": "B",
+            "text": "Cả hai hệ thống là tuyến tính"
+          },
+          {
+            "id": "C",
+            "text": "Hệ thống thứ nhất là phi tuyến, hệ thống thứ hai là tuyến tính"
+          },
+          {
+            "id": "D",
+            "text": "Cả hai hệ thống là phi tuyến"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. Hệ thống thứ nhất là tuyến tính, hệ thống thứ hai là phi tuyến**\n\n### Lời giải từng bước\nHệ 1 là tổ hợp tuyến tính của $x(n)$ và $x(n-1)$ ⇒ tuyến tính.\n\nHệ 2 có số hạng hằng $+2$: với $x(n)=0$ đầu ra là $2\\neq 0$, phá tính đồng nhất ($x\\to 0$ phải cho $y\\to 0$) ⇒ phi tuyến.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Hệ 1 tuyến tính, hệ 2 phi tuyến.\n**B – Sai.** Hệ 2 có hằng số nên không tuyến tính.\n**C – Sai.** Ngược kết luận.\n**D – Sai.** Hệ 1 vẫn tuyến tính.\n\n### Điểm dễ nhầm\nTiêu chí nhanh: hệ tuyến tính phải cho đầu ra 0 khi đầu vào 0. Số hạng hằng (offset) luôn phá tính tuyến tính.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 15** (mục `Câu hỏi #3ca749`): nguyên văn đề bài và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tinh-tuyen-tinh"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-gk20241-q030",
+        "type": "single_choice",
+        "question": {
+          "text": "Biến đổi Fourier của tín hiệu rời rạc $x(n-k)$ sẽ là công thức nào sau đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$e^{-j\\omega k}X(e^{-j\\omega})$"
+          },
+          {
+            "id": "B",
+            "text": "$e^{j\\omega k}X(e^{-j\\omega})$"
+          },
+          {
+            "id": "C",
+            "text": "$e^{-j\\omega k}X(e^{j\\omega})$"
+          },
+          {
+            "id": "D",
+            "text": "$e^{j\\omega k}X(e^{j\\omega})$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. $e^{-j\\omega k}X(e^{j\\omega})$**\n\n### Lời giải từng bước\n$\\mathcal{F}\\{x(n-k)\\}=\\sum_n x(n-k)e^{-j\\omega n}$. Đổi biến $m=n-k$: $=\\sum_m x(m)e^{-j\\omega(m+k)}=e^{-j\\omega k}\\sum_m x(m)e^{-j\\omega m}=e^{-j\\omega k}X(e^{j\\omega})$.\n\nÝ nghĩa: trễ $k$ mẫu không đổi phổ biên độ, chỉ dịch phổ pha đi $-\\omega k$.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Đổi $\\omega\\to-\\omega$ (tương ứng đảo trục thời gian).\n**B – Sai.** Sai cả dấu của thừa số pha và của $\\omega$.\n**C – Đúng.** Đúng công thức dịch thời gian.\n**D – Sai.** Thừa số pha sai dấu.\n\n### Điểm dễ nhầm\nNhớ: trễ $k$ ⇒ nhân $e^{-j\\omega k}$; dấu trừ trong mũ đi với $k$, còn $X$ vẫn giữ $e^{j\\omega}$.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 15** (mục `Câu hỏi #2d15b3`): nguyên văn đề bài và 4 phương án.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 9** (đã đọc): $\\mathcal{F}\\{x(n-n_0)\\}=e^{-j\\omega n_0}X(e^{j\\omega})$, phổ biên độ không đổi, phổ pha dịch $-\\omega n_0$.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-15",
+          "tinh-chat-tre",
+          "dtft"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-gk20241-q031",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho tín hiệu $x(n)=(3/4)^n u(n)$. Phổ của tín hiệu sẽ là đáp án nào sau đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$X(e^{j\\omega})=\\dfrac{1}{1-3e^{-j\\omega}/4}$"
+          },
+          {
+            "id": "B",
+            "text": "$X(e^{j\\omega})=\\dfrac{1}{1-3e^{j\\omega}/4}$"
+          },
+          {
+            "id": "C",
+            "text": "$X(e^{j\\omega})=\\dfrac{1}{1+3e^{j\\omega}/4}$"
+          },
+          {
+            "id": "D",
+            "text": "Không tồn tại"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. $X(e^{j\\omega})=\\dfrac{1}{1-3e^{-j\\omega}/4}$**\n\n### Lời giải từng bước\n$X(e^{j\\omega})=\\sum_{n=0}^{\\infty}\\left(\\tfrac34\\right)^n e^{-j\\omega n}=\\dfrac{1}{1-\\frac34 e^{-j\\omega}}=\\dfrac{1}{1-3e^{-j\\omega}/4}$.\n\nVì $\\left|\\tfrac34\\right|<1$, chuỗi hội tụ với mọi $\\omega$ nên phổ tồn tại.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Đúng dấu và đúng hệ số $3/4$.\n**B – Sai.** Sai dấu mũ ($e^{+j\\omega}$).\n**C – Sai.** Sai dấu ở mẫu.\n**D – Sai.** $|a|=3/4<1$ nên DTFT tồn tại.\n\n### Điểm dễ nhầm\nĐiều kiện tồn tại DTFT của $a^n u(n)$ là $|a|<1$; ở đây $3/4<1$ nên \"Không tồn tại\" là bẫy.\n\n### Nguồn\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 18** (mục `Câu hỏi #298e35`): nguyên văn đề bài và 4 phương án.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 7** (đã đọc): cặp $a^n u(n)\\leftrightarrow \\frac{1}{1-ae^{-j\\omega}}$ với $|a|<1$.\n- **Xử lý tín hiệu - giữa kì 20241.pdf trang 18** (đề Kíp 2, mục `Câu hỏi #298e35`): nguồn của câu này.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài): lý thuyết nền cho phần tín hiệu – hệ thống rời rạc.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-15",
+          "dtft"
+        ],
+        "difficulty": "medium"
+      }
+    ]
+  }
+}
