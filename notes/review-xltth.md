@@ -157,3 +157,15 @@ với pack 1** (cùng một ngân hàng 45 câu, chỉ đổi mã và đảo th�
 `#c968fd`≈`#aed4df` (câu đã loại), `#fa5569`≈`#adcbfa`, `#45e107`≈`#ea11ce`, `#77747c`≈`#7ca8e8`.
 Trang 12–26 chưa khảo sát. Vì vậy không tạo pack riêng cho file này; nếu cần thì nên
 gộp phần còn lại sau khi khảo sát hết.
+
+## Bổ sung pack 2 (trang 11–13)
+
+Thêm 4 câu: `#397c40` (cách đọc dãy có mũi tên gốc thời gian), `#9` (hệ 3 khối: nối tiếp + song song),
+`#c21ae0` (biến đổi Z của `u(n)−u(n−N)`), `#11a8bd` (`|X(e^{jω})|` = phổ biên độ). Tổng pack 2 = 15 câu.
+
+- `#c21ae0`: bốn phương án đọc không rõ ở 100 dpi nên đã crop lại vùng phương án ở 400 dpi để đọc chính xác
+  (`(1+z^{−N})/(1+z^{−1})`, `(1−z^{−N})/(1−z^{−1})`, `(1+z^{N})/(1+z^{−1})`, `(1−z^{N})/(1+z^{−1})`).
+- Loại tiếp ở trang 11–14: `#e2`, `#662cb1` (FIR, Chương 3), `#f44ae3` (ảnh mờ, không phân biệt được
+  `1/(z−a)` với `z/(z−a)`), `#0e08f6`/sơ đồ khối trang 14 (ảnh cắt mất phần trên),
+  `#c875f6` (trùng nội dung q015 của pack 1), `#317ff5` (FIR loại I/IV, Chương 3).
+- **Còn lại chưa transcribe:** trang 14–20 (câu ~42–60) và trang 21–68 (ảnh chụp điện thoại).
