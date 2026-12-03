@@ -1,0 +1,659 @@
+{
+  "schemaVersion": 1,
+  "quiz": {
+    "id": "xlth-trac-nghiem-cuoi-ki-20231",
+    "title": "Xử lý tín hiệu (IT4172) – Trắc nghiệm cuối kì 2023.1 (Bài 1–16)",
+    "description": "15 câu trắc nghiệm, trích từ đề cuối kì 2023.1 (FinalExam-2023.1, MOOC soict.daotao.ai, 60 câu). 11 câu đầu thuộc phạm vi Bài 1–16 và 4 câu bổ sung ở trang 11–13 (Bài 3, 7, 8, 10, 15). Đề không có khoá đáp án và không hiển thị lựa chọn nào, nên từng đáp án được giải độc lập. Các câu trùng với pack 'xlth_trac_nghiem_chuong_1_2' đã loại; phần còn lại thuộc Chương 3 (bộ lọc số) hoặc đề khiếm khuyết — xem notes/review-xltth.md.",
+    "language": "vi",
+    "source": {
+      "type": "extracted_from_pdf",
+      "notes": "Nguồn: 'Xử lý tín hiệu - cuối kì 20231.pdf', trang 1–13 (ảnh chụp màn hình MOOC, 3 câu/trang, thang câu 1–60). Trang 21–68 của file là ảnh chụp lại màn hình bằng điện thoại (lóa, nghiêng) của một lượt làm khác, chưa được transcribe. Không có marker đáp án: không annotation, không nút radio nào được chọn trong các ảnh chụp sạch."
+    },
+    "settings": {
+      "shuffleQuestions": true,
+      "shuffleChoices": true,
+      "showExplanationAfterAnswer": true
+    },
+    "questions": [
+      {
+        "id": "xltth-ck20231-q001",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho hai tín hiệu $x_1(n)=\\left(\\tfrac{1}{2}\\right)^n u(n)$ và $x_2(n)=3^n u(n)$. Phát biểu nào sau đây là đúng về hai tín hiệu?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Cả hai tín hiệu đều bị chặn"
+          },
+          {
+            "id": "B",
+            "text": "Tín hiệu $x_1(n)$ bị chặn, tín hiệu $x_2(n)$ không bị chặn"
+          },
+          {
+            "id": "C",
+            "text": "Tín hiệu $x_1(n)$ không bị chặn, tín hiệu $x_2(n)$ bị chặn"
+          },
+          {
+            "id": "D",
+            "text": "Cả hai tín hiệu đều không bị chặn"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. Tín hiệu $x_1(n)$ bị chặn, tín hiệu $x_2(n)$ không bị chặn**\n\n### Lời giải từng bước\nTín hiệu bị chặn nếu tồn tại $M$ để $|x(n)|\\le M$ với mọi $n$.\n\n$|x_1(n)|=(1/2)^n\\le 1$ với mọi $n\\ge0$ ⇒ bị chặn.\n\n$|x_2(n)|=3^n\\to\\infty$ ⇒ không bị chặn.\n\n### Phân tích từng lựa chọn\n**A – Sai.** $x_2$ tăng vô hạn.\n**B – Đúng.** $x_1$ bị chặn bởi 1, $x_2$ không bị chặn.\n**C – Sai.** Đảo ngược kết luận.\n**D – Sai.** $x_1$ vẫn bị chặn.\n\n### Điểm dễ nhầm\n$|a|<1$ ⇒ $a^n u(n)$ bị chặn; $|a|>1$ ⇒ không bị chặn (và không có DTFT).\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 1** (mục `Question #cfdc1e`): nguyên văn đề và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-3",
+          "tin-hieu-bi-chan"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ck20231-q002",
+        "type": "single_choice",
+        "question": {
+          "text": "Tín hiệu $a^n u(n)$ sẽ có biến đổi Z nào sau đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$X(z)=\\dfrac{z}{z-a}$ với $|z|<|a|$"
+          },
+          {
+            "id": "B",
+            "text": "$X(z)=\\dfrac{z}{z-a}$ với $|z|>|a|$"
+          },
+          {
+            "id": "C",
+            "text": "$X(z)=\\dfrac{z}{z+a}$ với $|z|<|a|$"
+          },
+          {
+            "id": "D",
+            "text": "$X(z)=\\dfrac{z}{z+a}$ với $|z|>|a|$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. $X(z)=\\dfrac{z}{z-a}$ với $|z|>|a|$**\n\n### Lời giải từng bước\n$X(z)=\\sum_{n=0}^{\\infty}a^n z^{-n}=\\dfrac{1}{1-az^{-1}}=\\dfrac{z}{z-a}$. Chuỗi hội tụ khi $|az^{-1}|<1$, tức $|z|>|a|$; ROC là miền ngoài vòng tròn bán kính $|a|$ và không chứa điểm cực $z=a$.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Đúng biểu thức nhưng ROC sai (tín hiệu nhân quả ⇒ ROC ngoài vòng tròn).\n**B – Đúng.** Đúng biểu thức và ROC.\n**C – Sai.** Sai dấu điểm cực và sai ROC.\n**D – Sai.** Sai dấu điểm cực ($z=-a$).\n\n### Điểm dễ nhầm\nTín hiệu nhân quả ⇒ ROC là $|z|>r$; điểm cực $z=a$ phải nằm **ngoài** ROC.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 2** (mục `Question #8806d2`): nguyên văn đề và 4 phương án.\n- **Bài 7 – Phép biến đổi Z và miền hội tụ, trang 11** (đã đọc): ví dụ $x(n)=a^n u(n)$ có $X(z)=\\dfrac{z}{z-a}$, ROC $|z|>|a|$, điểm không $z=0$, điểm cực $z=a$.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-7",
+          "bien-doi-z",
+          "roc"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ck20231-q003",
+        "type": "single_choice",
+        "question": {
+          "text": "Biến đổi Z một phía của tín hiệu $u(n)$ là?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$ZT^+\\{u(n)\\}=\\dfrac{z}{z-1}$, $|z|>1$"
+          },
+          {
+            "id": "B",
+            "text": "$ZT^+\\{u(n)\\}=\\dfrac{1}{a-1}$, $|a|>1$"
+          },
+          {
+            "id": "C",
+            "text": "$ZT^+\\{u(n)\\}=\\dfrac{z}{z-1}$, $|z|<1$"
+          },
+          {
+            "id": "D",
+            "text": "$ZT^+\\{u(n)\\}=\\dfrac{1}{z-1}$, $|z|<1$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. $ZT^+\\{u(n)\\}=\\dfrac{z}{z-1}$, $|z|>1$**\n\n### Lời giải từng bước\n$ZT^+\\{u(n)\\}=\\sum_{n=0}^{\\infty}1\\cdot z^{-n}=\\dfrac{1}{1-z^{-1}}=\\dfrac{z}{z-1}$, hội tụ khi $|z|>1$.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Đúng biểu thức và ROC.\n**B – Sai.** Không có tham số $a$ nào trong đề, và dạng $1/(a-1)$ sai.\n**C – Sai.** ROC sai: $|z|<1$ thì chuỗi $\\sum z^{-n}$ phân kỳ.\n**D – Sai.** Sai dạng biểu thức và sai ROC.\n\n### Điểm dễ nhầm\n$u(n)$ là tín hiệu nhân quả nên ROC nằm **ngoài** vòng tròn đơn vị ($|z|>1$), không phải $|z|<1$.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 4** (mục `Question #f08e5a`): nguyên văn đề và 4 phương án.\n- **Bài 13 – Phép biến đổi Z một phía, trang 4** (đã đọc): định nghĩa $X^+(z)=\\sum_{n=0}^{\\infty}x(n)z^{-n}$.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-13",
+          "z-mot-phia"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ck20231-q004",
+        "type": "single_choice",
+        "question": {
+          "text": "$h(n)$ nào sau đây là đáp ứng xung của hệ thống TTBB **và nhân quả**?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$h(n)=u(n+1)$"
+          },
+          {
+            "id": "B",
+            "text": "$h(n)=-u(-n-1)$"
+          },
+          {
+            "id": "C",
+            "text": "$h(n)=-u(n-1)$"
+          },
+          {
+            "id": "D",
+            "text": "$h(n)=-u(n+1)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. $h(n)=-u(n-1)$**\n\n### Lời giải từng bước\nHệ nhân quả khi $h(n)=0$ với mọi $n<0$.\n\n- $-u(n-1)$ khác 0 từ $n=1$ trở đi ⇒ $h(n)=0$ với $n<0$ ✓\n- $u(n+1)$ và $-u(n+1)$ khác 0 từ $n=-1$ ⇒ có mẫu ở $n=-1$ ⇒ không nhân quả.\n- $-u(-n-1)$ khác 0 khi $n\\le-1$ ⇒ phản nhân quả.\n\n### Phân tích từng lựa chọn\n**A – Sai.** $h(-1)=-1\\neq0$.\n**B – Sai.** $h(n)\\neq0$ với $n<0$ ⇒ phản nhân quả.\n**C – Đúng.** $h(n)=0\\ \\forall n<0$.\n**D – Sai.** $h(-1)=-1\\neq0$.\n\n### Điểm dễ nhầm\nChỉ cần kiểm tra mẫu tại $n=-1$: nếu $h(-1)=0$ thì chưa kết luận được, phải kiểm $h(n)=0$ với **mọi** $n<0$.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 4** (mục `Question #92093c`): nguyên văn đề và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-5",
+          "nhan-qua",
+          "dap-ung-xung"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ck20231-q005",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho hai hệ thống TTBB nhân quả có quan hệ vào-ra lần lượt là\n\n- Hệ thống thứ nhất: $y(n)=x(n)+3x(n-1)$\n- Hệ thống thứ hai: $y(n)-2y(n-1)=x(n)$\n\nĐâu là phát biểu đúng về tính ổn định của hai hệ thống?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Hệ thống thứ nhất không ổn định, hệ thống thứ hai ổn định"
+          },
+          {
+            "id": "B",
+            "text": "Hệ thống thứ nhất ổn định, hệ thống thứ hai không ổn định"
+          },
+          {
+            "id": "C",
+            "text": "Cả hai hệ thống đều ổn định"
+          },
+          {
+            "id": "D",
+            "text": "Cả hai hệ thống đều không ổn định"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. Hệ thống thứ nhất ổn định, hệ thống thứ hai không ổn định**\n\n### Lời giải từng bước\nHệ 1 là FIR: $h(n)=\\delta(n)+3\\delta(n-1)$, $\\sum|h(n)|=4<\\infty$ ⇒ ổn định.\n\nHệ 2: $H(z)=\\dfrac{1}{1-2z^{-1}}=\\dfrac{z}{z-2}$ có điểm cực $z=2$, nằm ngoài vòng tròn đơn vị. Với hệ nhân quả, điều này ⇒ không ổn định (đáp ứng xung $2^n u(n)$ tăng vô hạn).\n\n### Phân tích từng lựa chọn\n**A – Sai.** Đảo ngược kết luận.\n**B – Đúng.** FIR ổn định; cực $z=2$ làm hệ 2 không ổn định.\n**C – Sai.** Hệ 2 có cực ngoài vòng tròn đơn vị.\n**D – Sai.** Hệ 1 ổn định.\n\n### Điểm dễ nhầm\nHệ nhân quả ổn định ⇔ **mọi điểm cực nằm trong** vòng tròn đơn vị. Ở đây $|z|=2>1$.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 5** (mục `Question #d44a7a`): nguyên văn đề và 4 phương án.\n- **Bài 12 – Khảo sát tính nhân quả, ổn định trên miền Z, trang 7** (đã đọc): hệ nhân quả và ổn định ⇔ các điểm cực của $H(z)$ nằm trong vòng tròn đơn vị.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-12",
+          "on-dinh",
+          "diem-cuc"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ck20231-q006",
+        "type": "single_choice",
+        "question": {
+          "text": "Phép tính tổng chập làm nhiệm vụ nào sau đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Xác định năng lượng của tín hiệu"
+          },
+          {
+            "id": "B",
+            "text": "Xác định công suất của tín hiệu"
+          },
+          {
+            "id": "C",
+            "text": "Không có đáp án nào đúng"
+          },
+          {
+            "id": "D",
+            "text": "Xác định đáp ứng của hệ thống TTBB khi biết tín hiệu vào và đáp ứng xung"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "D"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**D. Xác định đáp ứng của hệ thống TTBB khi biết tín hiệu vào và đáp ứng xung**\n\n### Lời giải từng bước\nVới hệ TTBB: $y(n)=x(n)*h(n)$. Tổng chập là công cụ tính đầu ra từ tín hiệu vào $x(n)$ và đáp ứng xung $h(n)$ (tương đương $Y(z)=X(z)H(z)$).\n\n### Phân tích từng lựa chọn\n**A – Sai.** Năng lượng là $\\sum|x(n)|^2$, không dùng tổng chập.\n**B – Sai.** Công suất trung bình cũng không tính bằng tổng chập.\n**C – Sai.** Đã có đáp án đúng.\n**D – Đúng.** Đúng vai trò của tổng chập.\n\n### Điểm dễ nhầm\nTổng chập không dùng để đo năng lượng/công suất — nó mô tả **quan hệ vào–ra** của hệ TTBB.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 5** (mục `Question #48bcb3`): nguyên văn đề và 4 phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-4",
+          "tong-chap"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ck20231-q007",
+        "type": "single_choice",
+        "question": {
+          "text": "Trong sơ đồ biểu diễn hệ thống TTBB, khối $z^{-1}$ là ký hiệu cho phần tử nào sau đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Phần tử nghịch đảo"
+          },
+          {
+            "id": "B",
+            "text": "Phần tử trễ"
+          },
+          {
+            "id": "C",
+            "text": "Phần tử tích phân"
+          },
+          {
+            "id": "D",
+            "text": "Phần tử vi phân"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. Phần tử trễ**\n\n### Lời giải từng bước\nNhân với $z^{-1}$ trên miền Z tương ứng với trễ 1 mẫu trên miền thời gian: $x(n)\\to x(n-1)$. Vì vậy khối $z^{-1}$ (hay $D$) trong sơ đồ là phần tử trễ 1 mẫu.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Không có phần tử \"nghịch đảo\" trong sơ đồ chuẩn.\n**B – Đúng.** $z^{-1}$ ⇔ trễ 1 mẫu.\n**C – Sai.** Tích phân là phép toán miền liên tục.\n**D – Sai.** Vi phân cũng là phép toán miền liên tục.\n\n### Điểm dễ nhầm\nTrên sơ đồ, khối ghi $z^{-1}$ hoặc $D$ (delay) đều là **một mẫu trễ**, không phải phép chia hay nghịch đảo.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 6** (mục `Question #d90b25`): nguyên văn đề và 4 phương án.\n- **Bài 10 – Thực hiện hệ thống trên miền Z, trang 5–7** (đã đọc): sơ đồ hệ thống dùng các khối $z^{-1}$ (trễ) và các khối hệ số, cộng.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-10",
+          "so-do-he-thong",
+          "tre"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ck20231-q008",
+        "type": "single_choice",
+        "question": {
+          "text": "Phép biến đổi Fourier rời rạc DFT của dãy $x(n)$ có chiều dài $N$ mẫu (chỉ số từ $0$ đến $N-1$) được tính theo công thức nào sau đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$X(k)=\\sum_{n=0}^{N-1}x(n)e^{j2\\pi nk/N}$"
+          },
+          {
+            "id": "B",
+            "text": "$X(k)=\\sum_{n=0}^{N-1}x(n)e^{j2\\pi Nnk}$"
+          },
+          {
+            "id": "C",
+            "text": "$X(k)=\\sum_{n=0}^{N-1}x(n)e^{-j2\\pi nk/N}$"
+          },
+          {
+            "id": "D",
+            "text": "$X(k)=\\sum_{n=0}^{N-1}x(n)e^{-j2\\pi Nnk}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. $X(k)=\\sum_{n=0}^{N-1}x(n)e^{-j2\\pi nk/N}$**\n\n### Lời giải từng bước\nDFT là DTFT lấy tại $N$ tần số rời rạc $\\omega_k=2\\pi k/N$: $X(k)=\\sum_{n=0}^{N-1}x(n)e^{-j\\omega_k n}=\\sum_{n=0}^{N-1}x(n)e^{-j2\\pi nk/N}$, với $0\\le k\\le N-1$.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Dấu mũ phải là dấu trừ (phân tích), không phải dấu cộng.\n**B – Sai.** Thừa số $N$ ở tử số sai vị trí (đúng là $2\\pi nk/N$).\n**C – Đúng.** Đúng công thức phân tích DFT.\n**D – Sai.** $2\\pi Nnk$ sai — không phải tần số rời rạc $2\\pi k/N$.\n\n### Điểm dễ nhầm\nNhớ cặp: phân tích (thuận) dùng $e^{-j2\\pi nk/N}$, tổng hợp (ngược) dùng $e^{+j2\\pi nk/N}$ và có hệ số $1/N$.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 6** (mục `Question #ffc532`): nguyên văn đề và 4 phương án.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 10** (đã đọc): $X(k)=\\sum_{n=0}^{N-1}x(n)e^{-j\\frac{2\\pi}{N}nk}$ và $x(n)=\\frac{1}{N}\\sum_{k=0}^{N-1}X(k)e^{j\\frac{2\\pi}{N}nk}$.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-15",
+          "dft"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ck20231-q009",
+        "type": "single_choice",
+        "question": {
+          "text": "Biến đổi Fourier của tín hiệu rời rạc $\\delta(n-1)$ sẽ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$X(e^{j\\omega})=e^{-j\\omega}$"
+          },
+          {
+            "id": "B",
+            "text": "$X(e^{j\\omega})=e^{j\\omega}$"
+          },
+          {
+            "id": "C",
+            "text": "$X(e^{j\\omega})=-e^{-j\\omega}$"
+          },
+          {
+            "id": "D",
+            "text": "$X(e^{j\\omega})=-e^{j\\omega}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. $X(e^{j\\omega})=e^{-j\\omega}$**\n\n### Lời giải từng bước\n$X(e^{j\\omega})=\\sum_n \\delta(n-1)e^{-j\\omega n}$. Chỉ số hạng $n=1$ khác 0: $X=e^{-j\\omega}\\cdot1=e^{-j\\omega}$.\n\nPhổ biên độ $|X|=1$ với mọi $\\omega$, phổ pha $-\\omega$.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Dịch phải 1 mẫu ⇒ nhân $e^{-j\\omega}$.\n**B – Sai.** $e^{+j\\omega}$ ứng với $\\delta(n+1)$ (dịch trái).\n**C – Sai.** Không có dấu trừ.\n**D – Sai.** Sai cả dấu pha và dấu âm.\n\n### Điểm dễ nhầm\n$\\delta(n-n_0)\\leftrightarrow e^{-j\\omega n_0}$; $n_0=1$ cho $e^{-j\\omega}$. Đừng lẫn với dấu cộng.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 7** (mục `Question #3e261a`): nguyên văn đề và 4 phương án.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 5 và trang 9** (đã đọc): ví dụ $x(n)=\\delta(n-2)$ có $X(\\omega)=e^{-j2\\omega}$; tính chất trễ $e^{-j\\omega n_0}X(e^{j\\omega})$.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-15",
+          "dtft",
+          "tinh-chat-tre"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ck20231-q010",
+        "type": "single_choice",
+        "question": {
+          "text": "Hãy chọn cách trả lời đúng và đầy đủ nhất cho phát biểu: \"Tín hiệu số là tín hiệu ...\"",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Có thời gian liên tục và biên độ rời rạc"
+          },
+          {
+            "id": "B",
+            "text": "Có thời gian liên tục và biên độ liên tục"
+          },
+          {
+            "id": "C",
+            "text": "Có thời gian rời rạc và biên độ rời rạc"
+          },
+          {
+            "id": "D",
+            "text": "Có thời gian rời rạc và biên độ liên tục"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. Có thời gian rời rạc và biên độ rời rạc**\n\n### Lời giải từng bước\nTín hiệu số = tín hiệu rời rạc (lấy mẫu, thời gian rời rạc) **và** đã lượng tử hóa (biên độ rời rạc, mã hóa thành số). Tín hiệu chỉ rời rạc thời gian nhưng biên độ vẫn liên tục mới là tín hiệu rời rạc, chưa phải tín hiệu số.\n\n### Phân tích từng lựa chọn\n**A – Sai.** Thời gian liên tục thì không phải tín hiệu số.\n**B – Sai.** Đây là tín hiệu liên tục/tương tự.\n**C – Đúng.** Rời rạc cả hai chiều.\n**D – Sai.** Đây là tín hiệu rời rạc (chưa lượng tử hóa).\n\n### Điểm dễ nhầm\nThứ tự: liên tục → (lấy mẫu) → rời rạc → (lượng tử hóa + mã hóa) → số.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 8** (mục `Question #d0c504`): nguyên văn đề và 4 phương án.\n- **Bài 1 – Các khái niệm cơ bản** (slide IT4172): phân biệt tín hiệu liên tục, rời rạc, tương tự và số.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-1",
+          "phan-loai-tin-hieu"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ck20231-q011",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống được mô tả bởi phương trình sai phân $\\sum_{k=0}^{N}a_ky(n-k)=\\sum_{r=0}^{M}b_rx(n-r)$ là hệ thống truy hồi nếu:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$N\\ge0,\\ M>0$"
+          },
+          {
+            "id": "B",
+            "text": "$N>0,\\ M>0$"
+          },
+          {
+            "id": "C",
+            "text": "$N=0,\\ M>0$"
+          },
+          {
+            "id": "D",
+            "text": "$N\\le0,\\ M>0$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. $N>0,\\ M>0$**\n\n### Lời giải từng bước\nHệ truy hồi (recursive) là hệ mà đầu ra phụ thuộc cả các giá trị **quá khứ của đầu ra**, tức phương trình có ít nhất một hệ số $a_k$ với $k\\ge1$: $N>0$.\n\nNếu $N=0$ thì $y(n)$ chỉ phụ thuộc $x$, hệ không truy hồi (FIR).\n\n### Phân tích từng lựa chọn\n**A – Sai.** $N\\ge0$ bao gồm $N=0$, khi đó hệ không truy hồi.\n**B – Đúng.** $N>0$ ⇒ có $y(n-1),y(n-2),\\dots$ ở vế trái.\n**C – Sai.** $N=0$ là hệ không truy hồi.\n**D – Sai.** $N\\le0$ cũng bao gồm $N=0$.\n\n### Điểm dễ nhầm\nTruy hồi ⇔ vế trái có mẫu quá khứ của $y$ ⇔ bậc mẫu số $N>0$. $M$ chỉ nói về số mẫu quá khứ của đầu vào.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 10** (mục `Question #779`): nguyên văn đề và 4 phương án.\n- **Bài 6 – Thực hiện hệ thống rời rạc** và **Bài 11 – Hàm truyền đạt** (slide IT4172): dạng tổng quát $\\sum_{k=0}^{N}a_ky(n-k)=\\sum_{r=0}^{M}b_rx(n-r)$; $N>0$ tương ứng hệ có phản hồi (IIR).\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-6",
+          "truy-hoi",
+          "phuong-trinh-sai-phan"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ck20231-q012",
+        "type": "single_choice",
+        "question": {
+          "text": "Biểu diễn tín hiệu $x(n)$ bằng dãy số sau: $x(n)=\\{5,\\ 3.5,\\ 4,\\ 2,\\ 2\\}$ với mũi tên chỉ vào giá trị $4$. Biểu diễn trên cho chúng ta biết các giá trị sau:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$x(-2)=5;\\ x(-1)=3.5;\\ x(0)=4;\\ x(1)=2;\\ x(2)=2$"
+          },
+          {
+            "id": "B",
+            "text": "$x(-3)=5;\\ x(-2)=3.5;\\ x(-1)=4;\\ x(0)=2;\\ x(1)=2$"
+          },
+          {
+            "id": "C",
+            "text": "$x(1)=5;\\ x(2)=3.5;\\ x(3)=4;\\ x(4)=2;\\ x(5)=2$"
+          },
+          {
+            "id": "D",
+            "text": "$x(0)=5;\\ x(1)=3.5;\\ x(2)=4;\\ x(3)=2;\\ x(4)=2$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. $x(-2)=5;\\ x(-1)=3.5;\\ x(0)=4;\\ x(1)=2;\\ x(2)=2$**\n\n### Lời giải từng bước\nMũi tên (gốc thời gian) đặt tại phần tử thứ ba, tức $x(0)=4$. Các phần tử bên trái ứng với chỉ số âm: $x(-1)=3.5$, $x(-2)=5$; bên phải: $x(1)=2$, $x(2)=2$.\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Khớp đúng gốc thời gian tại $4$.\n**B – Sai.** Dịch gốc sang trái 1 mẫu ($x(-1)=4$).\n**C – Sai.** Dịch gốc sang phải, dùng toàn chỉ số dương.\n**D – Sai.** Bỏ mũi tên, coi phần tử đầu là $x(0)$.\n\n### Điểm dễ nhầm\nVị trí mũi tên quyết định toàn bộ chỉ số. Ở đây mũi tên ở phần tử thứ 3 ⇒ $x(0)=4$.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 12** (mục `Câu hỏi #397c40`): nguyên văn đề và các phương án.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (tài liệu tham khảo mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-1",
+          "bai-3",
+          "bieu-dien-day"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ck20231-q013",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho ba hệ thống TTBB có đáp ứng xung lần lượt là $h_1(n)=0.5\\delta(n)+\\delta(n-1)$, $h_2(n)=\\delta(n)+1.5\\delta(n-1)$ và $h_3(n)=0.5\\delta(n)+0.5\\delta(n-1)$ được mắc như hình vẽ ($h_1$ nối tiếp với cụm $h_2$ song song $h_3$). Hãy xác định đáp ứng xung $h(n)$ của hệ thống tương đương với 3 hệ thống trên?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$h(n)=\\delta(n)+2.25\\delta(n-1)-0.75\\delta(n-2)$"
+          },
+          {
+            "id": "B",
+            "text": "$h(n)=\\delta(n-1)+2.25\\delta(n-2)+0.75\\delta(n-3)$"
+          },
+          {
+            "id": "C",
+            "text": "$h(n)=0.75\\delta(n)+2.5\\delta(n-1)+2\\delta(n-2)$"
+          },
+          {
+            "id": "D",
+            "text": "$h(n)=0.75\\delta(n-1)+2.5\\delta(n-2)+2\\delta(n-3)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**C. $h(n)=0.75\\delta(n)+2.5\\delta(n-1)+2\\delta(n-2)$**\n\n### Lời giải từng bước\nCụm song song: $h_{23}=h_2+h_3=(1+0.5)\\delta(n)+(1.5+0.5)\\delta(n-1)=1.5\\delta(n)+2\\delta(n-1)$.\n\nNối tiếp với $h_1$: $h=h_1*h_{23}$ với hệ số $[0.5,\\ 1]$ và $[1.5,\\ 2]$:\n- $h(0)=0.5\\cdot1.5=0.75$\n- $h(1)=0.5\\cdot2+1\\cdot1.5=2.5$\n- $h(2)=1\\cdot2=2$\n\n### Phân tích từng lựa chọn\n**A – Sai.** Dấu trừ ở mẫu $n-2$ không thể xuất hiện khi mọi hệ số đều dương.\n**B – Sai.** Đúng hệ số nhưng bị dời 1 mẫu.\n**C – Đúng.** Khớp $0.75;\\ 2.5;\\ 2$.\n**D – Sai.** Đúng hệ số nhưng dời phải 1 mẫu.\n\n### Điểm dễ nhầm\nLàm đúng thứ tự: cộng ở nhánh song song **trước**, rồi mới tổng chập với nhánh nối tiếp.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 11** (mục `Câu hỏi #9`): nguyên văn đề và các phương án.\n- **Bài 10 – Thực hiện hệ thống trên miền Z, trang 5–6** (đã đọc): nối tiếp $H=H_1H_2$, song song $H=H_1+H_2$.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-10",
+          "noi-tiep",
+          "song-song"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "xltth-ck20231-q014",
+        "type": "single_choice",
+        "question": {
+          "text": "Xác định biến đổi z của $x(n)=u(n)-u(n-N)$?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$\\dfrac{1+z^{-N}}{1+z^{-1}}$"
+          },
+          {
+            "id": "B",
+            "text": "$\\dfrac{1-z^{-N}}{1-z^{-1}}$"
+          },
+          {
+            "id": "C",
+            "text": "$\\dfrac{1+z^{N}}{1+z^{-1}}$"
+          },
+          {
+            "id": "D",
+            "text": "$\\dfrac{1-z^{N}}{1+z^{-1}}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**B. $X(z)=\\dfrac{1-z^{-N}}{1-z^{-1}}$**\n\n### Lời giải từng bước\nDùng tính chất trễ: $X(z)=Z\\{u(n)\\}-Z\\{u(n-N)\\}=\\dfrac{1}{1-z^{-1}}-z^{-N}\\dfrac{1}{1-z^{-1}}=\\dfrac{1-z^{-N}}{1-z^{-1}}$.\n\nĐây là biến đổi Z của $\\mathrm{rect}_N(n)$ (N mẫu bằng 1 từ $n=0$ đến $N-1$).\n\n### Phân tích từng lựa chọn\n**A – Sai.** Cả tử và mẫu đều mang dấu cộng: $(1+z^{-N})/(1+z^{-1})$.\n**B – Đúng.** Đúng công thức của xung chữ nhật dài $N$.\n**C – Sai.** Lũy thừa ở tử là $z^{N}$ (số mũ dương) và mẫu sai dấu.\n**D – Sai.** Tử dùng $z^{N}$ thay vì $z^{-N}$ và mẫu sai dấu.\n\n### Điểm dễ nhầm\nNhớ cặp: $\\mathrm{rect}_N(n)\\leftrightarrow\\dfrac{1-z^{-N}}{1-z^{-1}}$; dấu trừ xuất hiện ở **tử** vì $x(n)$ là hiệu hai bậc thang.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 11** (mục `Câu hỏi #c21ae0`): nguyên văn đề và các phương án.\n- **Bài 8 – Các tính chất của biến đổi Z, trang 6** (đã đọc): ví dụ $x(n)=\\mathrm{rect}_N(n)=u(n)-u(n-N)$ cho $X(z)=\\dfrac{1-z^{-N}}{1-z^{-1}}$.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-8",
+          "tinh-chat-tre",
+          "rect"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ck20231-q015",
+        "type": "single_choice",
+        "question": {
+          "text": "Ký hiệu $|X(e^{j\\omega})|$ biểu diễn:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Phổ biên độ của tín hiệu $x(n)$"
+          },
+          {
+            "id": "B",
+            "text": "Đáp ứng tần số của hệ thống"
+          },
+          {
+            "id": "C",
+            "text": "Đáp ứng biên độ tần số của hệ thống"
+          },
+          {
+            "id": "D",
+            "text": "Phổ của tín hiệu $x(n)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\n**A. Phổ biên độ của tín hiệu $x(n)$**\n\n### Lời giải từng bước\nVới tín hiệu $x(n)$, $X(e^{j\\omega})$ là phổ (DTFT); môđun $|X(e^{j\\omega})|$ là **phổ biên độ** (magnitude spectrum), còn $\\arg X(e^{j\\omega})$ là phổ pha. Đáp ứng biên độ là khái niệm dành cho **hệ thống** ($|H(e^{j\\omega})|$).\n\n### Phân tích từng lựa chọn\n**A – Đúng.** Đúng thuật ngữ cho tín hiệu.\n**B – Sai.** Đáp ứng tần số là $H(e^{j\\omega})$, không phải môđun của phổ tín hiệu.\n**C – Sai.** \"Đáp ứng biên độ\" dùng cho hệ thống, không dùng cho tín hiệu.\n**D – Sai.** \"Phổ\" là $X(e^{j\\omega})$ (số phức), không chỉ phần biên độ.\n\n### Điểm dễ nhầm\nTín hiệu ⇒ **phổ** biên độ/pha; hệ thống ⇒ **đáp ứng** biên độ/pha. Đừng trộn hai bộ thuật ngữ.\n\n### Nguồn\n- **Xử lý tín hiệu - cuối kì 20231.pdf trang 13** (mục `Câu hỏi #11a8bd`): nguyên văn đề và các phương án.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 4** (đã đọc): $X(e^{j\\omega})=R(\\omega)e^{j\\varphi(\\omega)}$ với $R(\\omega)=|X(e^{j\\omega})|$ là phổ biên độ, $\\varphi(\\omega)$ là phổ pha.",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "chuong-2",
+          "bai-15",
+          "pho-bien-do",
+          "dtft"
+        ],
+        "difficulty": "easy"
+      }
+    ]
+  }
+}
