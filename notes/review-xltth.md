@@ -169,3 +169,47 @@ Thêm 4 câu: `#397c40` (cách đọc dãy có mũi tên gốc thời gian), `#9
   `1/(z−a)` với `z/(z−a)`), `#0e08f6`/sơ đồ khối trang 14 (ảnh cắt mất phần trên),
   `#c875f6` (trùng nội dung q015 của pack 1), `#317ff5` (FIR loại I/IV, Chương 3).
 - **Còn lại chưa transcribe:** trang 14–20 (câu ~42–60) và trang 21–68 (ảnh chụp điện thoại).
+
+---
+
+# Pack 3 — `xlth_on_tap_50_cau_chuong_1_2.json` (50 câu SINH)
+
+Đây là pack **câu sinh** (không trích nguyên văn đề), soạn theo đúng phong cách các đề đã khảo sát
+(câu ngắn, 4 phương án, ưu tiên tính toán), giới hạn **Bài 1–16**:
+41 câu `single_choice` + 9 câu `multiple_choice` (chọn nhiều đáp án).
+
+Vì là câu sinh, pack **cố ý không tuân** `authoring-contract.md` §2 (không có marker đáp án trong nguồn)
+và không có hình (nguồn không có hình tương ứng). Người duyệt cần quyết định có nhận pack sinh hay không;
+hai pack trước (46 câu trích đề) vẫn giữ nguyên và không bị ảnh hưởng.
+
+## Kiểm chứng đáp án (chạy bằng script, không phải suy đoán)
+
+`scratch` không có trong repo nên kiểm tra được thực hiện bằng Python/NumPy:
+
+| nội dung | phép kiểm | kết quả |
+|---|---|---|
+| tổng chập `{1,2}*{1,1,1}` | `conv` | `[1,3,3,2]` |
+| `{1,−1}*{1,1}` | `conv` | `[1,0,−1]` |
+| song song `h1+h2` | cộng mẫu | `[2,0]` |
+| hệ 3 khối | `0.5×1.5`, `0.5×2+1×1.5`, `1×2` | `0.75, 2.5, 2` |
+| DFT `{1,1,1,1}`, N=4 | `np.fft.fft` | `[4,0,0,0]` |
+| năng lượng `δ(n)+2δ(n−1)` | `1²+2²` | 5 |
+| công suất `3e^{jπn/4}` | `|A|²` | 9 |
+| chu kỳ `cos(0.2πn)` | `2π/ω0` | 10 |
+| `cos(200πt)`, Fs=500 | `ω=2πF/Fs` | `0.4π` |
+| `cos(100πt)`, Fs=250 | `N=2π/ω0` | 5 |
+| Nyquist `2cos(40πt)+sin(120πt)` | `2Fmax` | 120 Hz |
+| trùm phổ 30 Hz, Fs=100 | so dãy mẫu 70 Hz vs 30 Hz | trùng khớp |
+| `cos(0.6πn)`, Fs=200 | `F=ω0Fs/2π` | 60 Hz |
+| `Z{a^n u(n)}` | so tổng với `z/(z−a)` tại z=2.3 | khớp |
+| `Z{n a^n u(n)}` | so tổng với `0.5z^{-1}/(1−0.5z^{-1})²` tại z=1.7; 2.3; 3.1 | khớp |
+| điều kiện ổn định bậc 2 | `|a2|<1`, `a1<1+a2`, `a1>−1−a2` | đúng |
+| mũi tên tại 3.5 trong `{5,3.5,4,2,2}` | chỉ số | `x(1)=4` |
+
+Các câu lý thuyết (nhân quả, ổn định, ROC, tính chất Z/DFT, đáp ứng tần số, chuỗi Fourier) được đối chiếu
+với trang slide ghi trong mục "Nguồn" của từng câu.
+
+## Đã dedupe
+
+Không dùng lại nguyên văn câu nào của pack 1/pack 2. Các câu cùng chủ đề nhưng khác tham số hoặc khác dạng
+(ví dụ "Z của $2^nu(n)$" thay cho "$a^nu(n)$"; câu chọn nhiều đáp án về ổn định) được giữ vì không trùng nội dung.

@@ -1,0 +1,2231 @@
+{
+  "schemaVersion": 1,
+  "quiz": {
+    "id": "xlth-on-tap-50-cau-chuong-1-2",
+    "title": "Xử lý tín hiệu (IT4172) – 50 câu trắc nghiệm ôn tập Chương 1–2",
+    "description": "50 câu trắc nghiệm (41 câu một đáp án + 9 câu chọn nhiều đáp án) do trợ lý soạn theo đúng phong cách đề thi IT4172 đã khảo sát (câu ngắn, 4 phương án, nhiều câu tính toán), giới hạn ở Bài 1–16: Chương 1 (tín hiệu, lấy mẫu, hệ thống TTBB, nhân quả – ổn định, thực hiện hệ thống) và Chương 2 (biến đổi Z và ROC, tính chất, Z ngược, hàm truyền đạt, nhân quả/ổn định trên miền Z, Z một phía, chuỗi Fourier, DTFT/DFT/FFT, đáp ứng tần số). Đây là câu SINH, không trích nguyên văn đề; đáp án được giải và kiểm tra độc lập bằng script (xem notes/review-xltth.md).",
+    "language": "vi",
+    "source": {
+      "type": "synthesized_in_exam_style",
+      "notes": "Câu sinh theo phong cách 'Xử lý tín hiệu - giữa kì 20241.pdf' và 'Xử lý tín hiệu - cuối kì 20231.pdf' (cùng môn IT4172): câu ngắn, 4 phương án A–D, ưu tiên tính toán (tổng chập, chu kỳ lấy mẫu, ROC, cực/không, |H(ω)|, DFT). KHÔNG có câu nào chép nguyên văn từ đề. Kiến thức đối chiếu bộ slide IT4172 Bài 1–16 (số trang ghi trong mục 'Nguồn' của từng câu) và giáo trình Nguyễn Quốc Trung (2008), Tập 1, Chương 1. Mọi đáp án đã được kiểm chứng độc lập; các phép tính nhạy cảm (tổng chập, DFT, chu kỳ, đáp ứng tần số) được xác nhận bằng script."
+    },
+    "settings": {
+      "shuffleQuestions": true,
+      "shuffleChoices": true,
+      "showExplanationAfterAnswer": true
+    },
+    "questions": [
+      {
+        "id": "xltth-ontap-q001",
+        "type": "single_choice",
+        "question": {
+          "text": "Tín hiệu $x(t)=5\\cos(2\\pi t)$ thuộc loại tín hiệu nào sau đây?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Tín hiệu liên tục"
+          },
+          {
+            "id": "B",
+            "text": "Tín hiệu rời rạc"
+          },
+          {
+            "id": "C",
+            "text": "Tín hiệu số"
+          },
+          {
+            "id": "D",
+            "text": "Tín hiệu lượng tử hóa"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **Tín hiệu liên tục**\n\n### Lời giải từng bước\n$x(t)$ xác định với mọi $t$ thực và biên độ nhận mọi giá trị trong $[-5,5]$ nên là tín hiệu liên tục (tương tự).\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Thời gian và biên độ đều liên tục.\n- **B – Sai.** Rời rạc chỉ xác định tại $n$ nguyên.\n- **C – Sai.** Tín hiệu số còn phải lượng tử hóa biên độ.\n- **D – Sai.** Lượng tử hóa là biên độ rời rạc theo bậc.\n\n### Điểm dễ nhầm\nCứ thấy biến $t$ liên tục và đường cong trơn ⇒ tín hiệu liên tục.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-1"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q002",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho $x(n)=3^n$ với $n$ nguyên. Tín hiệu này là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Tín hiệu rời rạc"
+          },
+          {
+            "id": "B",
+            "text": "Tín hiệu số"
+          },
+          {
+            "id": "C",
+            "text": "Tín hiệu liên tục"
+          },
+          {
+            "id": "D",
+            "text": "Tín hiệu tuần hoàn"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **Tín hiệu rời rạc**\n\n### Lời giải từng bước\nBiến thời gian $n$ là nguyên nên tín hiệu rời rạc; biên độ $3^n$ vẫn nhận giá trị liên tục nên chưa phải tín hiệu số.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Rời rạc theo thời gian, biên độ liên tục.\n- **B – Sai.** Tín hiệu số cần lượng tử hóa biên độ.\n- **C – Sai.** Không xác định với $t$ thực.\n- **D – Sai.** $3^n$ tăng vô hạn, không tuần hoàn.\n\n### Điểm dễ nhầm\nRời rạc ≠ số: thiếu bước lượng tử hóa biên độ thì chỉ là tín hiệu rời rạc.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-1"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q003",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho $x_a(t)=4\\cos(200\\pi t)$ được lấy mẫu với $F_s=500\\,\\mathrm{Hz}$. Tín hiệu rời rạc thu được là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$x(n)=4\\cos(0.4\\pi n)$"
+          },
+          {
+            "id": "B",
+            "text": "$x(n)=4\\cos(2.5\\pi n)$"
+          },
+          {
+            "id": "C",
+            "text": "$x(n)=4\\cos(0.8\\pi n)$"
+          },
+          {
+            "id": "D",
+            "text": "$x(n)=4\\cos(200\\pi n)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$x(n)=4\\cos(0.4\\pi n)$**\n\n### Lời giải từng bước\n$x(n)=x_a(nT_s)=4\\cos\\left(200\\pi\\dfrac{n}{500}\\right)=4\\cos(0.4\\pi n)$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $\\omega=2\\pi F/F_s=2\\pi\\cdot100/500=0.4\\pi$.\n- **B – Sai.** Đảo ngược tỉ số ($F_s/F$).\n- **C – Sai.** Dùng $F=200$ Hz thay vì 100 Hz.\n- **D – Sai.** Không chia cho $F_s$.\n\n### Điểm dễ nhầm\nTần số analog 200π rad/s ứng với $F=100$ Hz, không phải 200 Hz.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-2"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q004",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho $x_a(t)=3\\sin(100\\pi t)$ lấy mẫu với $F_s=250\\,\\mathrm{Hz}$. Chu kỳ của dãy $x(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "5 mẫu"
+          },
+          {
+            "id": "B",
+            "text": "10 mẫu"
+          },
+          {
+            "id": "C",
+            "text": "2 mẫu"
+          },
+          {
+            "id": "D",
+            "text": "25 mẫu"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **5 mẫu**\n\n### Lời giải từng bước\n$\\omega_0=2\\pi\\cdot50/250=0.4\\pi$ rad/mẫu; $N=\\dfrac{2\\pi}{0.4\\pi}=5$ mẫu.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $N=2\\pi/\\omega_0=5$.\n- **B – Sai.** Ứng với $\\omega_0=0.2\\pi$.\n- **C – Sai.** Ứng với $\\omega_0=\\pi$.\n- **D – Sai.** 25 là $F_s/F$ chứ không phải chu kỳ.\n\n### Điểm dễ nhầm\n$N=2\\pi/\\omega_0$, không phải $F_s/F$ (chỉ trùng khi $F_s/F$ nguyên và tối giản).\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-2",
+          "tinh-tuan-hoan"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q005",
+        "type": "single_choice",
+        "question": {
+          "text": "Tần số lấy mẫu Nyquist cho tín hiệu $x_a(t)=2\\cos(40\\pi t)+\\sin(120\\pi t)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$120\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "B",
+            "text": "$60\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "C",
+            "text": "$80\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "D",
+            "text": "$240\\,\\mathrm{Hz}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$120\\,\\mathrm{Hz}$**\n\n### Lời giải từng bước\nHai thành phần có $F=20$ Hz và $F=60$ Hz ⇒ $F_{\\max}=60$ Hz ⇒ $F_s\\ge 2F_{\\max}=120$ Hz.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $2\\cdot60=120$ Hz.\n- **B – Sai.** 60 Hz là $F_{\\max}$.\n- **C – Sai.** Không có cơ sở.\n- **D – Sai.** $4F_{\\max}$ là quá mức cần thiết.\n\n### Điểm dễ nhầm\nNyquist = 2 × tần số **lớn nhất**, không phải tổng hay hiệu các tần số.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-2",
+          "nyquist"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q006",
+        "type": "single_choice",
+        "question": {
+          "text": "Một tín hiệu tương tự $30\\,\\mathrm{Hz}$ được lấy mẫu với $F_s=100\\,\\mathrm{Hz}$. Tần số nào sau đây cho cùng dãy mẫu (bị trùm phổ với nó)?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$70\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "B",
+            "text": "$30\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "C",
+            "text": "$50\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "D",
+            "text": "$20\\,\\mathrm{Hz}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$70\\,\\mathrm{Hz}$**\n\n### Lời giải từng bước\nHai tần số $F$ và $F_s-F$ cho cùng dãy mẫu: $100-30=70$ Hz. Kiểm tra: $\\cos(2\\pi\\cdot70n/100)=\\cos(2\\pi\\cdot30n/100+2\\pi n)$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $70=F_s-30$.\n- **B – Sai.** Chính là tần số gốc.\n- **C – Sai.** 50 Hz là $F_s/2$.\n- **D – Sai.** 20 Hz cho dãy khác.\n\n### Điểm dễ nhầm\nVới $F<F_s/2$, ảnh trùm phổ nằm ở $F_s-F$ (không phải $F_s+F$ trong đáp án).\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-2",
+          "trum-pho"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q007",
+        "type": "single_choice",
+        "question": {
+          "text": "Tín hiệu $x(n)=\\cos(0.6\\pi n)$ được lấy mẫu với $F_s=200\\,\\mathrm{Hz}$. Tần số tương tự tương ứng là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$60\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "B",
+            "text": "$120\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "C",
+            "text": "$30\\,\\mathrm{Hz}$"
+          },
+          {
+            "id": "D",
+            "text": "$200\\,\\mathrm{Hz}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$60\\,\\mathrm{Hz}$**\n\n### Lời giải từng bước\n$\\omega_0=0.6\\pi=2\\pi F/F_s$ ⇒ $F=0.3F_s=60$ Hz.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $F=\\omega_0F_s/2\\pi=60$ Hz.\n- **B – Sai.** Nhân đôi sai.\n- **C – Sai.** Chia đôi sai.\n- **D – Sai.** 200 Hz là $F_s$.\n\n### Điểm dễ nhầm\n$F=\\dfrac{\\omega_0}{2\\pi}F_s$; $0.6\\pi$ ứng với $0.3F_s$ chứ không phải $0.6F_s$.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-2"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q008",
+        "type": "single_choice",
+        "question": {
+          "text": "Năng lượng của tín hiệu $x(n)=\\delta(n)+2\\delta(n-1)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$5$"
+          },
+          {
+            "id": "B",
+            "text": "$3$"
+          },
+          {
+            "id": "C",
+            "text": "$1$"
+          },
+          {
+            "id": "D",
+            "text": "$\\infty$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$5$**\n\n### Lời giải từng bước\n$E=\\sum|x(n)|^2=1^2+2^2=5$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $1+4=5$.\n- **B – Sai.** Cộng biên độ thay vì bình phương.\n- **C – Sai.** Chỉ tính mẫu đầu.\n- **D – Sai.** Dãy hữu hạn nên năng lượng hữu hạn.\n\n### Điểm dễ nhầm\n$E=\\sum|x|^2$, không phải $\\sum|x|$.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-3",
+          "nang-luong"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q009",
+        "type": "single_choice",
+        "question": {
+          "text": "Công suất trung bình của tín hiệu $x(n)=3e^{j\\pi n/4}$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$9$"
+          },
+          {
+            "id": "B",
+            "text": "$3$"
+          },
+          {
+            "id": "C",
+            "text": "$1$"
+          },
+          {
+            "id": "D",
+            "text": "$\\infty$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$9$**\n\n### Lời giải từng bước\n$|x(n)|=3$ với mọi $n$ nên $P=\\lim\\dfrac{1}{2N+1}\\sum|x(n)|^2=9$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $P=|A|^2=9$.\n- **B – Sai.** Quên bình phương biên độ.\n- **C – Sai.** Không có cơ sở.\n- **D – Sai.** $\\infty$ là năng lượng, không phải công suất.\n\n### Điểm dễ nhầm\nHàm mũ phức: $E=\\infty$ nhưng $P=|A|^2$.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-3",
+          "cong-suat"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q010",
+        "type": "single_choice",
+        "question": {
+          "text": "Chu kỳ của tín hiệu $x(n)=\\cos(0.2\\pi n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "10 mẫu"
+          },
+          {
+            "id": "B",
+            "text": "5 mẫu"
+          },
+          {
+            "id": "C",
+            "text": "20 mẫu"
+          },
+          {
+            "id": "D",
+            "text": "2 mẫu"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **10 mẫu**\n\n### Lời giải từng bước\n$\\dfrac{0.2\\pi}{2\\pi}=\\dfrac{1}{10}$ ⇒ $N=10$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $N=2\\pi/\\omega_0=10$.\n- **B – Sai.** Ứng với $\\omega_0=0.4\\pi$.\n- **C – Sai.** Ứng với $\\omega_0=0.1\\pi$.\n- **D – Sai.** Ứng với $\\omega_0=\\pi$.\n\n### Điểm dễ nhầm\nĐưa $\\omega_0/2\\pi$ về phân số tối giản $k/N$; mẫu số là $N$.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-3",
+          "tinh-tuan-hoan"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q011",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho dãy $x(n)=\\{5,\\ 3.5,\\ 4,\\ 2,\\ 2\\}$ với mũi tên (gốc thời gian) tại giá trị $3.5$. Giá trị $x(1)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$4$"
+          },
+          {
+            "id": "B",
+            "text": "$2$"
+          },
+          {
+            "id": "C",
+            "text": "$3.5$"
+          },
+          {
+            "id": "D",
+            "text": "$5$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$4$**\n\n### Lời giải từng bước\nMũi tên tại $3.5$ ⇒ $x(0)=3.5$; phần tử kế tiếp bên phải là $x(1)=4$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $x(1)=4$.\n- **B – Sai.** $x(2)=2$.\n- **C – Sai.** Đó là $x(0)$.\n- **D – Sai.** $x(-1)=5$.\n\n### Điểm dễ nhầm\nĐếm từ mũi tên sang phải là chỉ số tăng, sang trái là chỉ số âm.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-3",
+          "bieu-dien-day"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q012",
+        "type": "single_choice",
+        "question": {
+          "text": "Tổng chập của $x(n)=\\{1,2\\}$ và $h(n)=\\{1,1,1\\}$ (cả hai có gốc tại phần tử đầu) là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$\\{1,3,3,2\\}$"
+          },
+          {
+            "id": "B",
+            "text": "$\\{1,2,1\\}$"
+          },
+          {
+            "id": "C",
+            "text": "$\\{1,3,2\\}$"
+          },
+          {
+            "id": "D",
+            "text": "$\\{2,3,3,1\\}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$\\{1,3,3,2\\}$**\n\n### Lời giải từng bước\n$y(0)=1$; $y(1)=1\\cdot1+2\\cdot1=3$; $y(2)=1\\cdot1+2\\cdot1=3$; $y(3)=2\\cdot1=2$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Độ dài $2+3-1=4$ mẫu.\n- **B – Sai.** Cộng hai dãy.\n- **C – Sai.** Thiếu một mẫu.\n- **D – Sai.** Đảo thứ tự.\n\n### Điểm dễ nhầm\nTổng chập làm dãy **dài ra**: $2+3-1=4$ mẫu; cộng dãy thì không.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-4",
+          "tong-chap"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q013",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho $h(n)=\\delta(n)-\\delta(n-1)$ và $x(n)=\\mathrm{rect}_2(n)$ (1 tại $n=0,1$). Đáp ứng $y(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$\\{1,0,-1\\}$"
+          },
+          {
+            "id": "B",
+            "text": "$\\{1,2,1\\}$"
+          },
+          {
+            "id": "C",
+            "text": "$\\{1,-1\\}$"
+          },
+          {
+            "id": "D",
+            "text": "$\\{0,1,1\\}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$\\{1,0,-1\\}$**\n\n### Lời giải từng bước\n$y(n)=x(n)-x(n-1)$: $y(0)=1$, $y(1)=1-1=0$, $y(2)=0-1=-1$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Ba mẫu $1,0,-1$.\n- **B – Sai.** Đó là $x(n)+x(n-1)$.\n- **C – Sai.** Thiếu mẫu giữa.\n- **D – Sai.** Dời sai gốc.\n\n### Điểm dễ nhầm\nHiệu của hai xung liên tiếp tạo mẫu 0 ở giữa — dấu hiệu của bộ lọc hiệu (vi phân).\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-4",
+          "tong-chap"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q014",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống $y(n)=x(n-1)+2x(n+1)$ là hệ thống:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Tuyến tính, bất biến, không nhân quả"
+          },
+          {
+            "id": "B",
+            "text": "Tuyến tính, không bất biến, nhân quả"
+          },
+          {
+            "id": "C",
+            "text": "Phi tuyến, bất biến, nhân quả"
+          },
+          {
+            "id": "D",
+            "text": "Phi tuyến, không bất biến, không nhân quả"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **Tuyến tính, bất biến, không nhân quả**\n\n### Lời giải từng bước\nTổ hợp tuyến tính của $x$ với hệ số hằng ⇒ tuyến tính và bất biến. Có $x(n+1)$ (mẫu tương lai) ⇒ không nhân quả.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Hệ số hằng, chỉ số tịnh tiến cố định, dùng mẫu tương lai.\n- **B – Sai.** Hệ vẫn bất biến nhưng không nhân quả.\n- **C – Sai.** Hệ tuyến tính.\n- **D – Sai.** Cả hai nhận xét đều sai.\n\n### Điểm dễ nhầm\nSự có mặt của $n+1$ không phá tuyến tính/bất biến, chỉ phá **nhân quả**.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-4",
+          "bai-5"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q015",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống có $h(n)=(0.5)^n u(n)$ là hệ thống:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Ổn định"
+          },
+          {
+            "id": "B",
+            "text": "Không ổn định"
+          },
+          {
+            "id": "C",
+            "text": "Phản nhân quả"
+          },
+          {
+            "id": "D",
+            "text": "Không xác định được"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **Ổn định**\n\n### Lời giải từng bước\n$\\sum_{n=0}^{\\infty}|0.5|^n=\\dfrac{1}{1-0.5}=2<\\infty$ ⇒ ổn định BIBO.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Chuỗi hội tụ (tổng = 2).\n- **B – Sai.** Cần $|a|\\ge1$ mới không ổn định.\n- **C – Sai.** $h(n)=0$ với $n<0$ nên nhân quả.\n- **D – Sai.** Xác định được bằng tiêu chuẩn $\\sum|h(n)|$.\n\n### Điểm dễ nhầm\nĐiều kiện ổn định là $\\sum|h(n)|<\\infty$, không phải $h(n)\\to0$.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-5",
+          "on-dinh"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q016",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống có $h(n)=2^n u(n)$ là hệ thống:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Không ổn định"
+          },
+          {
+            "id": "B",
+            "text": "Ổn định"
+          },
+          {
+            "id": "C",
+            "text": "Ổn định nhưng không nhân quả"
+          },
+          {
+            "id": "D",
+            "text": "Nhân quả và ổn định"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **Không ổn định**\n\n### Lời giải từng bước\n$\\sum|2|^n=\\infty$ ⇒ không ổn định dù hệ nhân quả.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Chuỗi phân kỳ.\n- **B – Sai.** $|a|=2>1$.\n- **C – Sai.** Hệ nhân quả ($h(n)=0$ với $n<0$).\n- **D – Sai.** Không ổn định.\n\n### Điểm dễ nhầm\nNhân quả **không** kéo theo ổn định; $|a|>1$ vẫn nhân quả nhưng phân kỳ.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-5",
+          "on-dinh"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q017",
+        "type": "single_choice",
+        "question": {
+          "text": "Đáp ứng xung nào sau đây ứng với hệ thống **không** nhân quả?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$h(n)=u(n+2)$"
+          },
+          {
+            "id": "B",
+            "text": "$h(n)=u(n)$"
+          },
+          {
+            "id": "C",
+            "text": "$h(n)=\\delta(n-1)$"
+          },
+          {
+            "id": "D",
+            "text": "$h(n)=(0.5)^n u(n)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$h(n)=u(n+2)$**\n\n### Lời giải từng bước\n$u(n+2)\\neq0$ từ $n=-2$ ⇒ có mẫu ở $n<0$ ⇒ không nhân quả. Ba phương án còn lại đều bằng 0 với $n<0$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $h(-2)=1$.\n- **B – Sai.** $u(n)=0$ với $n<0$ ⇒ nhân quả.\n- **C – Sai.** $\\delta(n-1)=0$ với $n<0$.\n- **D – Sai.** Nhân quả.\n\n### Điểm dễ nhầm\nKiểm tra mẫu tại $n=-1$ (và $n=-2$): chỉ cần một mẫu khác 0 là mất nhân quả.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-5",
+          "nhan-qua"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q018",
+        "type": "single_choice",
+        "question": {
+          "text": "Phương trình sai phân $y(n)=x(n)+2x(n-1)-3x(n-2)$ mô tả hệ thống:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "FIR, không truy hồi"
+          },
+          {
+            "id": "B",
+            "text": "IIR, truy hồi"
+          },
+          {
+            "id": "C",
+            "text": "FIR, truy hồi"
+          },
+          {
+            "id": "D",
+            "text": "IIR, không truy hồi"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **FIR, không truy hồi**\n\n### Lời giải từng bước\nVế phải chỉ chứa $x(n-k)$, không có mẫu quá khứ của $y$ ⇒ $N=0$ ⇒ không truy hồi, đáp ứng xung hữu hạn (FIR).\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $y$ không phụ thuộc $y(n-k)$.\n- **B – Sai.** Không có phản hồi.\n- **C – Sai.** FIR luôn không truy hồi.\n- **D – Sai.** Không truy hồi ⇒ FIR, không phải IIR.\n\n### Điểm dễ nhầm\nTruy hồi ⇔ vế trái có $y(n-1),y(n-2),\\dots$\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-6",
+          "fir-iir"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q019",
+        "type": "single_choice",
+        "question": {
+          "text": "Số khối trễ $z^{-1}$ tối thiểu cần để thực hiện $y(n)=x(n)+2x(n-1)+x(n-2)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "2"
+          },
+          {
+            "id": "B",
+            "text": "3"
+          },
+          {
+            "id": "C",
+            "text": "1"
+          },
+          {
+            "id": "D",
+            "text": "0"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **2**\n\n### Lời giải từng bước\nCần giữ $x(n-1)$ và $x(n-2)$ ⇒ dùng 2 khối trễ mắc chuỗi.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Hai mẫu trễ.\n- **B – Sai.** Không cần $x(n-3)$.\n- **C – Sai.** Thiếu $x(n-2)$.\n- **D – Sai.** Cần trễ vì có $x(n-1)$.\n\n### Điểm dễ nhầm\nSố khối trễ = bậc lớn nhất của $x$ xuất hiện (ở đây là 2).\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-6",
+          "so-do"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q020",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống $y(n)=x(2n)$ là hệ thống:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Tuyến tính và không bất biến"
+          },
+          {
+            "id": "B",
+            "text": "Phi tuyến và bất biến"
+          },
+          {
+            "id": "C",
+            "text": "Tuyến tính và bất biến"
+          },
+          {
+            "id": "D",
+            "text": "Phi tuyến và không bất biến"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **Tuyến tính và không bất biến**\n\n### Lời giải từng bước\nTuyến tính vì $x\\mapsto x(2n)$ chỉ lấy mẫu tại chỉ số cố định. Không bất biến: dịch $x(n-1)$ cho $x(2n-1)$, trong khi dịch đầu ra là $x(2(n-1))=x(2n-2)$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Tuyến tính, không bất biến.\n- **B – Sai.** Hệ tuyến tính.\n- **C – Sai.** Không bất biến.\n- **D – Sai.** Tuyến tính.\n\n### Điểm dễ nhầm\nNén/giãn trục ($x(2n)$) giữ tuyến tính nhưng phá bất biến.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-4",
+          "tinh-bat-bien"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q021",
+        "type": "single_choice",
+        "question": {
+          "text": "Năng lượng của tín hiệu $x(n)=\\delta(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "1"
+          },
+          {
+            "id": "B",
+            "text": "0"
+          },
+          {
+            "id": "C",
+            "text": "$\\infty$"
+          },
+          {
+            "id": "D",
+            "text": "$\\delta(0)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **1**\n\n### Lời giải từng bước\n$E=\\sum|\\delta(n)|^2=\\delta(0)^2=1$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Chỉ một mẫu bằng 1.\n- **B – Sai.** Không phải tín hiệu 0.\n- **C – Sai.** Dãy hữu hạn.\n- **D – Sai.** $\\delta(0)=1$ nhưng đơn vị/nội dung không phải năng lượng.\n\n### Điểm dễ nhầm\nXung đơn vị có năng lượng 1 và công suất trung bình 0.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-3",
+          "nang-luong"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q022",
+        "type": "single_choice",
+        "question": {
+          "text": "Trong các tín hiệu sau, tín hiệu nào **không** tuần hoàn?",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$x(n)=\\cos(0.5\\pi n)$"
+          },
+          {
+            "id": "B",
+            "text": "$x(n)=\\cos(2\\pi n)$"
+          },
+          {
+            "id": "C",
+            "text": "$x(n)=\\cos(\\pi n)$"
+          },
+          {
+            "id": "D",
+            "text": "$x(n)=3^n$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "D"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$x(n)=3^n$**\n\n### Lời giải từng bước\n$3^n$ tăng vô hạn nên không lặp lại. Ba tín hiệu cosin có $\\omega_0/2\\pi$ hữu tỉ nên tuần hoàn ($N=4$, $1$, $2$).\n\n### Phân tích từng lựa chọn\n- **A – Sai.** $N=4$.\n- **B – Sai.** $N=1$ (hằng số 1).\n- **C – Sai.** $N=2$.\n- **D – Đúng.** Không tuần hoàn.\n\n### Điểm dễ nhầm\nTín hiệu rời rạc tuần hoàn ⇔ $\\omega_0/2\\pi$ là số **hữu tỉ**.\n\n### Nguồn\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-3",
+          "tinh-tuan-hoan"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q023",
+        "type": "single_choice",
+        "question": {
+          "text": "Biến đổi Z của $\\delta(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$1$, ROC là toàn mặt phẳng $z$"
+          },
+          {
+            "id": "B",
+            "text": "$\\dfrac{1}{z}$, ROC $|z|>0$"
+          },
+          {
+            "id": "C",
+            "text": "$z$, ROC toàn mặt phẳng"
+          },
+          {
+            "id": "D",
+            "text": "$0$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$1$, ROC là toàn mặt phẳng $z$**\n\n### Lời giải từng bước\n$X(z)=\\sum_n\\delta(n)z^{-n}=1$. Chuỗi chỉ có một số hạng nên hội tụ với mọi $z$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $X(z)=1$, ROC toàn mặt phẳng.\n- **B – Sai.** $1/z$ ứng với $\\delta(n+1)$.\n- **C – Sai.** $z$ ứng với $\\delta(n+1)$.\n- **D – Sai.** Không phải tín hiệu 0.\n\n### Điểm dễ nhầm\n$\\delta(n)\\leftrightarrow1$; ROC là **toàn** mặt phẳng, kể cả $z=0$ và $z=\\infty$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 7 – Phép biến đổi Z và miền hội tụ, trang 4** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-7"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q024",
+        "type": "single_choice",
+        "question": {
+          "text": "Biến đổi Z của $2^n u(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$\\dfrac{z}{z-2}$, $|z|>2$"
+          },
+          {
+            "id": "B",
+            "text": "$\\dfrac{z}{z+2}$, $|z|>2$"
+          },
+          {
+            "id": "C",
+            "text": "$\\dfrac{z}{z-2}$, $|z|<2$"
+          },
+          {
+            "id": "D",
+            "text": "$\\dfrac{2}{z-2}$, $|z|>2$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$\\dfrac{z}{z-2}$, $|z|>2$**\n\n### Lời giải từng bước\n$X(z)=\\dfrac{1}{1-2z^{-1}}=\\dfrac{z}{z-2}$; hội tụ khi $|z|>2$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Cực $z=2$, ROC ngoài vòng tròn bán kính 2.\n- **B – Sai.** Sai dấu cực.\n- **C – Sai.** Sai ROC.\n- **D – Sai.** Thiếu $z$ ở tử.\n\n### Điểm dễ nhầm\nTín hiệu nhân quả ⇒ ROC là $|z|>r$; ROC **không** chứa điểm cực $z=2$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 7 – Phép biến đổi Z và miền hội tụ, trang 11** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-7"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q025",
+        "type": "single_choice",
+        "question": {
+          "text": "Tín hiệu $x(n)=-2^n u(-n-1)$ có miền hội tụ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$|z|<2$"
+          },
+          {
+            "id": "B",
+            "text": "$|z|>2$"
+          },
+          {
+            "id": "C",
+            "text": "$|z|<1$"
+          },
+          {
+            "id": "D",
+            "text": "Toàn mặt phẳng $z$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$|z|<2$**\n\n### Lời giải từng bước\nTín hiệu phản nhân quả nên ROC nằm **trong** vòng tròn bán kính bằng môđun điểm cực: $|z|<2$ (cùng biểu thức $\\dfrac{z}{z-2}$ như $2^n u(n)$).\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $|z|<2$.\n- **B – Sai.** Đó là ROC của $2^n u(n)$.\n- **C – Sai.** Bán kính phải là 2.\n- **D – Sai.** $z=2$ là cực nên không thể chứa toàn mặt phẳng.\n\n### Điểm dễ nhầm\nCùng một $X(z)$ nhưng ROC khác nhau cho hai tín hiệu khác nhau — đây là ý chính của bài 7.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 7 – Phép biến đổi Z và miền hội tụ, trang 12** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-7",
+          "roc"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q026",
+        "type": "single_choice",
+        "question": {
+          "text": "ROC của biến đổi Z ứng với tín hiệu dài hữu hạn, nhân quả là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Toàn mặt phẳng $z$ trừ điểm $z=0$"
+          },
+          {
+            "id": "B",
+            "text": "Toàn mặt phẳng $z$ trừ $z=\\infty$"
+          },
+          {
+            "id": "C",
+            "text": "Toàn mặt phẳng $z$ trừ $z=0$ và $z=\\infty$"
+          },
+          {
+            "id": "D",
+            "text": "Toàn mặt phẳng $z$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **Toàn mặt phẳng $z$ trừ điểm $z=0$**\n\n### Lời giải từng bước\nTín hiệu dài hữu hạn nhân quả có $X(z)=\\sum_{n=0}^{N-1}x(n)z^{-n}$ — một đa thức theo $z^{-1}$ nên tổng chỉ có hữu hạn số hạng: hội tụ với mọi $z\\neq0$. Tại $z=0$ các số hạng $z^{-n}$ không xác định, vì vậy ROC là toàn mặt phẳng $z$ **trừ** $z=0$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Theo bảng tổng kết của bài 7.\n- **B – Sai.** Đó là trường hợp phản nhân quả.\n- **C – Sai.** Trường hợp hai phía.\n- **D – Sai.** Chỉ đúng khi tín hiệu là $\\delta(n)$.\n\n### Điểm dễ nhầm\nNhân quả ⇒ trừ $z=0$; phản nhân quả ⇒ trừ $z=\\infty$; hai phía ⇒ trừ cả hai.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 7 – Phép biến đổi Z và miền hội tụ, trang 14** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-7",
+          "roc"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "xltth-ontap-q027",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho $x(n)\\leftrightarrow X(z)$. Biến đổi Z của $x(n-2)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$z^{-2}X(z)$"
+          },
+          {
+            "id": "B",
+            "text": "$z^{2}X(z)$"
+          },
+          {
+            "id": "C",
+            "text": "$z^{-2}X(z)+x(-1)z^{-1}+x(-2)$"
+          },
+          {
+            "id": "D",
+            "text": "$X(z-2)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$z^{-2}X(z)$**\n\n### Lời giải từng bước\nTính chất trễ (biến đổi hai phía): $x(n-n_0)\\leftrightarrow z^{-n_0}X(z)$, áp dụng $n_0=2$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Nhân $z^{-2}$.\n- **B – Sai.** Dịch trái mới nhân $z^{2}$.\n- **C – Sai.** Số hạng điều kiện đầu chỉ có ở biến đổi **một phía**.\n- **D – Sai.** Nhầm với thay biến $z\\to z-2$.\n\n### Điểm dễ nhầm\nĐiều kiện đầu $x(-1),x(-2)$ chỉ xuất hiện trong biến đổi Z **một phía** (bài 13).\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 8 – Các tính chất của biến đổi Z, trang 6** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-8",
+          "tinh-chat-tre"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q028",
+        "type": "single_choice",
+        "question": {
+          "text": "Biến đổi Z của $n(0.5)^n u(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$\\dfrac{0.5z^{-1}}{(1-0.5z^{-1})^2}$"
+          },
+          {
+            "id": "B",
+            "text": "$\\dfrac{1}{(1-0.5z^{-1})^2}$"
+          },
+          {
+            "id": "C",
+            "text": "$\\dfrac{0.5z}{(z-0.5)^2}$"
+          },
+          {
+            "id": "D",
+            "text": "$\\dfrac{z^{-1}}{1-0.5z^{-1}}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$\\dfrac{0.5z^{-1}}{(1-0.5z^{-1})^2}$**\n\n### Lời giải từng bước\nDùng $n\\,x(n)\\leftrightarrow -z\\dfrac{dX}{dz}$ với $X(z)=\\dfrac{1}{1-0.5z^{-1}}$: $-z\\cdot\\dfrac{-(-0.5z^{-2})}{(1-0.5z^{-1})^2}=\\dfrac{0.5z^{-1}}{(1-0.5z^{-1})^2}$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Đúng công thức vi phân.\n- **B – Sai.** Thiếu hệ số $0.5z^{-1}$.\n- **C – Sai.** Dạng $z/(z-0.5)^2$ không tương đương.\n- **D – Sai.** Đó là dạng của $x(n)$, không phải $n x(n)$.\n\n### Điểm dễ nhầm\nNhân $n$ ⇒ lấy vi phân và **chia** thêm một lũy thừa $(1-az^{-1})$ ở mẫu.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 8 – Các tính chất của biến đổi Z, trang 9** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-8",
+          "vi-phan"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "xltth-ontap-q029",
+        "type": "single_choice",
+        "question": {
+          "text": "Nếu $x(n)\\leftrightarrow X(z)$ với ROC $r_1<|z|<r_2$ thì $a^n x(n)$ có ROC là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$|a|r_1<|z|<|a|r_2$"
+          },
+          {
+            "id": "B",
+            "text": "$r_1<|z|<r_2$"
+          },
+          {
+            "id": "C",
+            "text": "$r_1/|a|<|z|<r_2/|a|$"
+          },
+          {
+            "id": "D",
+            "text": "$|z|>|a|r_2$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$|a|r_1<|z|<|a|r_2$**\n\n### Lời giải từng bước\nTính chất scaling: $a^n x(n)\\leftrightarrow X(a^{-1}z)$, tức $z\\to z/a$; ROC bị co/giãn theo $|a|$: $|a|r_1<|z|<|a|r_2$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** ROC nhân với $|a|$.\n- **B – Sai.** ROC không giữ nguyên.\n- **C – Sai.** Chia thay vì nhân.\n- **D – Sai.** Mất cận dưới.\n\n### Điểm dễ nhầm\n$|a|>1$ ⇒ ROC co lại; $|a|<1$ ⇒ ROC mở rộng. Nhớ **nhân** $|a|$ vào hai cận.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 8 – Các tính chất của biến đổi Z, trang 7** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-8",
+          "scaling"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q030",
+        "type": "single_choice",
+        "question": {
+          "text": "$X(z)=\\dfrac{1}{1-0.5z^{-1}}$ với $|z|>0.5$. Tín hiệu $x(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$(0.5)^n u(n)$"
+          },
+          {
+            "id": "B",
+            "text": "$-(0.5)^n u(-n-1)$"
+          },
+          {
+            "id": "C",
+            "text": "$(0.5)^{-n}u(n)$"
+          },
+          {
+            "id": "D",
+            "text": "$2^n u(n)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$(0.5)^n u(n)$**\n\n### Lời giải từng bước\nROC nằm ngoài vòng tròn bán kính 0.5 ⇒ tín hiệu nhân quả: $x(n)=a^n u(n)$ với $a=0.5$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Nhân quả ứng với ROC $|z|>|a|$.\n- **B – Sai.** Đó là tín hiệu phản nhân quả (ROC $|z|<0.5$).\n- **C – Sai.** Biến đổi sẽ là $1/(1-2z^{-1})$.\n- **D – Sai.** $a=2$, không phải $0.5$.\n\n### Điểm dễ nhầm\nROC quyết định **nhân quả hay phản nhân quả**, không phải biểu thức $X(z)$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 9 – Phép biến đổi Z ngược, trang 7** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-9"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q031",
+        "type": "single_choice",
+        "question": {
+          "text": "$X(z)=1+2z^{-1}+3z^{-2}$. Tín hiệu $x(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$\\{1,2,3\\}$"
+          },
+          {
+            "id": "B",
+            "text": "$\\{3,2,1\\}$"
+          },
+          {
+            "id": "C",
+            "text": "$\\{1,2,3,\\dots\\}$"
+          },
+          {
+            "id": "D",
+            "text": "$\\delta(n)+2\\delta(n+1)+3\\delta(n+2)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$\\{1,2,3\\}$**\n\n### Lời giải từng bước\nKhai triển chuỗi lũy thừa: hệ số của $z^{-n}$ chính là $x(n)$ ⇒ $x(0)=1$, $x(1)=2$, $x(2)=3$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Đọc trực tiếp hệ số.\n- **B – Sai.** Đảo thứ tự.\n- **C – Sai.** Không có số hạng bậc cao hơn.\n- **D – Sai.** $z^{-1}$ ứng với $+1$, không phải $-1$.\n\n### Điểm dễ nhầm\nỞ dạng chuỗi lũy thừa, $z^{-n}$ ↔ mẫu $x(n)$; đừng đảo chiều dãy.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 9 – Phép biến đổi Z ngược, trang 8** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-9",
+          "chuoi-luy-thua"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q032",
+        "type": "single_choice",
+        "question": {
+          "text": "Hai hệ thống $h_1(n)$ và $h_2(n)$ mắc nối tiếp. Hàm truyền đạt của hệ tương đương là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$H(z)=H_1(z)H_2(z)$"
+          },
+          {
+            "id": "B",
+            "text": "$H(z)=H_1(z)+H_2(z)$"
+          },
+          {
+            "id": "C",
+            "text": "$H(z)=\\dfrac{H_1(z)}{1-H_1(z)H_2(z)}$"
+          },
+          {
+            "id": "D",
+            "text": "$H(z)=H_1(z)-H_2(z)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$H(z)=H_1(z)H_2(z)$**\n\n### Lời giải từng bước\nNối tiếp: $Y=H_2(H_1X)$ ⇒ $H=H_1H_2$ (tương ứng $h=h_1*h_2$).\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Nhân hàm truyền đạt.\n- **B – Sai.** Đó là mắc song song.\n- **C – Sai.** Đó là mắc truy hồi.\n- **D – Sai.** Không có nghĩa vật lý ở đây.\n\n### Điểm dễ nhầm\nNối tiếp ⇒ **nhân**; song song ⇒ **cộng**; truy hồi ⇒ $\\dfrac{H_1}{1-H_1H_2}$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 10 – Thực hiện hệ thống trên miền Z, trang 5** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-10",
+          "noi-tiep"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q033",
+        "type": "single_choice",
+        "question": {
+          "text": "Cho $h_1(n)=\\delta(n)+\\delta(n-1)$ và $h_2(n)=\\delta(n)-\\delta(n-1)$ mắc song song. Đáp ứng xung tương đương là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$2\\delta(n)$"
+          },
+          {
+            "id": "B",
+            "text": "$2\\delta(n-1)$"
+          },
+          {
+            "id": "C",
+            "text": "$\\delta(n)-\\delta(n-2)$"
+          },
+          {
+            "id": "D",
+            "text": "$2\\delta(n)+2\\delta(n-1)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$2\\delta(n)$**\n\n### Lời giải từng bước\n$h=h_1+h_2=\\left[\\delta(n)+\\delta(n-1)\\right]+\\left[\\delta(n)-\\delta(n-1)\\right]=2\\delta(n)$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Hai số hạng $\\delta(n-1)$ triệt tiêu.\n- **B – Sai.** Không còn $\\delta(n-1)$.\n- **C – Sai.** Đó là kết quả nối tiếp (tổng chập).\n- **D – Sai.** Cộng sai.\n\n### Điểm dễ nhầm\nSong song là **cộng** nên các mẫu trái dấu triệt tiêu; nối tiếp mới tạo $\\delta(n)-\\delta(n-2)$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 10 – Thực hiện hệ thống trên miền Z, trang 6** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-10",
+          "song-song"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q034",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống $y(n)-0.5y(n-1)=x(n)$ có hàm truyền đạt và điểm cực là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$H(z)=\\dfrac{1}{1-0.5z^{-1}}$, cực $z=0.5$"
+          },
+          {
+            "id": "B",
+            "text": "$H(z)=\\dfrac{1}{1+0.5z^{-1}}$, cực $z=-0.5$"
+          },
+          {
+            "id": "C",
+            "text": "$H(z)=\\dfrac{z^{-1}}{1-0.5z^{-1}}$, cực $z=0.5$"
+          },
+          {
+            "id": "D",
+            "text": "$H(z)=1-0.5z^{-1}$, không có cực"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$H(z)=\\dfrac{1}{1-0.5z^{-1}}$, cực $z=0.5$**\n\n### Lời giải từng bước\nLấy biến đổi Z: $Y(z)(1-0.5z^{-1})=X(z)$ ⇒ $H=\\dfrac{1}{1-0.5z^{-1}}=\\dfrac{z}{z-0.5}$; mẫu số $=0$ tại $z=0.5$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Cực $z=0.5$, ổn định.\n- **B – Sai.** Sai dấu hệ số $a_1$.\n- **C – Sai.** Vế phải không có $x(n-1)$ nên $H$ không có $z^{-1}$ ở tử.\n- **D – Sai.** $H$ là phân thức, phải có cực.\n\n### Điểm dễ nhầm\nCực là nghiệm của **mẫu số** của $H(z)$ sau khi đưa về dạng $z$: $z-0.5=0$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 11 – Hàm truyền đạt, trang 6** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-11",
+          "ham-truyen-dat"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q035",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống $y(n)=x(n)-x(n-1)$ có điểm không tại:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$z=1$"
+          },
+          {
+            "id": "B",
+            "text": "$z=-1$"
+          },
+          {
+            "id": "C",
+            "text": "$z=0$"
+          },
+          {
+            "id": "D",
+            "text": "Không có điểm không"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$z=1$**\n\n### Lời giải từng bước\n$H(z)=1-z^{-1}=\\dfrac{z-1}{z}$; tử số bằng 0 tại $z=1$ ⇒ điểm không $z=1$ (và điểm cực $z=0$).\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $H(1)=0$.\n- **B – Sai.** Tại $z=-1$, $H=2$.\n- **C – Sai.** $z=0$ là điểm **cực**.\n- **D – Sai.** Có một điểm không.\n\n### Điểm dễ nhầm\nĐiểm không = nghiệm **tử**; điểm cực = nghiệm **mẫu**. Hệ hiệu có điểm không tại $z=1$ (chặn DC).\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 11 – Hàm truyền đạt, trang 6** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-11",
+          "diem-khong"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q036",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ thống nhân quả $y(n)+2y(n-1)=x(n)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Không ổn định vì có điểm cực $z=-2$"
+          },
+          {
+            "id": "B",
+            "text": "Ổn định vì có điểm cực $z=-2$"
+          },
+          {
+            "id": "C",
+            "text": "Ổn định vì điểm cực $z=0.5$"
+          },
+          {
+            "id": "D",
+            "text": "Không ổn định vì có điểm không $z=0$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **Không ổn định vì có điểm cực $z=-2$**\n\n### Lời giải từng bước\n$H(z)=\\dfrac{1}{1+2z^{-1}}=\\dfrac{z}{z+2}$ có cực $z=-2$, $|{-2}|>1$ ⇒ hệ nhân quả nhưng **không** ổn định.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Cực ngoài vòng tròn đơn vị.\n- **B – Sai.** Cực ngoài vòng tròn thì không ổn định.\n- **C – Sai.** Cực là $-2$, không phải $0.5$.\n- **D – Sai.** Điểm không không quyết định ổn định.\n\n### Điểm dễ nhầm\nVới hệ **nhân quả**: ổn định ⇔ **mọi cực** có $|z|<1$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 12 – Khảo sát tính nhân quả, ổn định trên miền Z, trang 7** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-12",
+          "on-dinh"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q037",
+        "type": "single_choice",
+        "question": {
+          "text": "Biến đổi Z một phía của $x(n-1)$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$z^{-1}X^+(z)+x(-1)$"
+          },
+          {
+            "id": "B",
+            "text": "$z^{-1}X^+(z)$"
+          },
+          {
+            "id": "C",
+            "text": "$z^{-1}X^+(z)-x(-1)$"
+          },
+          {
+            "id": "D",
+            "text": "$zX^+(z)+x(-1)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$z^{-1}X^+(z)+x(-1)$**\n\n### Lời giải từng bước\nVới biến đổi một phía, $x(n-1)\\leftrightarrow z^{-1}X^+(z)+x(-1)$: số hạng $x(-1)$ xuất hiện vì tổng chỉ chạy từ $n=0$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Có số hạng điều kiện đầu.\n- **B – Sai.** Đó là công thức của biến đổi **hai phía**.\n- **C – Sai.** Sai dấu số hạng điều kiện đầu.\n- **D – Sai.** Nhân $z$ thay vì $z^{-1}$.\n\n### Điểm dễ nhầm\nChính số hạng $x(-1)$ (và $x(-2),\\dots$) là lý do phải dùng biến đổi một phía khi giải PTSP có điều kiện đầu.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 13 – Phép biến đổi Z một phía, trang 6** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-13",
+          "tre-mot-phia"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q038",
+        "type": "single_choice",
+        "question": {
+          "text": "Hệ số $c_k$ trong chuỗi Fourier của xung vuông biên độ $A$, độ rộng $\\tau$, chu kỳ $T_p$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$c_k=\\dfrac{A\\tau}{T_p}\\cdot\\dfrac{\\sin(\\pi kF_0\\tau)}{\\pi kF_0\\tau}$"
+          },
+          {
+            "id": "B",
+            "text": "$c_k=\\dfrac{A\\tau}{T_p}\\cos(\\pi kF_0\\tau)$"
+          },
+          {
+            "id": "C",
+            "text": "$c_k=\\dfrac{A}{T_p}\\cdot\\dfrac{\\sin(\\pi kF_0\\tau)}{\\tau}$"
+          },
+          {
+            "id": "D",
+            "text": "$c_k=\\dfrac{A\\tau}{T_p}$ với mọi $k$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$c_k=\\dfrac{A\\tau}{T_p}\\cdot\\dfrac{\\sin(\\pi kF_0\\tau)}{\\pi kF_0\\tau}$**\n\n### Lời giải từng bước\n$c_k=\\dfrac{1}{T_p}\\int_{-\\tau/2}^{\\tau/2}Ae^{-j2\\pi kF_0t}dt=\\dfrac{A}{T_p}\\cdot\\dfrac{\\sin(\\pi kF_0\\tau)}{\\pi kF_0}\\cdot\\tau=\\dfrac{A\\tau}{T_p}\\dfrac{\\sin(\\pi kF_0\\tau)}{\\pi kF_0\\tau}$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Dạng sinc nhân hệ số $A\\tau/T_p$.\n- **B – Sai.** Dùng cos thay vì sinc.\n- **C – Sai.** Chia $\\tau$ ở mẫu thay vì nhân.\n- **D – Sai.** Chỉ đúng với $k=0$.\n\n### Điểm dễ nhầm\n$c_k$ là **mẫu** của hàm sinc; $c_0=A\\tau/T_p$ là giá trị trung bình (thành phần DC).\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 14 – Phân tích phổ của tín hiệu liên tục, trang 11** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-14",
+          "chuoi-fourier"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "xltth-ontap-q039",
+        "type": "single_choice",
+        "question": {
+          "text": "Cố định chu kỳ $T_p$, giảm độ rộng xung $\\tau$ của tín hiệu xung vuông tuần hoàn sẽ làm:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Phổ trải rộng ra (năng lượng dồn về tần số cao), khoảng cách vạch phổ không đổi"
+          },
+          {
+            "id": "B",
+            "text": "Phổ co hẹp lại, khoảng cách vạch phổ giảm"
+          },
+          {
+            "id": "C",
+            "text": "Khoảng cách vạch phổ tăng, phổ không đổi"
+          },
+          {
+            "id": "D",
+            "text": "Phổ biến mất"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **Phổ trải rộng ra (năng lượng dồn về tần số cao), khoảng cách vạch phổ không đổi**\n\n### Lời giải từng bước\nKhoảng cách vạch phổ là $F_0=1/T_p$ — phụ thuộc $T_p$ nên **không đổi**. Giảm $\\tau$ làm búp chính của sinc rộng ra (zero đầu tiên tại $1/\\tau$), năng lượng dồn về tần số cao.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Trải phổ, $F_0$ không đổi.\n- **B – Sai.** Giảm $\\tau$ làm phổ rộng, không hẹp.\n- **C – Sai.** $F_0$ chỉ phụ thuộc $T_p$.\n- **D – Sai.** Phổ vẫn tồn tại.\n\n### Điểm dễ nhầm\nHai tham số độc lập: $\\tau$ điều khiển **độ rộng** phổ, $T_p$ điều khiển **khoảng cách** vạch.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 14 – Phân tích phổ của tín hiệu liên tục, trang 13** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-14",
+          "pho"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q040",
+        "type": "single_choice",
+        "question": {
+          "text": "Với $N=4$, DFT của $x(n)=\\{1,1,1,1\\}$ là:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$\\{4,0,0,0\\}$"
+          },
+          {
+            "id": "B",
+            "text": "$\\{1,1,1,1\\}$"
+          },
+          {
+            "id": "C",
+            "text": "$\\{4,4,4,4\\}$"
+          },
+          {
+            "id": "D",
+            "text": "$\\{0,0,0,4\\}$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$\\{4,0,0,0\\}$**\n\n### Lời giải từng bước\n$X(k)=\\sum_{n=0}^{3}1\\cdot W_4^{nk}$. Với $k=0$: $X(0)=4$. Với $k=1,2,3$: tổng bốn căn đơn vị bậc 4 bằng 0.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Năng lượng dồn ở DC.\n- **B – Sai.** Đó là dãy thời gian.\n- **C – Sai.** Không có cơ sở.\n- **D – Sai.** Đảo vị trí.\n\n### Điểm dễ nhầm\nDãy hằng ⇒ DFT chỉ có một thành phần khác 0 tại $k=0$ (bằng $N$).\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 10** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-15",
+          "dft"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q041",
+        "type": "single_choice",
+        "question": {
+          "text": "Thuật toán FFT áp dụng được khi $N=2^M$ và số phép toán giảm từ $N^2$ xuống còn khoảng:",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$N\\log_2 N$"
+          },
+          {
+            "id": "B",
+            "text": "$N/2$"
+          },
+          {
+            "id": "C",
+            "text": "$N^2/2$"
+          },
+          {
+            "id": "D",
+            "text": "$2^N$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **$N\\log_2 N$**\n\n### Lời giải từng bước\nFFT chia DFT $N$ điểm thành các DFT nhỏ hơn (decimation), mỗi tầng có $N$ phép nhân phức và có $\\log_2N$ tầng ⇒ $N\\log_2N$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Độ phức tạp $O(N\\log_2N)$.\n- **B – Sai.** Không có thuật toán tuyến tính như vậy.\n- **C – Sai.** Chỉ giảm một nửa.\n- **D – Sai.** Còn tệ hơn $N^2$.\n\n### Điểm dễ nhầm\nFFT **không** làm thay đổi kết quả DFT, chỉ giảm số phép tính; điều kiện $N=2^M$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 12** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-15",
+          "fft"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q042",
+        "type": "multiple_choice",
+        "question": {
+          "text": "Những cặp tín hiệu – biến đổi Z nào sau đây là **đúng**? (chọn nhiều đáp án)",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$a^n u(n)\\leftrightarrow\\dfrac{1}{1-az^{-1}}$, $|z|>|a|$"
+          },
+          {
+            "id": "B",
+            "text": "$-a^n u(-n-1)\\leftrightarrow\\dfrac{1}{1-az^{-1}}$, $|z|<|a|$"
+          },
+          {
+            "id": "C",
+            "text": "$\\delta(n)\\leftrightarrow1$, ROC là toàn mặt phẳng $z$"
+          },
+          {
+            "id": "D",
+            "text": "$u(n)\\leftrightarrow\\dfrac{1}{1-z^{-1}}$, $|z|<1$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **A, B và C**\n\n### Lời giải từng bước\nBa cặp đầu là các cặp chuẩn: tín hiệu nhân quả cho ROC ngoài vòng tròn bán kính $|a|$, phản nhân quả cho ROC trong, xung đơn vị hội tụ khắp mặt phẳng. Riêng $u(n)$ có ROC $|z|>1$, không phải $|z|<1$.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Cặp cơ bản của tín hiệu nhân quả.\n- **B – Đúng.** Cùng biểu thức nhưng ROC trong ⇒ phản nhân quả.\n- **C – Đúng.** $\\delta(n)$ có $X(z)=1$.\n- **D – Sai.** ROC của $u(n)$ là $|z|>1$.\n\n### Điểm dễ nhầm\nHai tín hiệu khác nhau có thể **cùng** $X(z)$; chỉ ROC mới phân biệt. $|z|<1$ là ROC của $-u(-n-1)$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 7 – Phép biến đổi Z và miền hội tụ, trang 11** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-7",
+          "bang-cap"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "xltth-ontap-q043",
+        "type": "multiple_choice",
+        "question": {
+          "text": "Những tính chất nào sau đây của biến đổi Z là **đúng**? (chọn nhiều đáp án)",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$x(n-n_0)\\leftrightarrow z^{-n_0}X(z)$"
+          },
+          {
+            "id": "B",
+            "text": "$a^nx(n)\\leftrightarrow X(z/a)$"
+          },
+          {
+            "id": "C",
+            "text": "$x(-n)\\leftrightarrow X(1/z)$"
+          },
+          {
+            "id": "D",
+            "text": "$x(n)+x(n-1)\\leftrightarrow X(z)(1+z)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **A, B và C**\n\n### Lời giải từng bước\n$x(n-1)$ ứng với $z^{-1}X(z)$, không phải $zX(z)$; ba tính chất còn lại đúng: trễ, scaling và đảo trục thời gian.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Tính chất trễ.\n- **B – Đúng.** Scaling trên miền Z.\n- **C – Đúng.** Đảo trục thời gian.\n- **D – Sai.** Phải là $X(z)(1+z^{-1})$.\n\n### Điểm dễ nhầm\nĐừng lẫn $z$ với $z^{-1}$: trễ 1 mẫu ⇒ nhân $z^{-1}$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 8 – Các tính chất của biến đổi Z, trang 6** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-8",
+          "tinh-chat"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q044",
+        "type": "multiple_choice",
+        "question": {
+          "text": "Để tìm biến đổi Z ngược có thể dùng những cách nào sau đây? (chọn nhiều đáp án)",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Khai triển thành các phân thức hữu tỷ đơn giản"
+          },
+          {
+            "id": "B",
+            "text": "Khai triển theo chuỗi lũy thừa (chia đa thức)"
+          },
+          {
+            "id": "C",
+            "text": "Tra bảng các cặp biến đổi Z thông dụng kết hợp tính tuyến tính"
+          },
+          {
+            "id": "D",
+            "text": "Dùng thuật toán FFT"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **A, B và C**\n\n### Lời giải từng bước\nBài 9 trình bày hai phương pháp (phân thức hữu tỷ, chuỗi lũy thừa) và bảng cặp biến đổi; FFT dùng cho DFT, không phải biến đổi Z ngược.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Phương pháp chính.\n- **B – Đúng.** Dùng khi cần vài mẫu đầu.\n- **C – Đúng.** Cách nhanh cho tín hiệu quen thuộc.\n- **D – Sai.** FFT tính DFT/DFT ngược, không tính Z ngược.\n\n### Điểm dễ nhầm\nBa cách trên đều dựa trên tính tuyến tính; FFT là thuật toán cho DFT $N$ điểm.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 9 – Phép biến đổi Z ngược, trang 5** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-9",
+          "z-nguoc"
+        ],
+        "difficulty": "easy"
+      },
+      {
+        "id": "xltth-ontap-q045",
+        "type": "multiple_choice",
+        "question": {
+          "text": "Với hệ thống LTI **nhân quả**, những điều kiện nào tương đương với tính ổn định? (chọn nhiều đáp án)",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Mọi điểm cực của $H(z)$ nằm trong vòng tròn đơn vị"
+          },
+          {
+            "id": "B",
+            "text": "ROC của $H(z)$ chứa vòng tròn đơn vị"
+          },
+          {
+            "id": "C",
+            "text": "$\\sum_{n}|h(n)|<\\infty$"
+          },
+          {
+            "id": "D",
+            "text": "Có ít nhất một điểm cực nằm ngoài vòng tròn đơn vị"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **A, B và C**\n\n### Lời giải từng bước\nBa điều kiện A, B, C là ba cách phát biểu tương đương của tính ổn định (BIBO). Điều kiện D chính là dấu hiệu **không** ổn định.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Hệ nhân quả + mọi cực trong vòng tròn ⇒ ổn định.\n- **B – Đúng.** $|z|=1$ thuộc ROC ⇒ chuỗi hội tụ.\n- **C – Đúng.** Định nghĩa ổn định BIBO.\n- **D – Sai.** Đây là điều kiện không ổn định.\n\n### Điểm dễ nhầm\nNhân quả ⇒ ROC là miền **ngoài**; ổn định ⇒ vòng tròn đơn vị nằm trong ROC. Kết hợp: mọi cực phải có $|z|<1$.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 12 – Khảo sát tính nhân quả, ổn định trên miền Z, trang 7** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-12",
+          "on-dinh"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q046",
+        "type": "multiple_choice",
+        "question": {
+          "text": "Cho $x(n)$ thực, $X(k)$ là DFT $N$ điểm. Những khẳng định nào **đúng**? (chọn nhiều đáp án)",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$X(N-k)=X^*(k)$"
+          },
+          {
+            "id": "B",
+            "text": "$|X(k)|=|X(N-k)|$"
+          },
+          {
+            "id": "C",
+            "text": "$X(0)=\\sum_{n=0}^{N-1}x(n)$ là số thực"
+          },
+          {
+            "id": "D",
+            "text": "$X(k)$ luôn là số thuần ảo"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **A, B và C**\n\n### Lời giải từng bước\nVới $x(n)$ thực: $X^*(k)=X(-k)=X(N-k)$ ⇒ A đúng; lấy môđun hai vế ⇒ B đúng; $X(0)=\\sum x(n)$ là tổng các số thực ⇒ C đúng. DFT của dãy thực nói chung **không** thuần ảo.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Đối xứng liên hợp.\n- **B – Đúng.** Hệ quả của A (môđun bằng nhau).\n- **C – Đúng.** $X(0)$ là tổng các mẫu.\n- **D – Sai.** Chỉ thuần ảo trong trường hợp đặc biệt (dãy phản đối xứng lẻ).\n\n### Điểm dễ nhầm\nĐối xứng liên hợp cho **biên độ**, không cho pha: $X(k)$ và $X(N-k)$ liên hợp phức của nhau.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 15 – Phân tích phổ của tín hiệu rời rạc, trang 10** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-15",
+          "dft",
+          "doi-xung"
+        ],
+        "difficulty": "hard"
+      },
+      {
+        "id": "xltth-ontap-q047",
+        "type": "multiple_choice",
+        "question": {
+          "text": "Với $h(n)$ thực, những khẳng định nào về đáp ứng tần số $H(e^{j\\omega})$ là **đúng**? (chọn nhiều đáp án)",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$|H(e^{j\\omega})|$ là hàm chẵn của $\\omega$"
+          },
+          {
+            "id": "B",
+            "text": "$\\theta(\\omega)=\\arg H(e^{j\\omega})$ là hàm lẻ của $\\omega$"
+          },
+          {
+            "id": "C",
+            "text": "$H(e^{j\\omega})$ tuần hoàn với chu kỳ $2\\pi$"
+          },
+          {
+            "id": "D",
+            "text": "$|H(e^{j\\omega})|$ tuần hoàn với chu kỳ $\\pi$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **A, B và C**\n\n### Lời giải từng bước\n$h(n)$ thực ⇒ $H(e^{-j\\omega})=H^*(e^{j\\omega})$ ⇒ biên độ chẵn, pha lẻ. DTFT luôn tuần hoàn $2\\pi$. Biên độ **không** tuần hoàn $\\pi$ nói chung.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** $|H(-\\omega)|=|H(\\omega)|$.\n- **B – Đúng.** $\\theta(-\\omega)=-\\theta(\\omega)$.\n- **C – Đúng.** Tính tuần hoàn $2\\pi$ của DTFT.\n- **D – Sai.** Chỉ tuần hoàn $2\\pi$.\n\n### Điểm dễ nhầm\nTính chẵn/lẻ chỉ đúng khi $h(n)$ **thực**; nếu $h$ phức thì không có đối xứng này.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 16 – Biểu diễn hệ thống rời rạc trên miền tần số, trang 5** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-16",
+          "dap-ung-tan-so"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q048",
+        "type": "multiple_choice",
+        "question": {
+          "text": "Những khẳng định nào về biến đổi Z **một phía** là đúng? (chọn nhiều đáp án)",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Chỉ tính tổng trên các mẫu $n\\ge0$"
+          },
+          {
+            "id": "B",
+            "text": "Với tín hiệu nhân quả, kết quả trùng biến đổi hai phía"
+          },
+          {
+            "id": "C",
+            "text": "Tính chất trễ có thêm các số hạng điều kiện đầu $x(-1),x(-2),\\dots$"
+          },
+          {
+            "id": "D",
+            "text": "Xác định duy nhất mọi tín hiệu, kể cả không nhân quả"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **A, B và C**\n\n### Lời giải từng bước\nBiến đổi một phía bỏ toàn bộ thông tin $n<0$ nên **không** xác định duy nhất tín hiệu không nhân quả (bài 13 nêu ví dụ hai tín hiệu khác nhau có cùng $X^+(z)$).\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Định nghĩa $X^+(z)=\\sum_{n=0}^{\\infty}x(n)z^{-n}$.\n- **B – Đúng.** Khi $x(n)=0\\ \\forall n<0$ thì hai tổng bằng nhau.\n- **C – Đúng.** Công thức trễ có $x(-1),x(-2)$.\n- **D – Sai.** Không duy nhất với tín hiệu không nhân quả.\n\n### Điểm dễ nhầm\nChính vì D sai nên biến đổi một phía chỉ dùng để giải PTSP với điều kiện đầu, không dùng để nhận dạng tín hiệu.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Bài 13 – Phép biến đổi Z một phía, trang 4** (đã đọc)",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-2",
+          "bai-13",
+          "z-mot-phia"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q049",
+        "type": "multiple_choice",
+        "question": {
+          "text": "Những hệ thống nào sau đây là **ổn định**? (chọn nhiều đáp án)",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "$h(n)=(0.5)^n u(n)$"
+          },
+          {
+            "id": "B",
+            "text": "$h(n)=\\delta(n)-\\delta(n-1)$"
+          },
+          {
+            "id": "C",
+            "text": "$h(n)=2^n u(n)$"
+          },
+          {
+            "id": "D",
+            "text": "$h(n)=u(n)$"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A",
+            "B"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **A và B**\n\n### Lời giải từng bước\n$\\sum|h|$: A cho $2<\\infty$, B cho $2<\\infty$; C phân kỳ ($2^n$), D phân kỳ ($\\sum1$).\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Chuỗi hình học hội tụ.\n- **B – Đúng.** Chỉ hai mẫu, tổng $=2$.\n- **C – Sai.** $|a|=2>1$.\n- **D – Sai.** $\\sum_{n\\ge0}1=\\infty$.\n\n### Điểm dễ nhầm\n$u(n)$ **không** ổn định dù bị chặn — điều kiện là chuỗi $\\sum|h(n)|$ hội tụ.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-5",
+          "on-dinh"
+        ],
+        "difficulty": "medium"
+      },
+      {
+        "id": "xltth-ontap-q050",
+        "type": "multiple_choice",
+        "question": {
+          "text": "Những khẳng định nào về lấy mẫu tín hiệu là **đúng**? (chọn nhiều đáp án)",
+          "images": []
+        },
+        "choices": [
+          {
+            "id": "A",
+            "text": "Tần số số và tần số tương tự liên hệ bởi $\\omega=2\\pi F/F_s$"
+          },
+          {
+            "id": "B",
+            "text": "Cần $F_s>2F_{\\max}$ để tránh trùm phổ"
+          },
+          {
+            "id": "C",
+            "text": "Khi $F_s<2F_{\\max}$ xảy ra hiện tượng trùm phổ (aliasing)"
+          },
+          {
+            "id": "D",
+            "text": "Tăng $F_s$ làm dải tần số không trùm phổ hẹp lại"
+          }
+        ],
+        "answer": {
+          "correctChoiceIds": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "explanation": {
+          "text": "### Đáp án\nĐáp án đúng: **A, B và C**\n\n### Lời giải từng bước\nTăng $F_s$ làm dải không trùm phổ $(-F_s/2,F_s/2)$ **rộng** ra, không hẹp lại.\n\n### Phân tích từng lựa chọn\n- **A – Đúng.** Công thức đổi tần số.\n- **B – Đúng.** Định lý lấy mẫu.\n- **C – Đúng.** Định nghĩa aliasing.\n- **D – Sai.** Tăng $F_s$ ⇒ dải Nyquist rộng hơn.\n\n### Điểm dễ nhầm\nĐiều kiện chống trùm phổ là $F_{\\max}<F_s/2$; $F_s$ càng lớn càng an toàn.\n\n### Nguồn\n- Câu **sinh theo phong cách đề** (không trích nguyên văn), dựa trên dạng câu của `Xử lý tín hiệu - giữa kì 20241.pdf` và `Xử lý tín hiệu - cuối kì 20231.pdf`.\n- **Nguyễn Quốc Trung (2008), *Xử lý tín hiệu và lọc số*, Tập 1, NXB Khoa học và Kỹ thuật, Chương 1** (giáo trình mà bộ slide IT4172 dẫn ở trang cuối mỗi bài).",
+          "images": []
+        },
+        "tags": [
+          "xlth",
+          "on-tap",
+          "sinh-theo-de",
+          "chuong-1",
+          "bai-2",
+          "lay-mau"
+        ],
+        "difficulty": "medium"
+      }
+    ]
+  }
+}
