@@ -1,0 +1,78 @@
+{
+ "gk20231-01": {
+  "src": [
+   "gk20231-01-src.png"
+  ],
+  "figs": []
+ },
+ "gk20231-02": {
+  "src": [
+   "gk20231-02-src.png"
+  ],
+  "figs": [
+   "gk20231-02-fig1.png"
+  ]
+ },
+ "gk20231-03": {
+  "src": [
+   "gk20231-03-src.png"
+  ],
+  "figs": [
+   "gk20231-03-fig1.png"
+  ]
+ },
+ "gk20231-04": {
+  "src": [
+   "gk20231-04-src.png"
+  ],
+  "figs": [
+   "gk20231-04-fig1.png"
+  ]
+ },
+ "gk20231-05": {
+  "src": [
+   "gk20231-05-src.png"
+  ],
+  "figs": [
+   "gk20231-05-fig1.png"
+  ]
+ },
+ "gk20231-06": {
+  "src": [
+   "gk20231-06-src.png",
+   "gk20231-06-src2.png"
+  ],
+  "figs": [
+   "gk20231-06-fig1.png",
+   "gk20231-06-fig2.png",
+   "gk20231-06-fig3.png",
+   "gk20231-06-fig4.png",
+   "gk20231-06-fig5.png"
+  ]
+ },
+ "gk20231-07": {
+  "src": [
+   "gk20231-07-src.png",
+   "gk20231-07-src2.png"
+  ],
+  "figs": [
+   "gk20231-07-fig1.png"
+  ]
+ },
+ "gk20231-08": {
+  "src": [
+   "gk20231-08-src.png"
+  ],
+  "figs": [
+   "gk20231-08-fig1.png"
+  ]
+ },
+ "gk20231-09": {
+  "src": [
+   "gk20231-09-src.png"
+  ],
+  "figs": [
+   "gk20231-09-fig1.png"
+  ]
+ }
+}

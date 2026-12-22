@@ -193,3 +193,36 @@ verdict), `notes/evidence-<subject>.jsonl` (per-question provenance), `notes/rev
   Anh.pdf`, `cuối kì 20191.pdf`, `giữa kì 20231.pdf`, scans `cuối kì 20211.pdf` (25p), `ôn tập cuối kì
   20252.pdf` (88p); PTTKHT `cuối kì 20221/20232/20241/20252`, `giữa kì 20242`, `thi thử 20221/20241/
   20242/20202/20212`, `tổng ôn 2`, `cuối kì 20181/20212`, scans `cuối kì 20211.pdf` (46p).
+
+### Wave 3–4 — nhập toàn bộ đề còn lại (phiên 2026-12-22)
+
+- **NMCNPM** `nmcnpm_on_tap_tong_hop.json`: **864 câu** (832 single_choice + 32 multiple_choice),
+  976 ảnh tham chiếu. Nguồn mới: `lms` 324 (giữ), `ontap20252` 197 (scan 88 trang `it3180ontap20252-pNN.jpg`),
+  `ontap` 89, `fmt` 79, `dm20252` 52, `cma` 30, `ck20221` 27, `ck20191` 20 (đề 20191 2 cột), `gk20242` 19,
+  `tt20221` 12, `gk20231` 9 (đáp án chỉ khoanh đỏ — candidate), `nm20211` 6 (scan 25 trang `nm20211-pNN.png`).
+  Loại trùng: dm20252-043≡lms-264, 048≡lms-225; ontap-001≡dm20252-051, 012≡dm20252-052, 016≡dm20252-001,
+  051≡dm20252-012; 14 câu nm20211 trùng lms/gk20242/ck20221. Loại `ontap20252-001` (tự luận mở).
+  Ghi chú: `ontap-050/052/053/054` đáp án nhiều gạch đầu dòng; `ontap-057` sửa đáp án A (Low-fidelity
+  interactive prototype); Q41 ontap20252 sửa đủ phương án A–E.
+- **PTTKHT** `pttkht_on_tap_tong_hop.json`: **386 câu** (336 single_choice + 49 multiple_choice + 1 fill_gap),
+  458 ảnh tham chiếu. Nguồn: ck20242 60, rev1 20, gk20242 159 (4 bộ đề, tô vàng), ck20222 24, pt20211 33
+  (scan 46 trang, candidate), tt20242 17 (Moodle SEB, 1 fill_gap), tt20221 15, ck20232 13, ck20221 12,
+  ck20251 11, tt20241 9, ck20241 5, tongon2 5, tt20212 3. Loại trùng: tongon2 12 câu ≡ rev1/ck20232,
+  tt20242-20≡rev1-q005, 6 câu pt20211 trùng đề cũ, gk20242-06b-02≡06a-02.
+- Parser/công cụ mới: `parse_word_exam.py`, `parse_nm20191.py`, `parse_blearning.py`,
+  `parse_gk20242.py`, `build_gk20242.py`, `build_gk20231.py`, `build_scan.py`, `build_ontap20252.py`,
+  `append_evidence.py`; `assemble_extra.py` hỗ trợ `excluded_reason` và `fill_gap`.
+- Evidence: `notes/evidence-nmcnpm.jsonl` 864 dòng, `notes/evidence-pttkht.jsonl` 386 dòng.
+  Chi tiết trong addendum đợt 3–4 của `notes/review-nmcnpm.md` và `notes/review-pttkht.md`.
+- Đã kiểm: validator OK (nm: 7 WARN cũ; pt: 0 WARN), `dupes.mjs` chỉ còn các cặp cố ý khác tập phương án,
+  mọi tham chiếu ảnh tồn tại.
+
+### Wave 5 (đang xử lý) — PTTKHT `thi thử kì 20232.pdf`
+- PDF 3 trang: trang 1–2 có **5 câu trắc nghiệm A–D** (không có khoá đáp án ⇒ tác giả độc lập); Q3 có sơ đồ
+  tuần tự (hình nhúng), Q4 có sơ đồ máy trạng thái (hình nhúng); trang 3 là mẫu “PHIẾU XUẤT KHO”
+  (phần bài tập/tự luận, không phải trắc nghiệm ⇒ bỏ).
+- Items `scratch/pttkht/items_pt_tt20232.json` (pt20232-01..05), crops `pt20232-*-src*.png` + `*-fig1.png`,
+  manifest `_pt_tt20232_crops.json`, batch 29.
+
+### Wave 5 hoàn tất
+- Đã nhập 5 câu `pt20232-01..05` (thi thử kì 20232) vào PTTKHT: pack **391 câu** (341 single + 49 multiple + 1 fill_gap), validator OK 0 WARN, không trùng câu khác. Cờ `pt20232-02` (ambiguous FURPS). Trang 3 “PHIẾU XUẤT KHO” là tự luận, bỏ.
