@@ -168,3 +168,26 @@ Kiểm tra trực quan (render 150 dpi + đọc ảnh): đã xác nhận lại s
 
 ## Nhóm (b) — marker mâu thuẫn kiến thức chuyên môn
 Không phát hiện câu nào có marker rõ ràng nhưng mâu thuẫn với kiến thức chuẩn; các câu nghi vấn duy nhất là hai câu trùng stem “Product Backlog là gì?” và “Đâu là phát biểu đúng?” (khác tập lựa chọn giữa các lần làm bài) — đã gộp/loại và ghi nhận ở trên.
+
+## Addendum (bổ sung ck20221, phiên 2026-12-22)
+
+- Nguồn mới: **Công nghệ phần mềm - cuối kì 20221.pdf** — thêm **27** câu vào pack (tổng pack: **449** câu).
+- Mỗi câu có ảnh trích nguồn (trang bản in) đính kèm trong phần giải thích; câu có hình có thêm ảnh hình trong `question.images`.
+- Đáp án: bản in MOOC ẩn kết quả; các câu có đối chiếu với **quiz LMS.pdf** (đáp án in kèm “The correct answer is”/dấu ✓) và **quiz cô Mai Anh.pdf** được ưu tiên; các câu còn lại do tác giả xác định theo kiến thức chuẩn (cờ nêu trong bảng dưới).
+- Câu trùng đã loại (18): `ck20221-001` ≡ `lms-141`, `ck20221-002` ≡ `lms-159`, `ck20221-004` ≡ `lms-070`, `ck20221-010` ≡ `lms-073`, `ck20221-012` ≡ `lms-001`, `ck20221-014` ≡ `gk20242-005`, `ck20221-015` ≡ `lms-082`, `ck20221-016` ≡ `lms-078`, `ck20221-017` ≡ `gk20242-010`, `ck20221-020` ≡ `lms-235`, `ck20221-029` ≡ `ck20221-011`, `ck20221-030` ≡ `lms-074`, `ck20221-032` ≡ `lms-076`, `ck20221-033` ≡ `lms-227`, `ck20221-037` ≡ `lms-160`, `ck20221-039` ≡ `lms-002`, `ck20221-041` ≡ `gk20242-007`, `ck20221-044` ≡ `gk20242-002`.
+- Câu có cờ cần lưu ý (8):
+
+  - `ck20221-005` — nuance: A là định nghĩa ngắn kiểu PMI (có thời hạn, kết quả duy nhất) nhưng thiếu ràng buộc; D đầy đủ hơn nên là “đúng nhất”; bản in học viên chọn D.
+  - `ck20221-006` — ambiguous-multi-correct: sơ đồ có Flat 1—* Leasing Contract và Leasing Contract *—* Tenant nên A, B, E đều là khả năng hợp lệ theo UML; nguồn là single_choice và học viên chọn B (nằm trong tập đúng).
+  - `ck20221-011` — candidate-disagreement: candidate chọn D nhưng Scrum chỉ có 3 vai trò (Product Owner, Scrum Master, Developers) và không có vai trò Tester riêng → B.
+  - `ck20221-018` — ambiguous-scope: theo PMBOK, quality management là một knowledge area của quản trị dự án (→ B); nhưng theo khung môn IT3180 (Ch.4 Quản lý dự án phần mềm vs Ch.9 Đảm bảo chất lượng phần mềm; LMS tr.225 xếp ĐBCL là quy trình riêng liên quan tới quản lý dự án) thì ĐBCL không thuộc phạm vi quản trị dự án → giữ C. Candidate chọn C.
+  - `ck20221-022` — wording: stem hỏi "phát biểu đúng về mức độ kiểm thử" nhưng các phương án chỉ là tên loại kiểm thử; chỉ A gồm hai mức kiểm thử (hệ thống, tích hợp).
+  - `ck20221-023` — candidate-disagreement: bản in chọn B; đáp án đúng là D — định nghĩa giai đoạn thiết kế (tiếp theo phân tích, xây dựng mô hình vật lý về xử lý, dữ liệu, giao diện).
+  - `ck20221-025` — candidate-disagreement: bản in chọn D (Incremental Prototype); đáp án đúng là B (Evolutionary Prototype) — hình vẽ Initial Requirements → Initial Prototype → Feedback → Refine Requirements → Refine Prototype → quay lại Feedback → Final Product; LMS tr.56 xác nhận Evolutionary Prototype.
+  - `ck20221-034` — ambiguous: B và C đều có thể đúng theo UML (liên kết tự thân *..* trên A cho phép A1–A2); chọn B theo candidate/đáp án một lựa chọn của đề.
+
+### Lưu ý đã xử lý khi hợp nhất
+
+- `ck20221-017` trùng `gk20242-010`: đề có 4 phương án bị ghép nửa (bản dịch lỗi) của Tuyên ngôn Agile; pack giữ bản `gk20242-010` theo **đáp án chính thức của LMS** (giữa kì 20242, “The correct answer is: Các cá nhân và tương tác giữa các cá nhân để tuân thủ kế hoạch”), loại bản `ck20221-017` (bản đề xuất “Cộng tác với khách hàng…”).
+- `ck20221-036`: các phương án là 4 hình use case; hiển thị lần lượt là “Phương án a–d” với 4 ảnh hình a–d (đã thay nhãn [IMAGE] trong giải thích bằng “Phương án a–d”).
+- Kiểm tra bằng vision: `ck20221-025` = Evolutionary Prototype (đối chiếu quiz LMS tr.56), `ck20221-035` = Throwaway Prototype (quiz LMS tr.57), `ck20221-027` = Kiến trúc phân lớp, `ck20221-006/034` biểu đồ lớp Flat–Leasing Contract–Tenant / A–A1–A2–B–C, `ck20221-036` = Phương án d (quiz LMS tr.135, Question 10).

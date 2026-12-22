@@ -157,3 +157,27 @@ Figure crops were extracted from the named source page (300 dpi, padding 3 pt) t
   `media totals {'svg': 28, 'ascii': 1, 'src': 24}, referenced src files 24` → **all media OK**.
 - `notes/evidence-pttkht.jsonl` regenerated — only change: `rev1-q002` page `1 → 2` (all other 79
   records unchanged; the evidence schema has no media field).
+
+## Addendum (bổ sung ck20222, phiên 2026-12-22)
+
+- Nguồn mới: **Phân tích thiết kế hệ thống - cuối kì 20222.pdf** — thêm **24** câu vào pack (tổng pack: **104** câu).
+- Mỗi câu có ảnh trích nguồn (trang bản in) đính kèm trong phần giải thích; câu có hình có thêm ảnh hình trong `question.images`.
+- Đáp án: bản in MOOC ẩn kết quả; mực khoanh/đánh dấu tay trên bản in không được dùng làm đáp án. Toàn bộ câu được xác định độc lập theo chuẩn UML/kiến thức học phần, có trích dẫn tài liệu.
+- Câu trùng đã loại (22): `ck20222-025` ≡ `ck20222-008`, `ck20222-026` ≡ `ck20222-017`, `ck20222-027` ≡ `ck20222-013`, `ck20222-028` ≡ `ck20222-014`, `ck20222-029` ≡ `ck20222-021`, `ck20222-030` ≡ `ck20222-023`, `ck20222-031` ≡ `ck20222-020`, `ck20222-032` ≡ `ck20222-006`, `ck20222-033` ≡ `ck20222-019`, `ck20222-038` ≡ `ck20222-010`, `ck20222-039` ≡ `ck20222-004`, `ck20222-041` ≡ `ck20222-015`, `ck20222-042` ≡ `ck20222-012`, `ck20222-043` ≡ `ck20222-007`, `ck20222-044` ≡ `ck20222-001`, `ck20222-024` ≡ `ck20222 twin (timer artifact in key)`, `ck20222-034` ≡ `ck20222 twin (timer artifact in key)`, `ck20222-035` ≡ `ck20222 twin (timer artifact in key)`, `ck20222-036` ≡ `ck20222 twin (timer artifact in key)`, `ck20222-040` ≡ `ck20222 twin (timer artifact in key)`, `ck20222-045` ≡ `ck20222 twin (timer artifact in key)`, `ck20222-046` ≡ `ck20222 twin (timer artifact in key)`.
+- Câu có cờ cần lưu ý (7):
+
+  - `ck20222-007` — candidate-disagreement: mực khoanh bản in chọn B ('lớp thực thể') nhưng lớp lĩnh vực thể hiện khái niệm nghiệp vụ → A
+  - `ck20222-008` — ambiguous: tài liệu tổng quát có thể gán 'hành vi nhiều đối tượng' cho sơ đồ tương tác/cộng tác; học phần dùng cụm này cho Activity Diagram → D
+  - `ck20222-010` — candidate-disagreement: mực khoanh bản in chọn B ('mức độ tương tác') nhưng kiến trúc phân tầng chia theo khối chức năng → A
+  - `ck20222-011` — candidate-disagreement: mực khoanh bản in chọn B (Link) nhưng Category là lớp liên kết (association class) → C
+  - `ck20222-012` — candidate-disagreement: mực khoanh bản in chọn B ('U cung cấp thông tin cho A') nhưng liên kết không biểu diễn dòng tin và A tham gia bị động → C
+  - `ck20222-014` — candidate-disagreement: mực khoanh bản in chọn A ('10 lần cùng lúc') nhưng 1*[i=0..9] là vòng lặp 10 lần liên tiếp → B
+  - `ck20222-015` — candidate-disagreement: bản in tích A, C, E nhưng C (biểu đồ thành phần) không thuộc deployment → chỉ A, E
+
+### Lưu ý đã xử lý khi hợp nhất
+
+- Bản in 20222 chứa **2 lần** cùng bộ câu hỏi (hai phần trang 1–11 và 12–21, phương án đảo thứ tự); đã gộp còn 1 câu cho mỗi câu hỏi (24 câu: `ck20222-001`…`ck20222-023` và `ck20222-037`).
+- `ck20222-010` ≡ `ck20222-038` (cùng câu “Kiến trúc phân tầng thường được sử dụng để…”): hai bản tác giả độc lập chọn khác nhau (A. khối chức năng / D. xu thế phát triển); pack giữ bản `ck20222-010` với đáp án **A — phân chia theo các khối chức năng** (khớp mô hình 5 tầng của học phần: tương tác người–máy / lĩnh vực nghiệp vụ / quản lý dữ liệu / nền tảng / kiến trúc vật lý). Đã loại bản trùng `ck20222-038`.
+- Kiểm tra bằng vision các câu có hình: `003` («extend» A→B ⇒ B sử dụng A, không bắt buộc — B), `004` (2a/2b/2c ⇒ đồng thời — B), `011`/`046` (Category gắn nét đứt vào association ⇒ association class — C), `012`/`042` (mũi tên U→A ⇒ A tham gia bị động — C/D), `013`/`027` (Hình 3 — `List<SinhVien>` — C), `014`/`028` (`1*[i=0..9]` ⇒ 10 lần liên tiếp — B/C), `017`/`026` (Hình 3 — B), `035` («extend» — B), `037` (gói A→B, chèn interface ⇒ Hình 4 — C), `039` (đồng thời — B), `046` (C).
+- Đã làm sạch artifact đồng hồ “1:07:10” lẫn trong stem/lựa chọn của 7 trường thuộc 6 câu (`ck20222-003`, `005`, `009`, `011`, `016`, `018`, `022`).
+- 2 câu kéo-thả/không có radio trong đề 20222 (`753b87`, `3bd63a`) bị bỏ qua vì không phải trắc nghiệm có phương án chuẩn.

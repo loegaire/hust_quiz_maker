@@ -134,3 +134,62 @@ verdict), `notes/evidence-<subject>.jsonl` (per-question provenance), `notes/rev
 2. Settle the `notes/flagged-for-review.md` items with a stronger model.
 3. Some answer sources are scans whose marks are a compiler's key (`hpt 20221` red fills measured 24/25):
    a second human read would upgrade them from "measured" to "certain".
+
+## Web scan transcription — `Web - cuối kì 20212.pdf` pages 1–14 (2026-12-22)
+- Rendered pages 1–14 at 120–500 dpi with `pdftoppm`, transcribed via vision (no OCR), solved from
+  authoritative docs, curl-verified every citation URL (all 200).
+- Output: `scratch/web/parts/scan_20212_a.json` — 14 questions (`w20212-p01`..`w20212-p14`, printed
+  Q1, 4, 5, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19). No skipped pages, no partial-transcription flags.
+- Student candidates visible: p01 = A (screen, wrong; answer C event), p03 = C (correct); all other
+  pages show "Not yet answered" with no radio selected.
+- Cross-checked duplicate questions in `q20221.json` (same bank): confirmed option wording for p06/PHP
+  and the 20221 candidate picks (screen / C / cookie C / statements) but 20221 has no answer key either.
+- Notes: p11 options A/C differ only by `mysqli_connect` vs `mysql_connect` (verified by pixel crop at
+  500 dpi); p10 code is `[] == 0` and `[] == ""` (both `==`, node-confirmed true/true).
+
+## Session 2026-12-22 — Web pack + SWE extras (ck20221 / ck20222)
+
+### Delivered this session (uncommitted until push)
+- **NEW** `public/quizzes/web_on_tap_tong_hop.json` — 470 câu (396 sc / 62 mc / 12 fill_gap), 701 media
+  (48 câu có ảnh đề, 470/470 câu có ảnh trích nguồn), 0 ảnh thiếu. Nguồn: quiz thầy Hoàng 20252 (192
+  marker ✓), 20241 (214: 20 Servlet có ✓ in kèm + teacher explanation; còn lại candidate), cuối kì 20221
+  (49), thi thử 20241 (30), và 2 đề scan 20211 (30 câu vision) + 20212 (12 câu vision).
+  - 35 câu trùng gộp từ dữ liệu gốc + 14 cặp trùng xuyên nguồn (đảo thứ tự phương án) bị loại thêm ở
+    bước cross-source dedup → 0 duplicate stem (`dupes.mjs`).
+  - Loại vì bản in lỗi: w20252-3, w20252-77511b, w20252-7, w20241-0eba4a (in bị cắt mất phương án),
+    w20252-3b80c2 (LMS chấm 0/1 trái chuẩn ECMAScript: arrCopy = arr ⇒ length 4), w20212-p29 (ảnh cắt
+    trước phương án). 3 câu code-simulation (f0b4ef, ba3c58, 91e50c) không đưa vào pack.
+  - 42 câu scan trùng câu đã có (question bank 20221) bị loại ở bước dedup scan.
+  - 36 cờ trong `scratch/web/assemble_report.json` (candidate disagreements, partial 0.5, ambiguous);
+    xem `notes/review-web.md`.
+- **NMCNPM** `nmcnpm_on_tap_tong_hop.json` — thêm 45 câu từ `cuối kì 20221.pdf` (candidate + đối chiếu LMS
+  quiz), sau dedup còn **449 câu** (18 câu trùng LMS/gk20242 hoặc trùng trong đề bị loại — xem addendum
+  `notes/review-nmcnpm.md`). Fix: `ck20221-036` 4 phương án hình → nhãn “Phương án a–d” + 4 ảnh.
+- **PTTKHT** `pttkht_on_tap_tong_hop.json` — thêm 46 câu từ `cuối kì 20222.pdf` (đề in 2 lần cùng bộ câu
+  hỏi, đảo phương án) → gộp còn **104 câu** (24 câu ck20222: 001–023 + 037). Đã làm sạch artifact đồng hồ
+  “1:07:10” (7 trường). New: `scratch/web/parse_moodle_review.py` (parse Moodle Attempt review),
+  `scratch/web/build_extra2.py`.
+- Evidence/Review: `notes/evidence-web.jsonl` (470), `notes/review-web.md`; cập nhật
+  `notes/evidence-nmcnpm.jsonl` (449), `notes/evidence-pttkht.jsonl` (104) + addendum review.
+- Ảnh: `public/images/web/` 748 files (663 crop MOOC + 85 trang scan), `nmcnpm` 65+9, `pttkht` 88+15.
+
+### Vision verification of figure questions (2026-12-22)
+- PTTKHT ck20222: 003/035 «extend» A→B ⇒ **B sử dụng A, không bắt buộc** (khớp bộ đề NMCNPM giữa kì
+  20231 Q-3: “A can extend B + B might or might not invoke A”); 011/046 association class (C); 012/042
+  mũi tên U→A ⇒ A bị động (C/D); 013/027 Hình 3 (C); 014/028 10 lần liên tiếp (B/C); 017/026 Hình 3 (B);
+  037 Hình 4 interface (C); 004/039 đồng thời (B). Hình 003 lấy lại từ raster nhúng đầy đủ
+  (`doc.extract_image`) vì bản render trang bị cắt mất nhãn «extend».
+- NMCNPM ck20221: 025 Evolutionary (quiz LMS tr.56), 035 Throwaway (tr.57), 027 phân lớp (C), 006 A,B,E,
+  034 B, 036 Phương án d (quiz LMS tr.135 Q10 xác nhận).
+- Discrepancy resolved: ck20221-017 ≡ gk20242-010 (Agile values) → giữ gk20242-010 theo key LMS;
+  ck20222-010 ≡ 038 (kiến trúc phân tầng) → giữ 010 (A – khối chức năng), loại 038 (D).
+
+### Wave 2 prepared (chưa tác giả)
+- `scratch/pttkht/q_ck20251.json` + `scratch/pttkht/items_pt_ck20251.json` (11 câu MCQ từ Moodle
+  Attempt review 20251, bài 4.00/4.00 = 100% ⇒ đáp án = phương án được chọn; bỏ 5 câu kéo-thả) +
+  crops `public/images/pttkht/_pt_ck20251_crops.json`. Chưa assemble/chưa viết explanation.
+- Còn lại chưa xử lý (trắc nghiệm, cần bước parse + tác giả): NMCNPM `thi thử kì 20221.pdf` (MOOC
+  daotao.ai), `đề mẫu kì 20252.pdf` (54 câu, 2 cột), `ôn tập trắc nghiệm.pdf` (57 câu), `quiz cô Mai
+  Anh.pdf`, `cuối kì 20191.pdf`, `giữa kì 20231.pdf`, scans `cuối kì 20211.pdf` (25p), `ôn tập cuối kì
+  20252.pdf` (88p); PTTKHT `cuối kì 20221/20232/20241/20252`, `giữa kì 20242`, `thi thử 20221/20241/
+  20242/20202/20212`, `tổng ôn 2`, `cuối kì 20181/20212`, scans `cuối kì 20211.pdf` (46p).
