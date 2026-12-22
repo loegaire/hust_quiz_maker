@@ -7,7 +7,7 @@
   "language": "vi",
   "source": {
    "type": "moodle-blearning-attempt-review",
-   "notes": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf (Moodle attempt review, «The correct answer is:»); Phân tích thiết kế hệ thống - cuối kì 20242.pdf (bLearning attempt review, 3 kíp, «The correct answer is: a.»). Chỉ dùng câu có marker đáp án đúng tường minh.; Phân tích thiết kế hệ thống - cuối kì 20222.pdf (MOOC ẩn kết quả; đáp án xác định theo kiến thức chuẩn, ảnh trích nguồn đính kèm)"
+   "notes": "Phân tích thiết kế hệ thống - tổng ôn 1.pdf (Moodle attempt review, «The correct answer is:»); Phân tích thiết kế hệ thống - cuối kì 20242.pdf (bLearning attempt review, 3 kíp, «The correct answer is: a.»). Chỉ dùng câu có marker đáp án đúng tường minh.; Phân tích thiết kế hệ thống - cuối kì 20222.pdf (MOOC ẩn kết quả; đáp án xác định theo kiến thức chuẩn, ảnh trích nguồn đính kèm); Phân tích thiết kế hệ thống - cuối kì 20251.pdf (MOOC ẩn kết quả; đáp án xác định theo kiến thức chuẩn, ảnh trích nguồn đính kèm); Phân tích thiết kế hệ thống - cuối kì 20232.pdf (MOOC ẩn kết quả; đáp án xác định theo kiến thức chuẩn, ảnh trích nguồn đính kèm); Phân tích thiết kế hệ thống - cuối kì 20241.pdf (MOOC ẩn kết quả; đáp án xác định theo kiến thức chuẩn, ảnh trích nguồn đính kèm); Phân tích thiết kế hệ thống - cuối kì 20221.pdf (MOOC ẩn kết quả; đáp án xác định theo kiến thức chuẩn, ảnh trích nguồn đính kèm); Phân tích thiết kế hệ thống - thi thử kì 20241.pdf (MOOC ẩn kết quả; đáp án xác định theo kiến thức chuẩn, ảnh trích nguồn đính kèm); Phân tích thiết kế hệ thống - thi thử kì 20221.pdf (MOOC ẩn kết quả; đáp án xác định theo kiến thức chuẩn, ảnh trích nguồn đính kèm)"
   },
   "settings": {
    "shuffleQuestions": true,
@@ -4842,6 +4842,3176 @@
      "architecture"
     ],
     "difficulty": "hard"
+   },
+   {
+    "id": "ck20251-001",
+    "type": "single_choice",
+    "question": {
+     "text": "Mục tiêu thiết kế để dễ mở rộng và thay đổi hệ thống thường mâu thuẫn với mục tiêu nào sau\nđây?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Mỗi lớp biểu diễn đúng 1 thứ, không tích hợp nhiều vai trò trong 1 lớp."
+     },
+     {
+      "id": "B",
+      "text": "Tiết kiệm bộ nhớ, tối ưu hóa các xử lý tính toán."
+     },
+     {
+      "id": "C",
+      "text": "Thiết kế các lớp nhỏ chỉ có 1 lý do để thay đổi."
+     },
+     {
+      "id": "D",
+      "text": "Duy trì tính ổn định và tương thích của các khái niệm trong các lớp trong cùng 1 cây kế\nthừa."
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Tiết kiệm bộ nhớ, tối ưu hóa các xử lý tính toán.**\n\n### Lời giải từng bước\nMục tiêu \"dễ mở rộng và thay đổi hệ thống\" (extensibility, modifiability) đòi hỏi thiết kế tách biệt trách nhiệm, phụ thuộc lỏng và các lớp nhỏ, ổn định để một thay đổi chỉ ảnh hưởng cục bộ. Ba phương án A, C, D đều là các nguyên tắc phục vụ mục tiêu này: mỗi lớp đảm nhận một trách nhiệm (SRP), lớp chỉ có một lý do để thay đổi, và cây kế thừa giữ được tính ổn định/tương thích (LSP). Ngược lại, \"tiết kiệm bộ nhớ, tối ưu hóa các xử lý tính toán\" là mục tiêu hiệu năng, thường phải đạt được bằng cách gộp lớp, tăng phụ thuộc hoặc viết cấu trúc cứng rất khó mở rộng. Vì vậy mục tiêu dễ mở rộng thường mâu thuẫn với mục tiêu tối ưu hiệu năng ở lựa chọn B.\n\n### Phân tích từng lựa chọn\n- **A.** Mỗi lớp biểu diễn đúng 1 thứ, không tích hợp nhiều vai trò trong 1 lớp. — **Sai**: đây là nguyên tắc đơn trách nhiệm (SRP), giúp thay đổi cục bộ nên cùng hướng với mục tiêu dễ mở rộng, không mâu thuẫn.\n- **B.** Tiết kiệm bộ nhớ, tối ưu hóa các xử lý tính toán. — **Đúng**: mục tiêu hiệu năng thường đánh đổi trực tiếp với tính linh hoạt/mở rộng (gộp lớp, tăng phụ thuộc, tối ưu sớm), nên đây là mục tiêu mâu thuẫn.\n- **C.** Thiết kế các lớp nhỏ chỉ có 1 lý do để thay đổi. — **Sai**: đây là hệ quả của SRP và là cách đạt được thiết kế dễ thay đổi, cùng hướng với mục tiêu.\n- **D.** Duy trì tính ổn định và tương thích của các khái niệm trong các lớp trong cùng 1 cây kế thừa. — **Sai**: giữ cây kế thừa ổn định (nguyên tắc thay thế Liskov) giúp mở rộng an toàn nên không mâu thuẫn.\n\n### Điểm dễ nhầm\nCâu hỏi hỏi mục tiêu *mâu thuẫn*, nên ba phương án về chia nhỏ trách nhiệm/ổn định kế thừa đều là đồng minh của tính mở rộng; chỉ mục tiêu tối ưu bộ nhớ - tính toán (hiệu năng) mới là đánh đổi.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.1:** Câu hỏi Question 1 (mã ck20251-001) về mục tiêu thiết kế dễ mở rộng và thay đổi hệ thống.\n- **Wikipedia – SOLID:** https://en.wikipedia.org/wiki/SOLID — Nguyên tắc đơn trách nhiệm (SRP) và mở đóng (OCP) định hướng thiết kế dễ mở rộng/thay đổi.\n- **Wikipedia – Open–closed principle:** https://en.wikipedia.org/wiki/Open%E2%80%93closed_principle — Thực thể mở để mở rộng nhưng đóng với sửa đổi.",
+     "images": [
+      {
+       "id": "ck20251-001-src1",
+       "src": "images/pttkht/ck20251-001-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 1 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20251-001-src2",
+       "src": "images/pttkht/ck20251-001-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "design-principles"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20251-002",
+    "type": "single_choice",
+    "question": {
+     "text": "Với mô hình lĩnh vực như trong sơ đồ thì đối tượng nào ở trạng thái không hợp lệ?",
+     "images": [
+      {
+       "id": "ck20251-002-fig1",
+       "src": "images/pttkht/ck20251-002-fig1.png",
+       "alt": "Sơ đồ mô hình lĩnh vực: lớp Chuyển Bay với thuộc tính thời gian và ràng buộc {thời gian < 4} (cuối kì 20251, tr.2)"
+      },
+      {
+       "id": "ck20251-002-fig2",
+       "src": "images/pttkht/ck20251-002-fig2.png",
+       "alt": "Phương án a — f1:Chuyển Bay, thời gian = 3 (cuối kì 20251, tr.2)"
+      },
+      {
+       "id": "ck20251-002-fig3",
+       "src": "images/pttkht/ck20251-002-fig3.png",
+       "alt": "Phương án b — f2:Chuyển Bay, thời gian = 2 (cuối kì 20251, tr.2)"
+      },
+      {
+       "id": "ck20251-002-fig4",
+       "src": "images/pttkht/ck20251-002-fig4.png",
+       "alt": "Phương án c — f5:Chuyển Bay, thời gian = 5 (cuối kì 20251, tr.2)"
+      },
+      {
+       "id": "ck20251-002-fig5",
+       "src": "images/pttkht/ck20251-002-fig5.png",
+       "alt": "Phương án d — f3:Chuyển Bay, thời gian = 1 (cuối kì 20251, tr.2)"
+      }
+     ]
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Phương án a"
+     },
+     {
+      "id": "B",
+      "text": "Phương án b"
+     },
+     {
+      "id": "C",
+      "text": "Phương án c"
+     },
+     {
+      "id": "D",
+      "text": "Phương án d"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Phương án c**\n\n### Lời giải từng bước\nSơ đồ lĩnh vực cho lớp Chuyển Bay có thuộc tính thời gian, kèm ràng buộc (constraint) đặt trong dấu ngoặc nhọn {thời gian < 4} nối vào lớp bằng nét đứt. Ba đối tượng ở phương án a (f1:Chuyển Bay, thời gian = 3), b (f2:Chuyển Bay, thời gian = 2), d (f3:Chuyển Bay, thời gian = 1) đều thỏa mãn 1 < 4, 2 < 4, 3 < 4. Riêng phương án c là đối tượng f5:Chuyển Bay với thời gian = 5, vi phạm ràng buộc vì 5 không nhỏ hơn 4. Do đó f5 ở trạng thái không hợp lệ.\n\n### Phân tích từng lựa chọn\n- **A.** Phương án a (hình: f1:Chuyển Bay, thời gian = 3) — **Sai**: 3 < 4 nên đối tượng hợp lệ theo ràng buộc {thời gian < 4}.\n- **B.** Phương án b (hình: f2:Chuyển Bay, thời gian = 2) — **Sai**: 2 < 4 nên đối tượng hợp lệ.\n- **C.** Phương án c (hình: f5:Chuyển Bay, thời gian = 5) — **Đúng**: 5 không nhỏ hơn 4, vi phạm ràng buộc {thời gian < 4} nên đây là đối tượng không hợp lệ.\n- **D.** Phương án d (hình: f3:Chuyển Bay, thời gian = 1) — **Sai**: 1 < 4 nên đối tượng hợp lệ.\n\n### Điểm dễ nhầm\nRàng buộc {thời gian < 4} trong sơ đồ lớp áp dụng cho mọi thể hiện (đối tượng); chỉ cần so giá trị thuộc tính thời gian của từng đối tượng với 4, không bị đánh lừa bởi tên đối tượng f1/f2/f3/f5.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.2:** Câu hỏi Question 2 (mã ck20251-002) kèm sơ đồ lớp Chuyển Bay có ràng buộc {thời gian < 4} và 4 đối tượng f1, f2, f5, f3.\n- **Wikipedia – Object diagram:** https://en.wikipedia.org/wiki/Object_diagram — Sơ đồ đối tượng biểu diễn các thể hiện cụ thể của lớp và giá trị thuộc tính.\n- **Wikipedia – Object Constraint Language:** https://en.wikipedia.org/wiki/Object_Constraint_Language — Ràng buộc { ... } trong mô hình UML giới hạn giá trị hợp lệ của mô hình/đối tượng.",
+     "images": [
+      {
+       "id": "ck20251-002-src1",
+       "src": "images/pttkht/ck20251-002-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 2 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20251-002-src2",
+       "src": "images/pttkht/ck20251-002-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "uml-class"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20251-003",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong thiết kế phương thức cho lớp trong trường hợp nào đối tượng có thể từ chối thực hiện 1\nthông điệp nhận được?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Hậu điều kiện không được đáp ứng"
+     },
+     {
+      "id": "B",
+      "text": "Tiền điều kiện không được đáp ứng"
+     },
+     {
+      "id": "C",
+      "text": "Thông điệp chứa nhiều tham số"
+     },
+     {
+      "id": "D",
+      "text": "Có nhiều điều kiện ràng buộc"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Tiền điều kiện không được đáp ứng**\n\n### Lời giải từng bước\nTrong thiết kế phương thức theo hợp đồng (Design by Contract), tiền điều kiện (precondition) là nghĩa vụ của bên gọi trước khi gửi thông điệp, còn hậu điều kiện (postcondition) là cam kết của chính phương thức sau khi thực hiện xong. Nếu bên gọi gửi thông điệp mà tiền điều kiện không thỏa mãn, đối tượng được quyền từ chối thực hiện (báo lỗi/không đảm bảo kết quả). Ngược lại, hậu điều kiện chỉ được kiểm tra sau khi phương thức đã chạy; nếu hậu điều kiện không đạt thì đó là lỗi cài đặt của phương thức chứ không phải quyền từ chối thông điệp. Vì vậy đáp án là B.\n\n### Phân tích từng lựa chọn\n- **A.** Hậu điều kiện không được đáp ứng — **Sai**: hậu điều kiện là cam kết của phương thức sau khi thực hiện; không đạt nghĩa là cài đặt sai, không phải lý do từ chối nhận thông điệp.\n- **B.** Tiền điều kiện không được đáp ứng — **Đúng**: tiền điều kiện là điều kiện tiên quyết của bên gọi; vi phạm thì đối tượng có thể từ chối thực hiện thông điệp.\n- **C.** Thông điệp chứa nhiều tham số — **Sai**: số lượng tham số không phải điều kiện hợp đồng cho phép từ chối; chỉ ảnh hưởng chất lượng thiết kế giao diện phương thức.\n- **D.** Có nhiều điều kiện ràng buộc — **Sai**: nhiều ràng buộc không đồng nghĩa với việc được từ chối; yếu tố quyết định là tiền điều kiện có thỏa mãn hay không.\n\n### Điểm dễ nhầm\nPhân biệt rõ: tiền điều kiện = trách nhiệm của *người gọi* (vi phạm thì bị từ chối), hậu điều kiện = trách nhiệm của *phương thức* (vi phạm là lỗi cài đặt).\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.4:** Câu hỏi Question 5 (mã ck20251-003) về trường hợp đối tượng có thể từ chối thực hiện thông điệp khi thiết kế phương thức cho lớp.\n- **Wikipedia – Design by contract:** https://en.wikipedia.org/wiki/Design_by_contract — Tiền điều kiện là nghĩa vụ của bên gọi, hậu điều kiện là nghĩa vụ của phương thức.\n- **Eiffel – Design by Contract:** https://www.eiffel.com/values/design-by-contract/introduction/ — Giới thiệu hợp đồng tiền/hậu điều kiện trong thiết kế phần mềm.",
+     "images": [
+      {
+       "id": "ck20251-003-src1",
+       "src": "images/pttkht/ck20251-003-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 4 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20251-003-src2",
+       "src": "images/pttkht/ck20251-003-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 4 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "design-principles"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20251-004",
+    "type": "single_choice",
+    "question": {
+     "text": "Mục nào không phải 1 đặc trưng của phân tích và thiết kế hướng đối tượng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Phát triển hệ thống theo nguyên tắc lặp và tăng dần, hệ thống ngày càng hoàn thiện sau\nmỗi vòng lặp."
+     },
+     {
+      "id": "B",
+      "text": "Biểu diễn các mục đích sử dụng và các giá trị nghiệp vụ tương ứng bằng các ca sử dụng, có\nthể tập trung vào từng ca sử dụng cụ thể."
+     },
+     {
+      "id": "C",
+      "text": "Biểu diễn hệ thống như một tập các đối tượng tương tác dựa trên thông điệp để hoàn\nthành các hoạt động nghiệp vụ."
+     },
+     {
+      "id": "D",
+      "text": "Phân rã hệ thống thành các mô-đun và cứ tiếp tục phân rã các mô-đun thành các mô-đun\nnhỏ hơn cho tới khi thu được các chức năng đủ nhỏ và cụ thể."
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Phân rã hệ thống thành các mô-đun và cứ tiếp tục phân rã các mô-đun thành các mô-đun nhỏ hơn cho tới khi thu được các chức năng đủ nhỏ và cụ thể.**\n\n### Lời giải từng bước\nPhân tích và thiết kế hướng đối tượng (OOAD) đặc trưng bởi quy trình lặp và tăng dần, lấy ca sử dụng làm trung tâm để nắm bắt mục đích sử dụng/giá trị nghiệp vụ, và mô tả hệ thống như tập các đối tượng tương tác qua thông điệp. Ba phương án A, B, C lần lượt phản ánh đúng các đặc trưng này. Phương án D mô tả cách phân rã chức năng theo lối hướng chức năng (structured/functional decomposition) — chia mãi thành các mô-đun/chức năng nhỏ — vốn là đặc trưng của phương pháp phân rã chức năng, không phải OOAD. Do đó D là mục không phải đặc trưng của OOAD.\n\n### Phân tích từng lựa chọn\n- **A.** Phát triển hệ thống theo nguyên tắc lặp và tăng dần, hệ thống ngày càng hoàn thiện sau mỗi vòng lặp. — **Sai**: đây là đặc trưng của quy trình OOAD lặp/tăng dần nên không phải đáp án.\n- **B.** Biểu diễn các mục đích sử dụng và các giá trị nghiệp vụ tương ứng bằng các ca sử dụng, có thể tập trung vào từng ca sử dụng cụ thể. — **Sai**: đây là đặc trưng use-case driven của OOAD nên không phải đáp án.\n- **C.** Biểu diễn hệ thống như một tập các đối tượng tương tác dựa trên thông điệp để hoàn thành các hoạt động nghiệp vụ. — **Sai**: đây chính là đặc trưng cốt lõi của mô hình hóa hướng đối tượng nên không phải đáp án.\n- **D.** Phân rã hệ thống thành các mô-đun và cứ tiếp tục phân rã các mô-đun thành các mô-đun nhỏ hơn cho tới khi thu được các chức năng đủ nhỏ và cụ thể. — **Đúng (đáp án)**: đây là phân rã chức năng/top-down của phương pháp hướng chức năng, không phải đặc trưng của OOAD.\n\n### Điểm dễ nhầm\nOOAD cũng có chia nhỏ hệ thống, nhưng chia theo *đối tượng/trách nhiệm* chứ không phân rã thuần theo chức năng tới khi hết mô-đun; dấu hiệu \"phân rã mô-đun thành mô-đun nhỏ hơn\" là của thiết kế hướng chức năng.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.5:** Câu hỏi Question 6 (mã ck20251-004) về các đặc trưng của phân tích và thiết kế hướng đối tượng.\n- **Wikipedia – Object-oriented analysis and design:** https://en.wikipedia.org/wiki/Object-oriented_analysis_and_design — Mô hình hóa theo đối tượng, ca sử dụng và quy trình lặp.\n- **Wikipedia – Functional decomposition:** https://en.wikipedia.org/wiki/Functional_decomposition — Phân rã hệ thống thành các chức năng/mô-đun nhỏ hơn theo lối hướng chức năng.",
+     "images": [
+      {
+       "id": "ck20251-004-src",
+       "src": "images/pttkht/ck20251-004-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 5 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "general"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20251-005",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong mô hình hóa hướng đối tượng thứ gì không được biểu diễn như 1 đối tượng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Tác nhân"
+     },
+     {
+      "id": "B",
+      "text": "Thông điệp"
+     },
+     {
+      "id": "C",
+      "text": "Hệ thống"
+     },
+     {
+      "id": "D",
+      "text": "Cơ sở dữ liệu"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Thông điệp**\n\n### Lời giải từng bước\nTrong mô hình hóa hướng đối tượng, đối tượng là thực thể có định danh, trạng thái và hành vi; tác nhân (actor), hệ thống và cơ sở dữ liệu đều có thể được mô hình hóa như các đối tượng/lớp. Thông điệp (message) là phương tiện trao đổi giữa các đối tượng để kích hoạt hành vi, là một sự kiện truyền tin chứ không phải một thực thể có trạng thái riêng. Vì vậy thông điệp không được biểu diễn như một đối tượng.\n\n### Phân tích từng lựa chọn\n- **A.** Tác nhân — **Sai**: tác nhân có thể được biểu diễn như đối tượng/lớp (actor) trong mô hình hướng đối tượng.\n- **B.** Thông điệp — **Đúng**: thông điệp là tương tác giữa các đối tượng, không phải đối tượng có định danh/trạng thái.\n- **C.** Hệ thống — **Sai**: hệ thống được xem như một đối tượng (hoặc tập đối tượng) cung cấp hành vi, ví dụ trong sơ đồ tuần tự mức hệ thống.\n- **D.** Cơ sở dữ liệu — **Sai**: cơ sở dữ liệu có thể được mô hình hóa như đối tượng/thành phần lưu trữ trong thiết kế.\n\n### Điểm dễ nhầm\nThông điệp là *quan hệ/tương tác* giữa các đối tượng (xuất hiện trên sơ đồ tuần tự, sơ đồ cộng tác), không phải một hộp lớp/đối tượng; đừng nhầm với \"cơ sở dữ liệu\" vì CSDL có thể là một đối tượng lưu trữ.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.6:** Câu hỏi Question 9 (mã ck20251-005) về thứ không được biểu diễn như một đối tượng trong mô hình hóa hướng đối tượng.\n- **Wikipedia – Object-oriented programming:** https://en.wikipedia.org/wiki/Object-oriented_programming — Đối tượng gồm dữ liệu và hành vi, tương tác qua thông điệp.\n- **Wikipedia – Object-oriented analysis and design:** https://en.wikipedia.org/wiki/Object-oriented_analysis_and_design — Mô hình hóa hệ thống bằng các đối tượng tương tác.",
+     "images": [
+      {
+       "id": "ck20251-005-src1",
+       "src": "images/pttkht/ck20251-005-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 6 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20251-005-src2",
+       "src": "images/pttkht/ck20251-005-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 6 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "general"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20251-006",
+    "type": "single_choice",
+    "question": {
+     "text": "Cho biết nhận xét nào sai về sơ đồ sau?",
+     "images": [
+      {
+       "id": "ck20251-006-fig",
+       "src": "images/pttkht/ck20251-006-fig1.png",
+       "alt": "Sơ đồ [XOR] Top với 4 phân vùng One ([D][L]), Two ([L]), Three ([L]), Four ([L]) (cuối kì 20251, tr.7)"
+      }
+     ]
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Ở 1 thời điểm chỉ có 1 trong số các phân vùng One, Two, Three, Four được hiển thị."
+     },
+     {
+      "id": "B",
+      "text": "Các phân vùng One, Two, Three, Four được hiển thị đồng thời trong 4 góc phần tư của\nmàn hình, trong đó phân vùng One là chính."
+     },
+     {
+      "id": "C",
+      "text": "Có thể di chuyển tới phân vùng Three từ các phân vùng còn lại."
+     },
+     {
+      "id": "D",
+      "text": "One là phân vùng mặc định"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Các phân vùng One, Two, Three, Four được hiển thị đồng thời trong 4 góc phần tư của màn hình, trong đó phân vùng One là chính.**\n\n### Lời giải từng bước\nSơ đồ gồm khung hợp thành [XOR] Top chứa bốn phân vùng One, Two, Three, Four; phân vùng One có thêm ký hiệu [D] (default — mặc định), còn cả bốn phân vùng đều mang ký hiệu [L] thể hiện khả năng liên kết/chuyển tới. Toán tử XOR trên khung Top quy định tại mỗi thời điểm chỉ một trong bốn phân vùng được hiển thị (loại trừ nhau), và phân vùng One là mặc định. Vì các phân vùng đều có [L], người dùng có thể di chuyển tới Three từ các phân vùng còn lại. Nhận xét B nói bốn phân vùng hiển thị đồng thời trong 4 góc phần tư là trái với ngữ nghĩa XOR, nên B là nhận xét sai.\n\n### Phân tích từng lựa chọn\n- **A.** Ở 1 thời điểm chỉ có 1 trong số các phân vùng One, Two, Three, Four được hiển thị. — **Sai (nhận xét đúng)**: phù hợp với toán tử [XOR] của khung Top nên đây là nhận xét đúng, không phải đáp án.\n- **B.** Các phân vùng One, Two, Three, Four được hiển thị đồng thời trong 4 góc phần tư của màn hình, trong đó phân vùng One là chính. — **Đúng (đáp án)**: trái với [XOR] (chỉ một phân vùng hiển thị tại một thời điểm), nên đây là nhận xét sai.\n- **C.** Có thể di chuyển tới phân vùng Three từ các phân vùng còn lại. — **Sai (nhận xét đúng)**: ký hiệu [L] trên phân vùng Three cho phép liên kết/chuyển tới từ các phân vùng khác.\n- **D.** One là phân vùng mặc định — **Sai (nhận xét đúng)**: phân vùng One mang ký hiệu [D] (default) nên đây là nhận xét đúng.\n\n### Điểm dễ nhầm\nCâu hỏi hỏi nhận xét *sai*: [XOR] có nghĩa \"chọn đúng một\" chứ không phải hiển thị đồng thời; [D] = mặc định, [L] = liên kết/chuyển được.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.7:** Câu hỏi Question 10 (mã ck20251-006) kèm sơ đồ khung [XOR] Top với các phân vùng One [D][L], Two [L], Three [L], Four [L].\n- **Wikipedia – State diagram:** https://en.wikipedia.org/wiki/State_diagram — Khung hợp thành (composite state) với phân rã XOR và trạng thái mặc định.\n- **Wikipedia – Unified Modeling Language:** https://en.wikipedia.org/wiki/Unified_Modeling_Language — Ký hiệu sơ đồ trạng thái, trạng thái con mặc định và phân rã trực giao/XOR của UML.",
+     "images": [
+      {
+       "id": "ck20251-006-src1",
+       "src": "images/pttkht/ck20251-006-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 7 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20251-006-src2",
+       "src": "images/pttkht/ck20251-006-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 7 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "uml-state"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20251-007",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong một hệ thống bán hàng trực tuyến hoạt động nào quá nhỏ để coi như 1 ca sử dụng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Tìm kiếm sản phẩm - Hỗ trợ khách hàng tìm kiếm sản phẩm cần mua trong hệ thống."
+     },
+     {
+      "id": "B",
+      "text": "Nhập số lượng sản phẩm - cho phép khách hàng nhập số lượng muốn mua."
+     },
+     {
+      "id": "C",
+      "text": "Quản lý giỏ hàng - Hỗ trợ khách hàng lựa chọn sản phẩm cần mua, cho phép xem, thêm,\nxóa, tùy chỉnh sản phẩm đã chọn."
+     },
+     {
+      "id": "D",
+      "text": "Tạo đơn hàng - Hỗ trợ khách hàng tạo đơn hàng."
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Nhập số lượng sản phẩm - cho phép khách hàng nhập số lượng muốn mua.**\n\n### Lời giải từng bước\nMột ca sử dụng (use case) phải biểu diễn một mục tiêu có giá trị quan sát được đối với tác nhân, chứ không phải một bước thao tác giao diện đơn lẻ. \"Tìm kiếm sản phẩm\", \"Quản lý giỏ hàng\" và \"Tạo đơn hàng\" đều là các mục tiêu nghiệp vụ trọn vẹn của khách hàng trong hệ thống bán hàng trực tuyến. \"Nhập số lượng sản phẩm\" chỉ là một bước nhỏ nằm bên trong luồng quản lý giỏ hàng/tạo đơn hàng, không mang lại giá trị độc lập. Vì vậy hoạt động này quá nhỏ để coi là một ca sử dụng.\n\n### Phân tích từng lựa chọn\n- **A.** Tìm kiếm sản phẩm - Hỗ trợ khách hàng tìm kiếm sản phẩm cần mua trong hệ thống. — **Sai**: là mục tiêu nghiệp vụ độc lập, có giá trị với tác nhân, nên là ca sử dụng hợp lệ.\n- **B.** Nhập số lượng sản phẩm - cho phép khách hàng nhập số lượng muốn mua. — **Đúng**: chỉ là một bước thao tác trong ca sử dụng lớn hơn (giỏ hàng/đặt hàng), quá nhỏ để là ca sử dụng.\n- **C.** Quản lý giỏ hàng - Hỗ trợ khách hàng lựa chọn sản phẩm cần mua, cho phép xem, thêm, xóa, tùy chỉnh sản phẩm đã chọn. — **Sai**: là ca sử dụng trọn vẹn, gom nhiều thao tác có giá trị cho khách hàng.\n- **D.** Tạo đơn hàng - Hỗ trợ khách hàng tạo đơn hàng. — **Sai**: là mục tiêu nghiệp vụ cốt lõi, rõ ràng là một ca sử dụng.\n\n### Điểm dễ nhầm\nTiêu chí nhận biết ca sử dụng quá nhỏ: không tạo ra kết quả có giá trị cho tác nhân mà chỉ là một bước/câu lệnh giao diện trong ca sử dụng khác.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.8:** Câu hỏi Question 11 (mã ck20251-007) về hoạt động quá nhỏ để coi là ca sử dụng trong hệ thống bán hàng trực tuyến.\n- **Wikipedia – Use case:** https://en.wikipedia.org/wiki/Use_case — Ca sử dụng mô tả mục tiêu có giá trị của tác nhân với hệ thống.\n- **Wikipedia – Use-case analysis:** https://en.wikipedia.org/wiki/Use-case_analysis — Phân tích mức độ chi tiết phù hợp của ca sử dụng.",
+     "images": [
+      {
+       "id": "ck20251-007-src1",
+       "src": "images/pttkht/ck20251-007-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 8 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20251-007-src2",
+       "src": "images/pttkht/ck20251-007-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 8 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "uml-usecase"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20251-008",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong điều kiện không xác định chính xác được các yêu cầu ngay từ đầu và có nhiều công nghệ\nmới thì không nên áp dụng mô hình quy trình nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Mô hình phát triển chia pha"
+     },
+     {
+      "id": "B",
+      "text": "Mô hình thác nước"
+     },
+     {
+      "id": "C",
+      "text": "Mô hình phát triển linh hoạt"
+     },
+     {
+      "id": "D",
+      "text": "Mô hình nguyên mẫu thiết kế"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Mô hình thác nước**\n\n### Lời giải từng bước\nMô hình thác nước (waterfall) giả định các yêu cầu được xác định đầy đủ và ổn định ngay từ đầu, rồi thực hiện tuần tự từng pha không quay lại. Khi yêu cầu không xác định chính xác được từ đầu và có nhiều công nghệ mới, việc chốt đặc tả sớm rồi triển khai tuyến tính sẽ dẫn tới rủi ro cao và chi phí sửa chữa lớn. Trong bối cảnh đó nên dùng các mô hình linh hoạt/nguyên mẫu/chia pha để học hỏi và điều chỉnh dần. Vì vậy không nên áp dụng mô hình thác nước.\n\n### Phân tích từng lựa chọn\n- **A.** Mô hình phát triển chia pha — **Sai**: chia pha cho phép rà soát, điều chỉnh giữa các pha, phù hợp hơn với điều kiện chưa chắc chắn.\n- **B.** Mô hình thác nước — **Đúng**: đòi hỏi yêu cầu rõ ràng, ổn định từ đầu và tiến trình tuần tự, nên không phù hợp khi yêu cầu mơ hồ và công nghệ mới.\n- **C.** Mô hình phát triển linh hoạt — **Sai**: phát triển linh hoạt (agile) sinh ra để thích ứng với yêu cầu thay đổi và học hỏi qua từng vòng lặp.\n- **D.** Mô hình nguyên mẫu thiết kế — **Sai**: nguyên mẫu giúp làm rõ yêu cầu mơ hồ thông qua sản phẩm thử nghiệm, phù hợp với bối cảnh này.\n\n### Điểm dễ nhầm\nThác nước không phải \"lúc nào cũng xấu\", nhưng điều kiện tiên quyết của nó là yêu cầu ổn định và ít rủi ro công nghệ; thiếu hai điều đó thì không nên dùng.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.10:** Câu hỏi Question 13 (mã ck20251-008) về mô hình quy trình không nên áp dụng khi yêu cầu chưa xác định và có nhiều công nghệ mới.\n- **Wikipedia – Waterfall model:** https://en.wikipedia.org/wiki/Waterfall_model — Mô hình thác nước yêu cầu đặc tả yêu cầu ổn định từ sớm và các pha tuần tự.\n- **Agile Manifesto:** https://agilemanifesto.org/ — Nguyên tắc ưu tiên thích ứng với thay đổi thay vì bám theo kế hoạch cứng.",
+     "images": [
+      {
+       "id": "ck20251-008-src",
+       "src": "images/pttkht/ck20251-008-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 10 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "sdlc-models"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20251-009",
+    "type": "single_choice",
+    "question": {
+     "text": "Theo phương pháp UCP điều nào làm tăng thời gian phát triển hệ thống?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Tăng kinh nghiệm về hệ thống tương tự"
+     },
+     {
+      "id": "B",
+      "text": "Tăng nhân sự bán thời gian"
+     },
+     {
+      "id": "C",
+      "text": "Tăng động lực làm việc"
+     },
+     {
+      "id": "D",
+      "text": "Giữ yêu cầu ổn định"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Tăng nhân sự bán thời gian**\n\n### Lời giải từng bước\nTrong phương pháp UCP (Use Case Points), nỗ lực được hiệu chỉnh bởi hệ số môi trường ECF = 1,4 + (-0,03 × EF), trong đó EF là tổng điểm các yếu tố môi trường nhân với trọng số. Yếu tố \"Part-time staff\" (nhân sự bán thời gian) có trọng số âm (-1,0), nên khi tăng mức độ nhân sự bán thời gian thì EF giảm và ECF tăng, kéo theo thời gian/công sức phát triển tăng. Các yếu tố còn lại như kinh nghiệm hệ thống tương tự (application experience), động lực làm việc (motivation) và yêu cầu ổn định (stable requirements) đều có trọng số dương, nên tăng chúng làm giảm ECF và giảm thời gian phát triển. Vì vậy đáp án là B.\n\n### Phân tích từng lựa chọn\n- **A.** Tăng kinh nghiệm về hệ thống tương tự — **Sai**: yếu tố kinh nghiệm ứng dụng có trọng số dương nên làm giảm ECF, giảm thời gian phát triển.\n- **B.** Tăng nhân sự bán thời gian — **Đúng**: \"Part-time staff\" có trọng số -1,0 nên tăng mức độ này làm giảm EF, tăng ECF và tăng thời gian phát triển.\n- **C.** Tăng động lực làm việc — **Sai**: yếu tố động lực có trọng số dương trong bảng hệ số môi trường nên tăng động lực giúp giảm thời gian.\n- **D.** Giữ yêu cầu ổn định — **Sai**: yếu tố ổn định yêu cầu có trọng số dương (+2,0) nên giữ yêu cầu ổn định làm giảm ECF, giảm thời gian phát triển.\n\n### Điểm dễ nhầm\nTrong UCP, ECF = 1,4 + (-0,03 × EF): trọng số *âm* (nhân sự bán thời gian, ngôn ngữ lập trình khó) làm EF giảm → ECF tăng → thời gian tăng; trọng số *dương* (kinh nghiệm, yêu cầu ổn định, động lực) làm EF tăng → ECF giảm → thời gian giảm.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.10:** Câu hỏi Question 14 (mã ck20251-009) về yếu tố làm tăng thời gian phát triển theo phương pháp UCP.\n- **Wikipedia – Use case points:** https://en.wikipedia.org/wiki/Use_case_points — Bảng hệ số môi trường (E7 Part-time staff có trọng số -1,0) và công thức ECF.",
+     "images": [
+      {
+       "id": "ck20251-009-src1",
+       "src": "images/pttkht/ck20251-009-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 10 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20251-009-src2",
+       "src": "images/pttkht/ck20251-009-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 10 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "estimation"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20251-010",
+    "type": "single_choice",
+    "question": {
+     "text": "Chọn nhận xét đúng về sơ đồ tuần tự mức hệ thống?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Ghi nhận các yêu cầu phi chức năng đối với hệ thống"
+     },
+     {
+      "id": "B",
+      "text": "Cho biết các bảng của CSDL được sử dụng trong ca sử dụng"
+     },
+     {
+      "id": "C",
+      "text": "Qui định cách chia nhỏ hệ thống thành các mô-đun"
+     },
+     {
+      "id": "D",
+      "text": "Ghi chép các hoạt động sử dụng hệ thống của tác nhân"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Ghi chép các hoạt động sử dụng hệ thống của tác nhân**\n\n### Lời giải từng bước\nSơ đồ tuần tự mức hệ thống (system-level sequence diagram) mô tả các tương tác giữa tác nhân và hệ thống như một hộp đen, tập trung ghi lại các hoạt động/sự kiện mà tác nhân thực hiện khi sử dụng hệ thống trong một ca sử dụng. Sơ đồ này không chỉ ra các bảng CSDL được dùng (đó là việc của thiết kế dữ liệu/chi tiết), không quy định chia nhỏ hệ thống thành mô-đun, và không nhằm ghi yêu cầu phi chức năng. Vì vậy nhận xét đúng là D.\n\n### Phân tích từng lựa chọn\n- **A.** Ghi nhận các yêu cầu phi chức năng đối với hệ thống — **Sai**: yêu cầu phi chức năng được nêu trong tài liệu yêu cầu, không phải nội dung của sơ đồ tuần tự mức hệ thống.\n- **B.** Cho biết các bảng của CSDL được sử dụng trong ca sử dụng — **Sai**: bảng CSDL chỉ xuất hiện ở thiết kế chi tiết/cơ sở dữ liệu, sơ đồ mức hệ thống coi hệ thống là hộp đen.\n- **C.** Qui định cách chia nhỏ hệ thống thành các mô-đun — **Sai**: phân rã mô-đun thuộc thiết kế kiến trúc, không phải sơ đồ tuần tự mức hệ thống.\n- **D.** Ghi chép các hoạt động sử dụng hệ thống của tác nhân — **Đúng**: đúng vai trò của sơ đồ tuần tự mức hệ thống — ghi lại các sự kiện/hành động của tác nhân tương tác với hệ thống.\n\n### Điểm dễ nhầm\nSơ đồ tuần tự mức hệ thống là hộp đen (chỉ có tác nhân và một đối tượng hệ thống), khác với sơ đồ tuần tự mức chi tiết có các đối tượng/CSDL bên trong.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.11:** Câu hỏi Question 15 (mã ck20251-010) về nhận xét đúng với sơ đồ tuần tự mức hệ thống.\n- **Wikipedia – Sequence diagram:** https://en.wikipedia.org/wiki/Sequence_diagram — Sơ đồ tuần tự mô tả tương tác giữa các đối tác/lifeline theo thứ tự thời gian.",
+     "images": [
+      {
+       "id": "ck20251-010-src",
+       "src": "images/pttkht/ck20251-010-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 11 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "uml-sequence"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20251-011",
+    "type": "single_choice",
+    "question": {
+     "text": "Vì sao thành phần lưu trữ cố định quan trọng đối với hệ thống thông tin?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Dung lượng lưu trữ cố định rẻ hơn dung lượng RAM, sử dụng lưu trữ cố định giúp cắt\ngiảm chi phí phát triển hệ thống."
+     },
+     {
+      "id": "B",
+      "text": "Thiết bị lưu trữ cố định thường có tốc độ đọc và ghi nhanh hơn RAM, giúp tăng hiệu năng\ncủa hệ thống."
+     },
+     {
+      "id": "C",
+      "text": "Xây dựng CSDL lưu trữ cố định dễ hơn các mô hình dữ liệu trong RAM, giúp giảm thời\ngian phát triển hệ thống."
+     },
+     {
+      "id": "D",
+      "text": "Dữ liệu trong RAM sẽ mất đi sau khi tắt máy, tuy nhiên dữ liệu nghiệp vụ cần được bảo\ntoàn và duy trì theo thời gian."
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Dữ liệu trong RAM sẽ mất đi sau khi tắt máy, tuy nhiên dữ liệu nghiệp vụ cần được bảo toàn và duy trì theo thời gian.**\n\n### Lời giải từng bước\nRAM là bộ nhớ bay hơi (volatile): dữ liệu chỉ tồn tại khi có nguồn điện và mất khi tắt máy hoặc khởi động lại. Hệ thống thông tin phải lưu giữ dữ liệu nghiệp vụ lâu dài (đơn hàng, tài khoản, hồ sơ...) nên cần thành phần lưu trữ cố định (non-volatile) như ổ đĩa, CSDL để bảo toàn dữ liệu qua thời gian. Các phương án về giá thành, tốc độ hay độ dễ xây dựng đều không phản ánh vai trò cốt lõi này và còn sai về mặt kỹ thuật (ví dụ lưu trữ cố định không nhanh hơn RAM).\n\n### Phân tích từng lựa chọn\n- **A.** Dung lượng lưu trữ cố định rẻ hơn dung lượng RAM, sử dụng lưu trữ cố định giúp cắt giảm chi phí phát triển hệ thống. — **Sai**: chi phí không phải lý do cốt lõi khiến lưu trữ cố định quan trọng; hơn nữa lưu trữ cố định không giúp cắt giảm chi phí phát triển theo cách đó.\n- **B.** Thiết bị lưu trữ cố định thường có tốc độ đọc và ghi nhanh hơn RAM, giúp tăng hiệu năng của hệ thống. — **Sai**: ngược thực tế — RAM có tốc độ truy xuất nhanh hơn ổ đĩa/lưu trữ cố định.\n- **C.** Xây dựng CSDL lưu trữ cố định dễ hơn các mô hình dữ liệu trong RAM, giúp giảm thời gian phát triển hệ thống. — **Sai**: không có cơ sở; xây dựng CSDL cố định thường còn phức tạp hơn, và đây không phải lý do quan trọng của lưu trữ cố định.\n- **D.** Dữ liệu trong RAM sẽ mất đi sau khi tắt máy, tuy nhiên dữ liệu nghiệp vụ cần được bảo toàn và duy trì theo thời gian. — **Đúng**: RAM là bộ nhớ bay hơi, nên cần lưu trữ cố định để bảo toàn dữ liệu nghiệp vụ lâu dài.\n\n### Điểm dễ nhầm\nĐiểm mấu chốt là tính *bay hơi của RAM* (volatile) đối chiếu với yêu cầu *bảo toàn dữ liệu* (persistence), không phải so sánh giá hay tốc độ giữa RAM và ổ đĩa.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20251.pdf tr.11:** Câu hỏi Question 16 (mã ck20251-011) về vai trò của thành phần lưu trữ cố định đối với hệ thống thông tin.\n- **Wikipedia – Volatile memory:** https://en.wikipedia.org/wiki/Volatile_memory — Bộ nhớ bay hơi như RAM mất dữ liệu khi mất nguồn.\n- **Wikipedia – Data persistence:** https://en.wikipedia.org/wiki/Data_persistence — Dữ liệu cần được lưu trữ bền vững qua thời gian bằng phương tiện lưu trữ không bay hơi.",
+     "images": [
+      {
+       "id": "ck20251-011-src",
+       "src": "images/pttkht/ck20251-011-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20251.pdf, trang 11 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20251",
+     "architecture"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20232-001",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong 1 hệ thống quản lý bán hàng sự kiện nào là sự kiện nội?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Mặt hàng bán chạy đã hết"
+     },
+     {
+      "id": "B",
+      "text": "Khách hàng yêu cầu trả hàng"
+     },
+     {
+      "id": "C",
+      "text": "Khách hàng muốn làm thẻ hội viên"
+     },
+     {
+      "id": "D",
+      "text": "Khách hàng yêu cầu thanh toán"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Mặt hàng bán chạy đã hết**\n\n### Lời giải từng bước\nTrong mô hình hóa sự kiện, người ta phân biệt sự kiện ngoài (external event) do tác nhân bên ngoài khởi phát, sự kiện thời gian (temporal event) do mốc thời gian kích hoạt và sự kiện nội (internal/state event) do chính thay đổi trạng thái bên trong hệ thống tạo ra. \"Mặt hàng bán chạy đã hết\" là thay đổi trạng thái tồn kho mà hệ thống quản lý bán hàng tự theo dõi và phát hiện khi số lượng trong kho chạm ngưỡng, không cần khách hàng yêu cầu. Ba phương án còn lại đều bắt đầu bằng hành động của Khách hàng — một tác nhân nằm ngoài hệ thống — nên thuộc nhóm sự kiện ngoài.\n\n### Phân tích từng lựa chọn\n- **A.** Mặt hàng bán chạy đã hết — **Đúng**: trạng thái tồn kho nội bộ của hệ thống thay đổi tới ngưỡng hết hàng và hệ thống tự nhận biết, nên đây là sự kiện nội.\n- **B.** Khách hàng yêu cầu trả hàng — **Sai**: do tác nhân bên ngoài là khách hàng khởi phát nên là sự kiện ngoài.\n- **C.** Khách hàng muốn làm thẻ hội viên — **Sai**: yêu cầu xuất phát từ khách hàng bên ngoài nên là sự kiện ngoài.\n- **D.** Khách hàng yêu cầu thanh toán — **Sai**: do khách hàng chủ động yêu cầu nên là sự kiện ngoài, không phải sự kiện nội.\n\n### Điểm dễ nhầm\nNguồn phát sinh quyết định loại sự kiện: chủ thể là khách hàng/tác nhân bên ngoài thì là sự kiện ngoài; mốc thời gian như sinh nhật, đến hạn thì là sự kiện thời gian; điều kiện nội bộ như tồn kho dưới ngưỡng thì là sự kiện nội.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.1:** Câu 1 về sự kiện nội trong hệ thống quản lý bán hàng; bảng Lời giải tham chiếu (tr.6) ghi 1 = A.\n- **Wikipedia — Event (computing):** https://en.wikipedia.org/wiki/Event_%28computing%29 — sự kiện là thay đổi trạng thái có thể phát hiện, có thể do người dùng, thông báo hệ thống hoặc thay đổi dữ liệu/điều kiện.\n- **Wikipedia — Event-driven architecture:** https://en.wikipedia.org/wiki/Event-driven_architecture — sự kiện là một thay đổi trạng thái có ý nghĩa cần được phát hiện.",
+     "images": [
+      {
+       "id": "ck20232-001-src",
+       "src": "images/pttkht/ck20232-001-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "requirements"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20232-002",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong 1 hệ thống chăm sóc khách hàng sự kiện nào thuộc nhóm sự kiện thời gian?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Khách hàng yêu cầu bảo hành"
+     },
+     {
+      "id": "B",
+      "text": "Khách hàng hỏi cách sử dụng sản phẩm"
+     },
+     {
+      "id": "C",
+      "text": "Đến ngày sinh nhật của khách hàng"
+     },
+     {
+      "id": "D",
+      "text": "Khách hàng thông báo lỗi sản phẩm"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Đến ngày sinh nhật của khách hàng**\n\n### Lời giải từng bước\nSự kiện thời gian (temporal event) là sự kiện xảy ra theo lịch/đồng hồ, không do một tác nhân nào khởi phát mà do thời điểm định trước đến. \"Đến ngày sinh nhật của khách hàng\" là mốc thời gian do hệ thống chăm sóc khách hàng tự kiểm tra theo ngày sinh đã lưu, nên thuộc nhóm sự kiện thời gian. Cả ba phương án còn lại là yêu cầu bảo hành, hỏi cách sử dụng sản phẩm và thông báo lỗi sản phẩm — đều do khách hàng chủ động liên hệ, tức tác nhân bên ngoài khởi phát nên là sự kiện ngoài.\n\n### Phân tích từng lựa chọn\n- **A.** Khách hàng yêu cầu bảo hành — **Sai**: khách hàng khởi phát nên là sự kiện ngoài.\n- **B.** Khách hàng hỏi cách sử dụng sản phẩm — **Sai**: khách hàng liên hệ hỏi nên là sự kiện ngoài.\n- **C.** Đến ngày sinh nhật của khách hàng — **Đúng**: mốc thời gian theo ngày sinh, hệ thống tự kích hoạt mà không cần khách hàng yêu cầu, nên là sự kiện thời gian.\n- **D.** Khách hàng thông báo lỗi sản phẩm — **Sai**: do khách hàng thông báo nên là sự kiện ngoài.\n\n### Điểm dễ nhầm\nCứ thấy \"khách hàng\" là sự kiện ngoài; sự kiện thời gian phải gắn với mốc thời gian (sinh nhật, đến hạn, định kỳ) do hệ thống tự nhận biết.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.1:** Câu 2 về nhóm sự kiện thời gian trong hệ thống chăm sóc khách hàng; bảng Lời giải tham chiếu (tr.6) ghi 2 = C.\n- **Wikipedia — Event (computing):** https://en.wikipedia.org/wiki/Event_%28computing%29 — sự kiện là thay đổi trạng thái có thể phát hiện, có thể gắn với đầu vào người dùng hoặc điều kiện hệ thống.\n- **Wikipedia — Event-driven architecture:** https://en.wikipedia.org/wiki/Event-driven_architecture — sự kiện là một thay đổi trạng thái có ý nghĩa được hệ thống phát hiện.",
+     "images": [
+      {
+       "id": "ck20232-002-src",
+       "src": "images/pttkht/ck20232-002-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "requirements"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20232-003",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong Phân tích và Thiết kế hệ thống các ca sử dụng được xác định và đặc tả trong hoạt\nđộng nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Mô hình hóa cấu trúc"
+     },
+     {
+      "id": "B",
+      "text": "Mô hình hóa hành vi"
+     },
+     {
+      "id": "C",
+      "text": "Mô hình hóa chức năng"
+     },
+     {
+      "id": "D",
+      "text": "Thiết kế giao diện"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Mô hình hóa chức năng**\n\n### Lời giải từng bước\nTheo cách phân chia hoạt động phân tích – thiết kế trong học phần, mô hình hóa chức năng là hoạt động xác định các tác nhân, các ca sử dụng và đặc tả chúng (sơ đồ ca sử dụng, đặc tả ca sử dụng, kịch bản). Mô hình hóa cấu trúc tạo sơ đồ lớp/mô hình lĩnh vực; mô hình hóa hành vi mô tả tương tác và hành vi động (sơ đồ tuần tự, máy trạng thái, hoạt động); còn thiết kế giao diện là công việc của giai đoạn thiết kế. Vì vậy nơi xác định và đặc tả ca sử dụng là mô hình hóa chức năng.\n\n### Phân tích từng lựa chọn\n- **A.** Mô hình hóa cấu trúc — **Sai**: xác định cấu trúc tĩnh của hệ thống (lớp, thuộc tính, quan hệ), sản phẩm tiêu biểu là sơ đồ lớp.\n- **B.** Mô hình hóa hành vi — **Sai**: mô tả hành vi/tương tác động giữa các đối tượng như sơ đồ tuần tự, không phải nơi xác định và đặc tả ca sử dụng.\n- **C.** Mô hình hóa chức năng — **Đúng**: xác định tác nhân, ca sử dụng và đặc tả các chức năng hệ thống cần cung cấp.\n- **D.** Thiết kế giao diện — **Sai**: là hoạt động thiết kế giao diện người dùng, không phải nơi xác định ca sử dụng.\n\n### Điểm dễ nhầm\nNhiều giáo trình xếp sơ đồ ca sử dụng vào mô hình hành vi, nhưng trong học phần này ca sử dụng được xác định và đặc tả trong mô hình hóa chức năng; còn sản phẩm của mô hình hóa hành vi là sơ đồ tuần tự/trạng thái/hoạt động.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.1:** Câu 3 về hoạt động xác định và đặc tả ca sử dụng; bảng Lời giải tham chiếu (tr.6) ghi 3 = C.\n- **Wikipedia — Use case:** https://en.wikipedia.org/wiki/Use_case — ca sử dụng mô tả chuỗi tương tác giữa tác nhân và hệ thống để đạt một mục tiêu.\n- **Visual Paradigm — What is Use Case Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/ — sơ đồ ca sử dụng gồm tác nhân, ca sử dụng và các quan hệ include/extend/generalization.",
+     "images": [
+      {
+       "id": "ck20232-003-src",
+       "src": "images/pttkht/ck20232-003-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "uml-usecase"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20232-004",
+    "type": "single_choice",
+    "question": {
+     "text": "Những công việc hệ thống phải làm để hỗ trợ các hoạt động tác nghiệp của người dùng\nđược ghi nhận trong nhóm yêu cầu nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Yêu cầu chức năng"
+     },
+     {
+      "id": "B",
+      "text": "Yêu cầu bảo mật"
+     },
+     {
+      "id": "C",
+      "text": "Yêu cầu sao lưu dữ liệu"
+     },
+     {
+      "id": "D",
+      "text": "Yêu cầu phong cách giao diện"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Yêu cầu chức năng**\n\n### Lời giải từng bước\nYêu cầu chức năng (functional requirement) mô tả những gì hệ thống phải làm — các chức năng, dịch vụ, hành vi đầu vào/đầu ra — để hỗ trợ các hoạt động tác nghiệp của người dùng. Ngược lại, yêu cầu bảo mật, sao lưu dữ liệu và phong cách giao diện là các ràng buộc chất lượng/thuộc tính phi chức năng (non-functional requirements): chúng nói hệ thống phải hoạt động tốt đến đâu hoặc bị ràng buộc thế nào, chứ không mô tả công việc tác nghiệp mà hệ thống phải thực hiện.\n\n### Phân tích từng lựa chọn\n- **A.** Yêu cầu chức năng — **Đúng**: mô tả các công việc/chức năng hệ thống phải làm để hỗ trợ hoạt động tác nghiệp của người dùng.\n- **B.** Yêu cầu bảo mật — **Sai**: là yêu cầu phi chức năng về bảo vệ hệ thống và dữ liệu.\n- **C.** Yêu cầu sao lưu dữ liệu — **Sai**: là ràng buộc phi chức năng về vận hành/an toàn dữ liệu.\n- **D.** Yêu cầu phong cách giao diện — **Sai**: là yêu cầu phi chức năng về khả dụng/thẩm mỹ của giao diện.\n\n### Điểm dễ nhầm\nPhân biệt \"hệ thống phải làm gì\" (yêu cầu chức năng) với \"hệ thống phải như thế nào\" (yêu cầu phi chức năng: bảo mật, hiệu năng, sao lưu, phong cách giao diện).\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.1:** Câu 4 về nhóm yêu cầu ghi nhận các công việc hỗ trợ hoạt động tác nghiệp; bảng Lời giải tham chiếu (tr.6) ghi 4 = A.\n- **Wikipedia — Functional requirement:** https://en.wikipedia.org/wiki/Functional_requirement — mô tả chức năng/hành vi mà hệ thống phải thực hiện.\n- **Wikipedia — Non-functional requirement:** https://en.wikipedia.org/wiki/Non-functional_requirement — ràng buộc chất lượng như bảo mật, hiệu năng, khả dụng.",
+     "images": [
+      {
+       "id": "ck20232-004-src",
+       "src": "images/pttkht/ck20232-004-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "requirements"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20232-005",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại liên kết nào không có trong sơ đồ ca sử dụng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Kế thừa"
+     },
+     {
+      "id": "B",
+      "text": "Bao gồm"
+     },
+     {
+      "id": "C",
+      "text": "Bộ phận-tổng thể"
+     },
+     {
+      "id": "D",
+      "text": "Mở rộng"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Bộ phận-tổng thể**\n\n### Lời giải từng bước\nSơ đồ ca sử dụng biểu diễn các tác nhân, các ca sử dụng và các quan hệ: liên kết tác nhân–ca sử dụng, bao gồm (include), mở rộng (extend) và kế thừa/khái quát hóa (generalization). Quan hệ bộ phận–tổng thể (aggregation/composition) là quan hệ cấu trúc giữa các lớp/đối tượng, nói rằng một đối tượng là bộ phận của đối tượng khác; nó chỉ xuất hiện trong sơ đồ lớp/đối tượng và không có trong sơ đồ ca sử dụng. Do đó C là loại liên kết không có trong sơ đồ ca sử dụng.\n\n### Phân tích từng lựa chọn\n- **A.** Kế thừa — **Sai**: kế thừa (generalization) có trong sơ đồ ca sử dụng, nối tác nhân với tác nhân hoặc ca sử dụng với ca sử dụng.\n- **B.** Bao gồm — **Sai**: quan hệ include (<<include>>) có trong sơ đồ ca sử dụng để tách hành vi dùng chung.\n- **C.** Bộ phận-tổng thể — **Đúng**: là quan hệ aggregation/composition thuộc sơ đồ lớp, không biểu diễn trên sơ đồ ca sử dụng.\n- **D.** Mở rộng — **Sai**: quan hệ extend (<<extend>>) có trong sơ đồ ca sử dụng cho hành vi mở rộng tùy chọn.\n\n### Điểm dễ nhầm\nBa quan hệ được phép trong sơ đồ ca sử dụng là include, extend và generalization; mọi quan hệ bộ phận–tổng thể (kết tập/hợp thành) đều thuộc sơ đồ lớp.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.1:** Câu 5 về loại liên kết không có trong sơ đồ ca sử dụng; bảng Lời giải tham chiếu (tr.6) ghi 5 = C.\n- **Visual Paradigm — What is Use Case Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/ — liệt kê các quan hệ Extends, Include, Generalization trong sơ đồ ca sử dụng.\n- **Agile Modeling — Use Case Diagram:** https://www.agilemodeling.com/artifacts/useCaseDiagram.htm — các quan hệ include/extend/generalization của sơ đồ ca sử dụng.",
+     "images": [
+      {
+       "id": "ck20232-005-src",
+       "src": "images/pttkht/ck20232-005-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "uml-usecase"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20232-006",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại liên kết nào có trong sơ đồ ca sử dụng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Mở rộng"
+     },
+     {
+      "id": "B",
+      "text": "Kết tập"
+     },
+     {
+      "id": "C",
+      "text": "Phụ thuộc"
+     },
+     {
+      "id": "D",
+      "text": "Hợp thành"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Mở rộng**\n\n### Lời giải từng bước\nTrong sơ đồ ca sử dụng, các quan hệ được dùng là bao gồm (include), mở rộng (extend) và kế thừa (generalization), cùng liên kết giữa tác nhân và ca sử dụng. \"Mở rộng\" (extend) cho phép một ca sử dụng bổ sung hành vi cho ca sử dụng cơ sở tại các điểm mở rộng xác định, nên A có trong sơ đồ ca sử dụng. \"Kết tập\" (aggregation) và \"hợp thành\" (composition) là quan hệ bộ phận–tổng thể của sơ đồ lớp; \"phụ thuộc\" (dependency) là quan hệ giữa các phần tử cấu trúc như lớp/gói trong sơ đồ lớp/gói, không phải loại liên kết được dùng trong sơ đồ ca sử dụng.\n\n### Phân tích từng lựa chọn\n- **A.** Mở rộng — **Đúng**: quan hệ extend (<<extend>>) có trong sơ đồ ca sử dụng.\n- **B.** Kết tập — **Sai**: aggregation là quan hệ bộ phận–tổng thể trong sơ đồ lớp, không có trong sơ đồ ca sử dụng.\n- **C.** Phụ thuộc — **Sai**: dependency là quan hệ giữa lớp/gói trong sơ đồ cấu trúc; sơ đồ ca sử dụng dùng include/extend với stereotype riêng chứ không dùng quan hệ phụ thuộc chung.\n- **D.** Hợp thành — **Sai**: composition là quan hệ bộ phận–tổng thể mạnh trong sơ đồ lớp, không có trong sơ đồ ca sử dụng.\n\n### Điểm dễ nhầm\nĐừng nhầm \"mở rộng\" với \"phụ thuộc\": include/extend đều vẽ bằng mũi tên nét đứt nhưng là quan hệ đặc thù có stereotype <<include>>/<<extend>> của sơ đồ ca sử dụng.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.1:** Câu 6 về loại liên kết có trong sơ đồ ca sử dụng; bảng Lời giải tham chiếu (tr.6) ghi 6 = A.\n- **Visual Paradigm — What is Use Case Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/ — quan hệ Extends, Include, Generalization hợp lệ trong sơ đồ ca sử dụng.\n- **Agile Modeling — Use Case Diagram:** https://www.agilemodeling.com/artifacts/useCaseDiagram.htm — các quan hệ của sơ đồ ca sử dụng.",
+     "images": [
+      {
+       "id": "ck20232-006-src",
+       "src": "images/pttkht/ck20232-006-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "uml-usecase"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20232-007",
+    "type": "single_choice",
+    "question": {
+     "text": "Chọn nhận xét đúng về thứ tự gửi thông điệp trong sơ đồ tuần tự?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Từ trái sang phải, thông điệp bên trái được gửi trước"
+     },
+     {
+      "id": "B",
+      "text": "Từ trên xuống dưới, thông điệp ở trên được gửi trước"
+     },
+     {
+      "id": "C",
+      "text": "Từ trái sang phải, thông điệp bên phải được gửi trước"
+     },
+     {
+      "id": "D",
+      "text": "Từ trên xuống dưới, thông điệp bên dưới được gửi trước"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Từ trên xuống dưới, thông điệp ở trên được gửi trước**\n\n### Lời giải từng bước\nSơ đồ tuần tự có trục ngang sắp xếp các đối tượng/lifeline tham gia và trục dọc biểu diễn thời gian tiến dần xuống dưới. Do đó thứ tự gửi thông điệp được đọc theo chiều từ trên xuống: thông điệp nằm ở vị trí cao hơn được gửi trước, thông điệp nằm thấp hơn được gửi sau. Vị trí trái/phải của lifeline chỉ cho biết thứ tự các đối tượng tham gia, không quyết định thứ tự gửi thông điệp.\n\n### Phân tích từng lựa chọn\n- **A.** Từ trái sang phải, thông điệp bên trái được gửi trước — **Sai**: trục ngang sắp xếp lifeline, không biểu diễn thời gian.\n- **B.** Từ trên xuống dưới, thông điệp ở trên được gửi trước — **Đúng**: thời gian trong sơ đồ tuần tự chảy từ trên xuống theo trục dọc.\n- **C.** Từ trái sang phải, thông điệp bên phải được gửi trước — **Sai**: trục ngang không biểu diễn thứ tự thời gian.\n- **D.** Từ trên xuống dưới, thông điệp bên dưới được gửi trước — **Sai**: thông điệp ở dưới luôn xảy ra sau thông điệp ở trên.\n\n### Điểm dễ nhầm\nTrong sơ đồ tuần tự, thời gian là chiều dọc (trên → dưới), còn chiều ngang (trái → phải) chỉ là thứ tự sắp xếp các lifeline.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.1:** Câu 9 về thứ tự gửi thông điệp trong sơ đồ tuần tự (phần lựa chọn C–D tiếp sang tr.2); bảng Lời giải tham chiếu (tr.6) ghi 9 = B.\n- **Visual Paradigm — What is Sequence Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/ — trục dọc biểu diễn thời gian tiến xuống dưới, sắp xếp thông điệp theo thứ tự.\n- **TutorialsPoint — UML Sequence Diagram:** https://www.tutorialspoint.com/uml/uml_sequence_diagram.htm — các phần tử lifeline, message và cách đọc sơ đồ tuần tự.",
+     "images": [
+      {
+       "id": "ck20232-007-src1",
+       "src": "images/pttkht/ck20232-007-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 1 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20232-007-src2",
+       "src": "images/pttkht/ck20232-007-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "uml-sequence"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20232-008",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại thông điệp nào không yêu cầu đối tượng nhận thông điệp thực hiện 1 công việc?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Thông điệp đồng bộ"
+     },
+     {
+      "id": "B",
+      "text": "Thông điệp không đồng bộ"
+     },
+     {
+      "id": "C",
+      "text": "Thông điệp tìm thấy"
+     },
+     {
+      "id": "D",
+      "text": "Thông điệp trả về"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Thông điệp trả về**\n\n### Lời giải từng bước\nThông điệp trả về (return message) là thông điệp phản hồi gửi ngược về cho bên gọi để trả kết quả hoặc báo hoàn tất của một lời gọi trước đó; nó không yêu cầu đối tượng nhận thực hiện thêm công việc nào. Ngược lại, thông điệp đồng bộ và không đồng bộ đều yêu cầu đối tượng nhận thực hiện một thao tác, chỉ khác nhau ở việc bên gửi có chờ kết quả hay không. Thông điệp tìm thấy (found message) cũng là thông điệp gửi tới đối tượng nhận để đối tượng đó xử lý, chỉ khác là bên gửi không được biểu diễn trên sơ đồ.\n\n### Phân tích từng lựa chọn\n- **A.** Thông điệp đồng bộ — **Sai**: yêu cầu đối tượng nhận thực hiện thao tác và bên gửi chờ kết quả.\n- **B.** Thông điệp không đồng bộ — **Sai**: vẫn yêu cầu đối tượng nhận thực hiện thao tác, chỉ là bên gửi không chờ kết quả.\n- **C.** Thông điệp tìm thấy — **Sai**: là thông điệp có bên gửi nằm ngoài phạm vi sơ đồ nhưng vẫn gửi tới đối tượng nhận để xử lý.\n- **D.** Thông điệp trả về — **Đúng**: chỉ trả kết quả/thông tin về bên gọi, không yêu cầu bên nhận thực hiện công việc mới.\n\n### Điểm dễ nhầm\nReturn message là kết quả của lời gọi trước đó (nét đứt, mũi tên hở), không phải một yêu cầu thực hiện thao tác mới.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.2:** Câu 10 về loại thông điệp không yêu cầu đối tượng nhận thực hiện công việc; bảng Lời giải tham chiếu (tr.6) ghi 10 = D.\n- **Visual Paradigm — What is Sequence Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/ — return message trả thông tin về caller của lời gọi trước đó; call message là lời gọi thao tác trên lifeline đích.\n- **TutorialsPoint — UML Sequence Diagram:** https://www.tutorialspoint.com/uml/uml_sequence_diagram.htm — các loại thông điệp trong sơ đồ tuần tự.",
+     "images": [
+      {
+       "id": "ck20232-008-src",
+       "src": "images/pttkht/ck20232-008-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "uml-sequence"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20232-009",
+    "type": "single_choice",
+    "question": {
+     "text": "Mục nào không phải tên 1 pha của tiến trình hợp nhất?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Khởi đầu"
+     },
+     {
+      "id": "B",
+      "text": "Yêu cầu"
+     },
+     {
+      "id": "C",
+      "text": "Đặc tả"
+     },
+     {
+      "id": "D",
+      "text": "Chuyển giao"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Yêu cầu**\n\n### Lời giải từng bước\nTiến trình hợp nhất (Unified Process – UP) tổ chức vòng đời dự án thành 4 pha: Khởi đầu (Inception), Đặc tả (Elaboration), Thực thi/Xây dựng (Construction) và Chuyển giao (Transition). \"Yêu cầu\" (Requirements) không phải là một pha mà là một kỷ luật/quy trình công việc được thực hiện lặp lại trong các pha để xác định và cập nhật yêu cầu. Vì vậy B là mục không phải tên một pha của tiến trình hợp nhất.\n\n### Phân tích từng lựa chọn\n- **A.** Khởi đầu — **Sai**: là pha đầu tiên của UP (Inception), xác định phạm vi và mục tiêu dự án.\n- **B.** Yêu cầu — **Đúng**: đây là mục không phải tên một pha; Yêu cầu là kỷ luật Requirements, không thuộc 4 pha của UP.\n- **C.** Đặc tả — **Sai**: là pha thứ hai của UP (Elaboration), hoàn thiện yêu cầu và xây dựng kiến trúc cơ sở.\n- **D.** Chuyển giao — **Sai**: là pha cuối của UP (Transition), đưa sản phẩm tới người dùng.\n\n### Điểm dễ nhầm\nCác pha UP là Khởi đầu, Đặc tả, Thực thi/Xây dựng, Chuyển giao; còn Yêu cầu, Thiết kế, Kiểm thử, Quản lý dự án là các kỷ luật/công việc diễn ra trong các vòng lặp.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.2:** Câu 13 về tên một pha của tiến trình hợp nhất; bảng Lời giải tham chiếu (tr.6) ghi 13 = B.\n- **Wikipedia — Unified Process:** https://en.wikipedia.org/wiki/Unified_Process — bốn pha Inception, Elaboration, Construction, Transition; các kỷ luật được thực hiện lặp qua các pha.",
+     "images": [
+      {
+       "id": "ck20232-009-src",
+       "src": "images/pttkht/ck20232-009-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "sdlc-models"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20232-011",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong UP những công việc nào có thể được thực hiện trong 1 vòng lặp ở pha Đặc tả?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Mô hình hóa nghiệp vụ"
+     },
+     {
+      "id": "B",
+      "text": "Yêu cầu"
+     },
+     {
+      "id": "C",
+      "text": "Thiết kế"
+     },
+     {
+      "id": "D",
+      "text": "Tất cả các công việc đã được liệt kê"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Tất cả các công việc đã được liệt kê**\n\n### Lời giải từng bước\nTrong UP, mỗi vòng lặp (iteration) là một chu trình nhỏ chạy qua nhiều kỷ luật chứ không chỉ một công việc; mức độ tập trung thay đổi theo pha. Ở pha Đặc tả (Elaboration), trong một vòng lặp người ta vẫn có thể thực hiện mô hình hóa nghiệp vụ, làm rõ yêu cầu và thiết kế (phân tích/thiết kế kiến trúc, các ca sử dụng ưu tiên). Vì cả A, B và C đều là những công việc có thể thực hiện trong vòng lặp của pha Đặc tả nên \"tất cả các công việc đã được liệt kê\" là đáp án đầy đủ.\n\n### Phân tích từng lựa chọn\n- **A.** Mô hình hóa nghiệp vụ — **Sai**: có thể thực hiện trong vòng lặp Đặc tả nhưng chỉ là một phần của đáp án.\n- **B.** Yêu cầu — **Sai**: yêu cầu được làm rõ trong pha Đặc tả nhưng không phải công việc duy nhất.\n- **C.** Thiết kế — **Sai**: thiết kế (đặc biệt là kiến trúc) cũng diễn ra ở pha Đặc tả nhưng mới là một phần.\n- **D.** Tất cả các công việc đã được liệt kê — **Đúng**: cả mô hình hóa nghiệp vụ, yêu cầu và thiết kế đều có thể được thực hiện trong cùng một vòng lặp của pha Đặc tả.\n\n### Điểm dễ nhầm\nUP không gán mỗi pha cho đúng một kỷ luật: các vòng lặp ở pha Đặc tả vẫn trải qua nhiều công việc (nghiệp vụ, yêu cầu, thiết kế), chỉ khác trọng số; đáp án \"tất cả\" thường đúng trong các câu hỏi kiểu này.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.2:** Câu 15 về các công việc có thể thực hiện trong một vòng lặp ở pha Đặc tả; bảng Lời giải tham chiếu (tr.6) ghi 15 = D.\n- **Wikipedia — Unified Process:** https://en.wikipedia.org/wiki/Unified_Process — mỗi vòng lặp gồm công việc của nhiều kỷ luật, độ nhấn mạnh thay đổi theo pha; Elaboration tập trung yêu cầu và kiến trúc.",
+     "images": [
+      {
+       "id": "ck20232-011-src",
+       "src": "images/pttkht/ck20232-011-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "sdlc-models"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20232-012",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong UP những công việc nào có thể được thực hiện trong 1 vòng lặp ở pha Thực thi?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Thiết kế"
+     },
+     {
+      "id": "B",
+      "text": "Kiểm thử"
+     },
+     {
+      "id": "C",
+      "text": "Quản lý dự án"
+     },
+     {
+      "id": "D",
+      "text": "Tất cả các công việc đã được liệt kê"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Tất cả các công việc đã được liệt kê**\n\n### Lời giải từng bước\nPha Thực thi/Xây dựng (Construction) của UP gồm nhiều vòng lặp xây dựng sản phẩm; trong mỗi vòng lặp, công việc thiết kế, kiểm thử và quản lý dự án vẫn được tiến hành song song với lập trình để tạo ra phần tăng trưởng chạy được. Vì vậy không thể chọn riêng thiết kế, kiểm thử hay quản lý dự án: cả ba đều có thể được thực hiện trong một vòng lặp ở pha Thực thi, nên D là đáp án đầy đủ.\n\n### Phân tích từng lựa chọn\n- **A.** Thiết kế — **Sai**: thiết kế vẫn diễn ra trong vòng lặp Thực thi nhưng chỉ là một phần.\n- **B.** Kiểm thử — **Sai**: kiểm thử được thực hiện trong vòng lặp Thực thi nhưng không đơn độc.\n- **C.** Quản lý dự án — **Sai**: quản lý dự án diễn ra xuyên suốt mọi vòng lặp, không chỉ riêng pha này.\n- **D.** Tất cả các công việc đã được liệt kê — **Đúng**: thiết kế, kiểm thử và quản lý dự án đều có thể được thực hiện trong một vòng lặp của pha Thực thi.\n\n### Điểm dễ nhầm\n\"Thực thi\" dễ bị hiểu nhầm là chỉ viết mã; thực tế vòng lặp Construction vẫn có thiết kế, kiểm thử và quản lý dự án.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.2:** Câu 16 về các công việc có thể thực hiện trong một vòng lặp ở pha Thực thi; bảng Lời giải tham chiếu (tr.6) ghi 16 = D.\n- **Wikipedia — Unified Process:** https://en.wikipedia.org/wiki/Unified_Process — vòng lặp ở pha Construction vẫn gồm thiết kế, triển khai, kiểm thử và quản lý dự án.",
+     "images": [
+      {
+       "id": "ck20232-012-src",
+       "src": "images/pttkht/ck20232-012-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "sdlc-models"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20232-013",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong các mô hình kiến trúc dựa trên máy khách, dựa trên máy chủ, và máy khách-máy\nchủ thành phần nào của hệ thống thường được triển khai trên máy chủ để tiện bảo vệ và\nquản lý?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Thành phần trình diễn"
+     },
+     {
+      "id": "B",
+      "text": "Thành phần lưu trữ dữ liệu"
+     },
+     {
+      "id": "C",
+      "text": "Thành phần ứng dụng"
+     },
+     {
+      "id": "D",
+      "text": "Thành phần truy cập dữ liệu"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Thành phần lưu trữ dữ liệu**\n\n### Lời giải từng bước\nTrong các mô hình kiến trúc dựa trên máy khách, dựa trên máy chủ và máy khách–máy chủ, thành phần lưu trữ dữ liệu (cơ sở dữ liệu) thường được đặt trên máy chủ để dữ liệu tập trung một chỗ, dễ kiểm soát quyền truy cập, sao lưu, đảm bảo toàn vẹn và quản lý. Thành phần trình diễn thường ở máy khách cho người dùng tương tác; còn thành phần ứng dụng và truy cập dữ liệu có thể phân bố tùy mô hình (2-dãy/3-dãy/4-dãy). Vì mục tiêu \"tiện bảo vệ và quản lý\" gắn với kho dữ liệu tập trung nên B là đáp án.\n\n### Phân tích từng lựa chọn\n- **A.** Thành phần trình diễn — **Sai**: thường đặt trên máy khách để người dùng tương tác, không phải trên máy chủ để bảo vệ/quản lý.\n- **B.** Thành phần lưu trữ dữ liệu — **Đúng**: đặt trên máy chủ giúp tập trung dữ liệu, bảo vệ (phân quyền, toàn vẹn, sao lưu) và quản lý.\n- **C.** Thành phần ứng dụng — **Sai**: tùy mô hình có thể nằm ở máy khách (2-dãy) hoặc máy chủ (3-dãy), không phải thành phần điển hình được đặt trên máy chủ vì lý do bảo vệ dữ liệu.\n- **D.** Thành phần truy cập dữ liệu — **Sai**: là cầu nối giữa ứng dụng và kho dữ liệu, có thể ở máy chủ hoặc máy khách tùy mô hình; dữ liệu được bảo vệ/quản lý nằm ở thành phần lưu trữ.\n\n### Điểm dễ nhầm\nChỗ đặt dữ liệu gắn với máy chủ vì lý do bảo mật/quản lý tập trung; còn \"trình diễn\" gắn với máy khách — hai câu 19 và 20 là cặp đối ngược.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.3:** Câu 19 về thành phần thường triển khai trên máy chủ để bảo vệ và quản lý; bảng Lời giải tham chiếu (tr.6) ghi 19 = B.\n- **Wikipedia — Client–server model:** https://en.wikipedia.org/wiki/Client%E2%80%93server_model — máy chủ cung cấp tài nguyên/dịch vụ tập trung, máy khách gửi yêu cầu.\n- **Wikipedia — Multitier architecture:** https://en.wikipedia.org/wiki/Multitier_architecture — tách tầng trình diễn, ứng dụng và dữ liệu; tầng dữ liệu nằm phía máy chủ.\n- **IBM — Client-server model:** https://www.ibm.com/think/topics/client-server-model — vai trò của máy chủ và máy khách trong mô hình client-server.",
+     "images": [
+      {
+       "id": "ck20232-013-src",
+       "src": "images/pttkht/ck20232-013-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "architecture"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20232-014",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong các mô hình kiến trúc máy khách-máy chủ như các mô hình 2-dãy, 3-dãy, 4-dãy\nthành phần nào của hệ thống thường hoạt động trên máy khách?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Thành phần trình diễn"
+     },
+     {
+      "id": "B",
+      "text": "Thành phần lưu trữ dữ liệu"
+     },
+     {
+      "id": "C",
+      "text": "Thành phần ứng dụng"
+     },
+     {
+      "id": "D",
+      "text": "Thành phần truy cập dữ liệu"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Thành phần trình diễn**\n\n### Lời giải từng bước\nTrong các mô hình máy khách–máy chủ 2-dãy, 3-dãy và 4-dãy, thành phần trình diễn (giao diện người dùng) luôn hoạt động trên máy khách vì đó là nơi người dùng trực tiếp tương tác. Thành phần lưu trữ dữ liệu nằm trên máy chủ; thành phần ứng dụng có thể nằm trên máy khách (2-dãy) hoặc trên máy chủ ứng dụng (3-dãy, 4-dãy), còn thành phần truy cập dữ liệu thường ở phía máy chủ để làm việc với kho dữ liệu. Vì vậy thành phần thường hoạt động trên máy khách trong cả ba mô hình là A.\n\n### Phân tích từng lựa chọn\n- **A.** Thành phần trình diễn — **Đúng**: giao diện người dùng luôn chạy trên máy khách trong mô hình 2-dãy, 3-dãy và 4-dãy.\n- **B.** Thành phần lưu trữ dữ liệu — **Sai**: thường nằm trên máy chủ (hoặc máy chủ dữ liệu), không phải máy khách.\n- **C.** Thành phần ứng dụng — **Sai**: chỉ ở máy khách trong mô hình 2-dãy; ở 3-dãy/4-dãy nó chuyển lên máy chủ ứng dụng.\n- **D.** Thành phần truy cập dữ liệu — **Sai**: thường đi kèm phía dữ liệu/máy chủ ở mô hình 3-dãy, 4-dãy; không phải thành phần đặc trưng hoạt động trên máy khách.\n\n### Điểm dễ nhầm\nTrong mô hình 2-dãy, ứng dụng và truy cập dữ liệu có thể nằm chung phía máy khách; nhưng xét cả 2-dãy, 3-dãy, 4-dãy thì chỉ có thành phần trình diễn luôn ở máy khách.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20232.pdf tr.3:** Câu 20 về thành phần thường hoạt động trên máy khách trong các mô hình 2-dãy, 3-dãy, 4-dãy; bảng Lời giải tham chiếu (tr.6) ghi 20 = A.\n- **Wikipedia — Multitier architecture:** https://en.wikipedia.org/wiki/Multitier_architecture — tầng trình diễn ở máy khách, tầng logic ứng dụng và tầng dữ liệu ở phía máy chủ.\n- **Wikipedia — Client–server model:** https://en.wikipedia.org/wiki/Client%E2%80%93server_model — phân bố vai trò và thành phần giữa máy khách và máy chủ.",
+     "images": [
+      {
+       "id": "ck20232-014-src1",
+       "src": "images/pttkht/ck20232-014-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 3 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20232-014-src2",
+       "src": "images/pttkht/ck20232-014-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 3 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20232-014-src3",
+       "src": "images/pttkht/ck20232-014-src3.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20232.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20232",
+     "architecture"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20241-001",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại sơ đồ nào là sản phẩm đầu ra của mô hình hóa cấu trúc?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Sơ đồ ca sử dụng"
+     },
+     {
+      "id": "B",
+      "text": "Sơ đồ lớp"
+     },
+     {
+      "id": "C",
+      "text": "Sơ đồ tuần tự"
+     },
+     {
+      "id": "D",
+      "text": "Sơ đồ hoạt động"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Sơ đồ lớp**\n\n### Lời giải từng bước\nMô hình hóa cấu trúc (structural modeling) mô tả cấu trúc tĩnh của hệ thống: các lớp, thuộc tính, phương thức và quan hệ giữa chúng; sản phẩm đầu ra tiêu biểu là sơ đồ lớp (trong phân tích là sơ đồ lớp lĩnh vực). Trong cách phân loại của học phần, sơ đồ ca sử dụng thuộc mô hình hóa chức năng, còn sơ đồ tuần tự và sơ đồ hoạt động thuộc mô hình hóa hành vi. Bảng Đáp án I. Trắc nghiệm của chính đề 20241 cũng ghi câu 1 là B.\n\n### Phân tích từng lựa chọn\n- **A.** Sơ đồ ca sử dụng — **Sai**: là sản phẩm của mô hình hóa chức năng, không phải cấu trúc.\n- **B.** Sơ đồ lớp — **Đúng**: biểu diễn cấu trúc tĩnh của hệ thống (lớp, thuộc tính, quan hệ), là đầu ra của mô hình hóa cấu trúc.\n- **C.** Sơ đồ tuần tự — **Sai**: thuộc mô hình hóa hành vi, mô tả tương tác theo thời gian.\n- **D.** Sơ đồ hoạt động — **Sai**: thuộc mô hình hóa hành vi, mô tả luồng công việc/hành vi.\n\n### Điểm dễ nhầm\nGhi nhớ cặp đối: cấu trúc → sơ đồ lớp; hành vi → sơ đồ tuần tự/trạng thái/hoạt động; chức năng → sơ đồ ca sử dụng (theo cách chia của học phần).\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20241.pdf tr.1:** Câu 1 về sản phẩm đầu ra của mô hình hóa cấu trúc; bảng Đáp án I. Trắc nghiệm ở tr.5 ghi 1-B.\n- **Visual Paradigm — What is Class Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/ — sơ đồ lớp biểu diễn lớp, thuộc tính, phương thức và quan hệ cấu trúc.\n- **TutorialsPoint — UML Class Diagram:** https://www.tutorialspoint.com/uml/uml_class_diagram.htm — các phần tử của sơ đồ lớp.",
+     "images": [
+      {
+       "id": "ck20241-001-src",
+       "src": "images/pttkht/ck20241-001-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20241.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20241",
+     "uml-class"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20241-002",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại sơ đồ nào là sản phẩm đầu ra của mô hình hóa hành vi?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Sơ đồ ca sử dụng"
+     },
+     {
+      "id": "B",
+      "text": "Sơ đồ lớp"
+     },
+     {
+      "id": "C",
+      "text": "Sơ đồ tuần tự"
+     },
+     {
+      "id": "D",
+      "text": "Sơ đồ triển khai"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Sơ đồ tuần tự**\n\n### Lời giải từng bước\nMô hình hóa hành vi (behavioral modeling) mô tả hành vi động của hệ thống theo thời gian, đặc biệt là tương tác giữa các đối tượng; sơ đồ tuần tự là sản phẩm đầu ra tiêu biểu trong các lựa chọn. Sơ đồ lớp thuộc mô hình hóa cấu trúc; sơ đồ ca sử dụng thuộc mô hình hóa chức năng theo cách phân loại của học phần; sơ đồ triển khai mô tả việc bố trí thành phần trên các nút tính toán (kiến trúc vật lý). Bảng Đáp án I. Trắc nghiệm của chính đề 20241 ghi câu 2 là C.\n\n### Phân tích từng lựa chọn\n- **A.** Sơ đồ ca sử dụng — **Sai**: thuộc mô hình hóa chức năng (xác định tác nhân, ca sử dụng), không phải hành vi.\n- **B.** Sơ đồ lớp — **Sai**: thuộc mô hình hóa cấu trúc, biểu diễn cấu trúc tĩnh.\n- **C.** Sơ đồ tuần tự — **Đúng**: biểu diễn tương tác và thứ tự thông điệp theo thời gian giữa các đối tượng, là đầu ra của mô hình hóa hành vi.\n- **D.** Sơ đồ triển khai — **Sai**: biểu diễn kiến trúc vật lý/triển khai thành phần lên nút tính toán.\n\n### Điểm dễ nhầm\nSơ đồ ca sử dụng dễ bị xếp nhầm vào hành vi theo UML chuẩn; nhưng đề 20241 và học phần phân loại nó vào mô hình hóa chức năng, còn hành vi ứng với sơ đồ tuần tự.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20241.pdf tr.1:** Câu 2 về sản phẩm đầu ra của mô hình hóa hành vi; bảng Đáp án I. Trắc nghiệm ở tr.5 ghi 2-C.\n- **Visual Paradigm — What is Sequence Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/ — sơ đồ tuần tự biểu diễn tương tác theo thời gian (trục dọc).\n- **TutorialsPoint — UML Sequence Diagram:** https://www.tutorialspoint.com/uml/uml_sequence_diagram.htm — các phần tử và mục đích của sơ đồ tuần tự.",
+     "images": [
+      {
+       "id": "ck20241-002-src",
+       "src": "images/pttkht/ck20241-002-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20241.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20241",
+     "uml-sequence"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20241-003",
+    "type": "single_choice",
+    "question": {
+     "text": "Thành phần nào không phải 1 phần tử của sơ đồ tuần tự?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Tác nhân thực"
+     },
+     {
+      "id": "B",
+      "text": "Bản thực hệ thống"
+     },
+     {
+      "id": "C",
+      "text": "Ca sử dụng"
+     },
+     {
+      "id": "D",
+      "text": "Thông điệp"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Ca sử dụng**\n\n### Lời giải từng bước\nSơ đồ tuần tự mô tả tương tác theo trục thời gian giữa các đối tượng tham gia: mỗi tác nhân thực hoặc bản thực hệ thống được vẽ bằng một đường sống (lifeline), các thông điệp gửi/nhận giữa chúng được vẽ bằng mũi tên, kèm thanh kích hoạt và có thể có mảnh ghép (combined fragment). \"Tác nhân thực\" và \"bản thực hệ thống\" là các lifeline hợp lệ, còn \"thông điệp\" là thành phần cốt lõi của sơ đồ. \"Ca sử dụng\" là khái niệm mô tả chức năng được vẽ trong biểu đồ ca sử dụng; nó chỉ là bối cảnh mà sơ đồ tuần tự mức hệ thống (SSD) minh họa, không được vẽ như một phần tử của sơ đồ tuần tự.\n\n### Phân tích từng lựa chọn\n- **A. Tác nhân thực** — **Sai**: tác nhân thực (actor instance) được biểu diễn bằng lifeline trên sơ đồ tuần tự, đặc biệt trong SSD mức hệ thống.\n- **B. Bản thực hệ thống** — **Sai**: bản thực hệ thống (system instance) là lifeline đại diện cho hệ thống đang được mô tả.\n- **C. Ca sử dụng** — **Đúng**: ca sử dụng không phải phần tử của sơ đồ tuần tự; nó thuộc biểu đồ ca sử dụng.\n- **D. Thông điệp** — **Sai**: thông điệp (message) là thành phần chính được biểu diễn trên sơ đồ tuần tự.\n\n### Điểm dễ nhầm\nSơ đồ tuần tự mức hệ thống được vẽ cho một ca sử dụng, nhưng bản thân ca sử dụng không xuất hiện như một ký hiệu trong sơ đồ — đừng nhầm \"bối cảnh của sơ đồ\" với \"phần tử của sơ đồ\".\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20241.pdf tr.2:** Câu 12 (mã ck20241-003) hỏi thành phần không phải phần tử của sơ đồ tuần tự; đáp án chính thức ở tr.5 ghi \"12 - C\".\n- **Wikipedia — Sequence diagram:** https://en.wikipedia.org/wiki/Sequence_diagram — sơ đồ tuần tự gồm lifeline của các đối tượng/tác nhân và các thông điệp trao đổi theo thời gian.\n- **Visual Paradigm — What is Sequence Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/ — các phần tử cơ bản của sơ đồ tuần tự (lifeline, message, activation).",
+     "images": [
+      {
+       "id": "ck20241-003-src",
+       "src": "images/pttkht/ck20241-003-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20241.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20241",
+     "uml-sequence"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20241-004",
+    "type": "single_choice",
+    "question": {
+     "text": "Hãy cho biết thành phần nằm ngoài phạm vi biểu diễn thông điệp trên sơ đồ tuần tự?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Đối tượng gửi"
+     },
+     {
+      "id": "B",
+      "text": "Đối tượng nhận"
+     },
+     {
+      "id": "C",
+      "text": "Dung lượng bộ nhớ"
+     },
+     {
+      "id": "D",
+      "text": "Các tham số"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Dung lượng bộ nhớ**\n\n### Lời giải từng bước\nTrên sơ đồ tuần tự, một thông điệp được xác định bởi đối tượng gửi, đối tượng nhận, tên thông điệp (có thể kèm danh sách tham số), giá trị trả về, số thứ tự và điều kiện gửi. Các tham số nằm trong dấu ngoặc của thông điệp, còn \"dung lượng bộ nhớ\" là chi tiết cài đặt của máy tính, không phải thành phần cú pháp hay ngữ nghĩa dùng để biểu diễn thông điệp. Vì vậy dung lượng bộ nhớ nằm ngoài phạm vi biểu diễn thông điệp trên sơ đồ tuần tự.\n\n### Phân tích từng lựa chọn\n- **A. Đối tượng gửi** — **Sai**: là một trong các thành phần xác định thông điệp (lifeline nguồn gửi).\n- **B. Đối tượng nhận** — **Sai**: là thành phần xác định thông điệp (lifeline đích nhận).\n- **C. Dung lượng bộ nhớ** — **Đúng**: không thuộc phạm vi biểu diễn của thông điệp trên sơ đồ tuần tự.\n- **D. Các tham số** — **Sai**: tham số được biểu diễn ngay trong đặc tả thông điệp, dạng tenThongDiep(thamSo...).\n\n### Điểm dễ nhầm\n\"Phạm vi biểu diễn thông điệp\" chỉ gồm người gửi, người nhận, tên thông điệp, tham số/thứ tự và giá trị trả về; tài nguyên như dung lượng bộ nhớ là chi tiết kỹ thuật không mô hình hóa trên sơ đồ.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20241.pdf tr.2:** Câu 13 (mã ck20241-004) hỏi thành phần nằm ngoài phạm vi biểu diễn thông điệp; đáp án chính thức ở tr.5 ghi \"13 - C\".\n- **Wikipedia — Sequence diagram:** https://en.wikipedia.org/wiki/Sequence_diagram — thông điệp được biểu diễn giữa các lifeline kèm tên và tham số.\n- **Visual Paradigm — What is Sequence Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/ — mô tả ký hiệu thông điệp (sender, receiver, message signature).",
+     "images": [
+      {
+       "id": "ck20241-004-src",
+       "src": "images/pttkht/ck20241-004-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20241.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20241",
+     "uml-sequence"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20241-005",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong kiến trúc phân tầng đã đề cập trong học phần tầng kiến trúc hệ thống nào không phụ\nthuộc vào tầng lĩnh vực nghiệp vụ?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Tương tác người-máy"
+     },
+     {
+      "id": "B",
+      "text": "Kiến trúc vật lý"
+     },
+     {
+      "id": "C",
+      "text": "Quản lý dữ liệu"
+     },
+     {
+      "id": "D",
+      "text": "Nền tảng"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Nền tảng**\n\n### Lời giải từng bước\nKiến trúc phân tầng trong học phần gồm các tầng Tương tác người-máy, Lĩnh vực nghiệp vụ, Quản lý dữ liệu, Nền tảng và Kiến trúc vật lý, với quy tắc phụ thuộc một chiều: tầng trên phụ thuộc tầng dưới. Tầng Lĩnh vực nghiệp vụ phụ thuộc vào tầng Nền tảng (sử dụng các dịch vụ kỹ thuật nền tảng), nhưng tầng Nền tảng không phụ thuộc vào tầng Lĩnh vực nghiệp vụ. Tầng Tương tác người-máy và Quản lý dữ liệu đều phải bám vào mô hình lĩnh vực nghiệp vụ để hiển thị/ánh xạ dữ liệu nghiệp vụ. Kiến trúc vật lý (bố trí thiết bị, triển khai) cũng phụ thuộc vào hoạt động nghiệp vụ nên không phải là tầng độc lập với lĩnh vực nghiệp vụ.\n\n### Phân tích từng lựa chọn\n- **A. Tương tác người-máy** — **Sai**: giao diện phụ thuộc mô hình lĩnh vực nghiệp vụ để trình bày và thu nhận dữ liệu nghiệp vụ.\n- **B. Kiến trúc vật lý** — **Sai**: theo đáp án nguồn, bố trí thiết bị hỗ trợ tác nghiệp phụ thuộc vào hoạt động nghiệp vụ; thay đổi nghiệp vụ có thể kéo theo thay đổi kiến trúc vật lý.\n- **C. Quản lý dữ liệu** — **Sai**: tầng quản lý dữ liệu ánh xạ lớp lĩnh vực sang mô hình dữ liệu nên phụ thuộc tầng lĩnh vực nghiệp vụ.\n- **D. Nền tảng** — **Đúng**: tầng nền tảng cung cấp dịch vụ kỹ thuật dùng chung, không phụ thuộc vào tầng lĩnh vực nghiệp vụ.\n\n### Điểm dễ nhầm\nQuan hệ phụ thuộc chỉ một chiều: \"Lĩnh vực nghiệp vụ → Nền tảng\", không có chiều ngược lại; đừng nhầm \"Kiến trúc vật lý\" là tầng kỹ thuật thuần túy vì nó gắn với hoạt động nghiệp vụ.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20241.pdf tr.3:** Câu 16 (mã ck20241-005) hỏi tầng không phụ thuộc tầng lĩnh vực nghiệp vụ; đáp án chính thức ở tr.5 ghi \"16 - D\", kèm lời giải: Lĩnh vực nghiệp vụ phụ thuộc Nền tảng, Nền tảng không phụ thuộc Lĩnh vực nghiệp vụ.\n- **Wikipedia — Multitier architecture:** https://en.wikipedia.org/wiki/Multitier_architecture — kiến trúc phân tầng với quan hệ phụ thuộc giữa các tầng.\n- **Wikipedia — Software architecture:** https://en.wikipedia.org/wiki/Software_architecture — kiến trúc phần mềm tổ chức hệ thống thành các tầng/phân hệ với quan hệ phụ thuộc giữa chúng.\n- **Phân tích thiết kế hệ thống - cuối kì 20242.pdf tr.7:** câu hỏi kiến trúc 5 tầng xác nhận giao diện đồ họa thuộc tầng Tương tác người-máy.",
+     "images": [
+      {
+       "id": "ck20241-005-src1",
+       "src": "images/pttkht/ck20241-005-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20241.pdf, trang 3 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20241-005-src2",
+       "src": "images/pttkht/ck20241-005-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20241.pdf, trang 3 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20241-005-src3",
+       "src": "images/pttkht/ck20241-005-src3.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20241.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20241",
+     "architecture"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20221-le-01",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại biểu đồ nào không thuộc nhóm mô hình hành vi?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Biểu đồ triển khai"
+     },
+     {
+      "id": "B",
+      "text": "Biểu đồ hoạt động"
+     },
+     {
+      "id": "C",
+      "text": "Biểu đồ ca sử dụng"
+     },
+     {
+      "id": "D",
+      "text": "Biểu đồ tuần tự"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Biểu đồ triển khai**\n\n### Lời giải từng bước\nUML chia các biểu đồ thành hai nhóm lớn: mô hình cấu trúc (structural) và mô hình hành vi (behavioral). Nhóm hành vi mô tả cách hệ thống hoạt động theo thời gian, gồm biểu đồ ca sử dụng, biểu đồ tuần tự, biểu đồ hoạt động, biểu đồ trạng thái, biểu đồ tương tác...; nhóm cấu trúc mô tả các phần tĩnh của hệ thống, gồm biểu đồ lớp, đối tượng, gói, thành phần và triển khai. Biểu đồ triển khai mô tả việc bố trí các artifact phần mềm trên các node phần cứng nên thuộc mô hình cấu trúc, không thuộc mô hình hành vi.\n\n### Phân tích từng lựa chọn\n- **A. Biểu đồ triển khai** — **Đúng**: mô tả cấu trúc triển khai vật lý của hệ thống nên thuộc nhóm mô hình cấu trúc.\n- **B. Biểu đồ hoạt động** — **Sai**: mô tả luồng công việc/dòng điều khiển, thuộc nhóm mô hình hành vi.\n- **C. Biểu đồ ca sử dụng** — **Sai**: mô tả chức năng và tương tác giữa tác nhân với hệ thống, thuộc nhóm mô hình hành vi.\n- **D. Biểu đồ tuần tự** — **Sai**: mô tả tương tác giữa các đối tượng theo thời gian, thuộc nhóm mô hình hành vi.\n\n### Điểm dễ nhầm\nBiểu đồ triển khai dễ bị xếp nhầm vào hành vi vì gắn với vận hành hệ thống; thực chất đây là biểu đồ cấu trúc (triển khai node/artifact).\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.1:** Phần I, Câu 1 (mã ck20221-le-01), đề Lẻ: loại biểu đồ không thuộc nhóm mô hình hành vi.\n- **Wikipedia — Unified Modeling Language:** https://en.wikipedia.org/wiki/Unified_Modeling_Language — phân nhóm biểu đồ cấu trúc và biểu đồ hành vi của UML.\n- **Wikipedia — Deployment diagram:** https://en.wikipedia.org/wiki/Deployment_diagram — biểu đồ triển khai mô tả triển khai vật lý artifact trên node.",
+     "images": [
+      {
+       "id": "ck20221-le-01-src",
+       "src": "images/pttkht/ck20221-le-01-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "general"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20221-le-02",
+    "type": "single_choice",
+    "question": {
+     "text": "Lập trình và kiểm thử là các hoạt động tiêu biểu trong pha nào trong SDLC?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Lập kế hoạch"
+     },
+     {
+      "id": "B",
+      "text": "Phân tích"
+     },
+     {
+      "id": "C",
+      "text": "Thiết kế"
+     },
+     {
+      "id": "D",
+      "text": "Thực thi"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Thực thi**\n\n### Lời giải từng bước\nSDLC gồm các pha điển hình: lập kế hoạch (xác định phạm vi, lịch, nguồn lực), phân tích (xác định và mô hình yêu cầu), thiết kế (kiến trúc, lớp, giao diện, CSDL), thực thi (lập trình, kiểm thử đơn vị/tích hợp...) và triển khai/bảo trì. Lập trình và kiểm thử là các hoạt động tiêu biểu của pha thực thi (implementation/construction), khi các thiết kế được chuyển thành mã nguồn và được kiểm chứng.\n\n### Phân tích từng lựa chọn\n- **A. Lập kế hoạch** — **Sai**: pha này xác định mục tiêu, phạm vi, lịch trình và nguồn lực, chưa lập trình/kiểm thử.\n- **B. Phân tích** — **Sai**: pha này thu thập và mô hình hóa yêu cầu, không phải hoạt động lập trình chính.\n- **C. Thiết kế** — **Sai**: pha này tạo kiến trúc, thiết kế lớp/giao diện/CSDL; chưa phải pha lập trình và kiểm thử.\n- **D. Thực thi** — **Đúng**: pha thực thi là nơi tiến hành lập trình và kiểm thử hệ thống.\n\n### Điểm dễ nhầm\n\"Kiểm thử\" có thể xuất hiện ở nhiều pha dưới dạng xem xét/đánh giá, nhưng cặp hoạt động \"lập trình và kiểm thử\" là đặc trưng của pha thực thi, không phải pha thiết kế.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.1:** Phần I, Câu 2 (mã ck20221-le-02), đề Lẻ: lập trình và kiểm thử thuộc pha nào trong SDLC.\n- **Wikipedia — Systems development life cycle:** https://en.wikipedia.org/wiki/Systems_development_life_cycle — các pha của SDLC gồm planning, analysis, design, implementation, testing/maintenance.\n- **Wikipedia — Software development process:** https://en.wikipedia.org/wiki/Software_development_process — mô tả pha triển khai/thực thi và kiểm thử.",
+     "images": [
+      {
+       "id": "ck20221-le-02-src",
+       "src": "images/pttkht/ck20221-le-02-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "sdlc-models"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20221-le-03",
+    "type": "single_choice",
+    "question": {
+     "text": "Chọn nhận xét đúng nhất về khái niệm Hệ thống thông tin?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Có thể bao gồm nhiều thành phần"
+     },
+     {
+      "id": "B",
+      "text": "Có thể có thành phần là cơ sở dữ liệu"
+     },
+     {
+      "id": "C",
+      "text": "Hỗ trợ hoạt động nghiệp vụ"
+     },
+     {
+      "id": "D",
+      "text": "Cả A, B, C đều đúng"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Cả A, B, C đều đúng**\n\n### Lời giải từng bước\nHệ thống thông tin là một tập hợp các thành phần có quan hệ với nhau (con người, phần mềm, dữ liệu, thiết bị phần cứng, quy trình) cùng thu thập, xử lý, lưu trữ và phân phối thông tin để hỗ trợ hoạt động nghiệp vụ và ra quyết định. Do đó hệ thống thông tin có thể bao gồm nhiều thành phần, có thể có thành phần là cơ sở dữ liệu, và mục đích cốt lõi là hỗ trợ hoạt động nghiệp vụ. Cả ba phát biểu A, B, C đều đúng nên lựa chọn bao quát nhất là D.\n\n### Phân tích từng lựa chọn\n- **A. Có thể bao gồm nhiều thành phần** — **Sai**: bản thân phát biểu đúng nhưng chỉ nêu một đặc điểm, chưa phải nhận xét đúng nhất/đầy đủ nhất.\n- **B. Có thể có thành phần là cơ sở dữ liệu** — **Sai**: bản thân phát biểu đúng nhưng chỉ nêu một khả năng riêng lẻ.\n- **C. Hỗ trợ hoạt động nghiệp vụ** — **Sai**: bản thân phát biểu đúng nhưng chỉ nêu một mặt mục đích.\n- **D. Cả A, B, C đều đúng** — **Đúng**: gộp đủ ba đặc điểm đúng về khái niệm hệ thống thông tin.\n\n### Điểm dễ nhầm\nVới câu hỏi \"đúng nhất\", các phát biểu A/B/C đều đúng nhưng không đầy đủ; lựa chọn \"Cả A, B, C đều đúng\" mới là đáp án bao quát cả ba.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.1:** Phần I, Câu 3 (mã ck20221-le-03), đề Lẻ: nhận xét đúng nhất về khái niệm Hệ thống thông tin.\n- **Wikipedia — Information system:** https://en.wikipedia.org/wiki/Information_system — hệ thống thông tin gồm nhiều thành phần (phần cứng, phần mềm, dữ liệu, con người, quy trình) nhằm thu thập, xử lý, lưu trữ và phân phối thông tin hỗ trợ nghiệp vụ.",
+     "images": [
+      {
+       "id": "ck20221-le-03-src",
+       "src": "images/pttkht/ck20221-le-03-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "general"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20221-le-04",
+    "type": "single_choice",
+    "question": {
+     "text": "Quan hệ nào không được sử dụng giữa các ca sử dụng trong biểu đồ ca sử dụng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Quan hệ bao gồm"
+     },
+     {
+      "id": "B",
+      "text": "Quan hệ tương tác"
+     },
+     {
+      "id": "C",
+      "text": "Quan hệ mở rộng"
+     },
+     {
+      "id": "D",
+      "text": "Quan hệ kế thừa"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Quan hệ tương tác**\n\n### Lời giải từng bước\nTrong biểu đồ ca sử dụng, giữa hai ca sử dụng có thể có quan hệ bao gồm (include), quan hệ mở rộng (extend) và quan hệ kế thừa/khái quát hóa (generalization). Quan hệ tương tác (association) là liên kết nối tác nhân với ca sử dụng mà tác nhân tham gia, không dùng để nối hai ca sử dụng với nhau. Vì vậy \"quan hệ tương tác\" là loại quan hệ không được sử dụng giữa các ca sử dụng trong biểu đồ ca sử dụng.\n\n### Phân tích từng lựa chọn\n- **A. Quan hệ bao gồm** — **Sai**: include được dùng giữa các ca sử dụng để tách phần hành vi dùng chung.\n- **B. Quan hệ tương tác** — **Đúng**: association gắn tác nhân với ca sử dụng, không phải quan hệ giữa hai ca sử dụng.\n- **C. Quan hệ mở rộng** — **Sai**: extend được dùng giữa các ca sử dụng cho hành vi tùy chọn.\n- **D. Quan hệ kế thừa** — **Sai**: generalization được dùng giữa các ca sử dụng (và giữa các tác nhân).\n\n### Điểm dễ nhầm\nPhân biệt quan hệ association giữa tác nhân–ca sử dụng với bộ ba include/extend/generalization giữa các ca sử dụng; \"tương tác\" là tên của quan hệ phân công tác nhân, không phải quan hệ use case–use case.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.1:** Phần I, Câu 5 (mã ck20221-le-04), đề Lẻ: quan hệ không dùng giữa các ca sử dụng.\n- **Wikipedia — Use case diagram:** https://en.wikipedia.org/wiki/Use_case_diagram — quan hệ giữa các ca sử dụng gồm include, extend, generalization; association nối actor với use case.\n- **Visual Paradigm — What is Use Case Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/ — mô tả include/extend/generalization và association.",
+     "images": [
+      {
+       "id": "ck20221-le-04-src",
+       "src": "images/pttkht/ck20221-le-04-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "uml-usecase"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20221-le-05",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại tác nhân nào trong các trường hợp được liệt kê có trọng số được đánh giá cao nhất?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Hệ thống ngoại với giao diện dựa trên API"
+     },
+     {
+      "id": "B",
+      "text": "Hệ quản trị CSDL"
+     },
+     {
+      "id": "C",
+      "text": "Hệ thống ngoại với giao diện dựa trên TCP/IP"
+     },
+     {
+      "id": "D",
+      "text": "Tác nhân là người"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Tác nhân là người**\n\n### Lời giải từng bước\nTheo phương pháp Use Case Points (UCP), trọng số tác nhân (Unadjusted Actor Weight - UAW) được gán theo độ phức tạp của giao diện tương tác: tác nhân đơn giản là hệ thống ngoài với giao diện API rõ ràng (trọng số 1); tác nhân trung bình là hệ thống ngoài giao tiếp qua giao thức chuẩn như TCP/IP, HTTP hoặc CSDL (trọng số 2); tác nhân phức tạp là người dùng tương tác qua giao diện đồ họa GUI (trọng số 3). Trong các lựa chọn, \"Tác nhân là người\" là loại phức tạp nhất nên có trọng số cao nhất.\n\n### Phân tích từng lựa chọn\n- **A. Hệ thống ngoại với giao diện dựa trên API** — **Sai**: tác nhân đơn giản, trọng số 1.\n- **B. Hệ quản trị CSDL** — **Sai**: hệ thống ngoài giao tiếp qua giao thức chuẩn/CSDL nên thuộc nhóm trung bình, trọng số 2.\n- **C. Hệ thống ngoại với giao diện dựa trên TCP/IP** — **Sai**: giao thức chuẩn TCP/IP thuộc nhóm trung bình, trọng số 2.\n- **D. Tác nhân là người** — **Đúng**: người dùng giao diện GUI là tác nhân phức tạp, trọng số 3 - cao nhất.\n\n### Điểm dễ nhầm\nThứ tự trọng số tác nhân theo UCP: API (1) < giao thức chuẩn/CSDL (2) < người dùng GUI (3); đừng nghĩ hệ quản trị CSDL phức tạp hơn con người.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.1:** Phần I, Câu 6 (mã ck20221-le-05), đề Lẻ: loại tác nhân có trọng số cao nhất.\n- **Wikipedia — Use case points:** https://en.wikipedia.org/wiki/Use_case_points — bảng Unadjusted Actor Weight: Simple (API) = 1, Average (TCP/IP, HTTP, database) = 2, Complex (human/GUI) = 3.",
+     "images": [
+      {
+       "id": "ck20221-le-05-src",
+       "src": "images/pttkht/ck20221-le-05-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "estimation"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20221-le-06",
+    "type": "single_choice",
+    "question": {
+     "text": "Kịch bản phổ biến của 1 ca sử dụng được tập trung mô tả ở mục nào trong đặc tả ca sử dụng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Mô tả ngắn gọn"
+     },
+     {
+      "id": "B",
+      "text": "Luồng sự kiện thông thường"
+     },
+     {
+      "id": "C",
+      "text": "Luồng sự kiện ngoại lệ"
+     },
+     {
+      "id": "D",
+      "text": "Tác nhân chính"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Luồng sự kiện thông thường**\n\n### Lời giải từng bước\nMột đặc tả ca sử dụng thường có các mục: tác nhân chính, mô tả ngắn gọn, tiền điều kiện/hậu điều kiện, luồng sự kiện thông thường (basic flow/main success scenario) và các luồng sự kiện ngoại lệ (alternative/exception flows). Kịch bản phổ biến (happy path) của ca sử dụng - chuỗi bước điển hình khi mọi việc diễn ra suôn sẻ - được tập trung mô tả chi tiết ở mục \"Luồng sự kiện thông thường\".\n\n### Phân tích từng lựa chọn\n- **A. Mô tả ngắn gọn** — **Sai**: chỉ tóm tắt mục đích ca sử dụng trong 1-2 câu, không mô tả kịch bản từng bước.\n- **B. Luồng sự kiện thông thường** — **Đúng**: là nơi mô tả kịch bản phổ biến/main success scenario của ca sử dụng.\n- **C. Luồng sự kiện ngoại lệ** — **Sai**: mô tả các tình huống bất thường/lỗi, không phải kịch bản phổ biến.\n- **D. Tác nhân chính** — **Sai**: chỉ xác định người/hệ thống khởi xướng ca sử dụng.\n\n### Điểm dễ nhầm\nĐừng nhầm \"mô tả ngắn gọn\" (tóm tắt mục đích) với \"luồng sự kiện thông thường\" (kịch bản phổ biến chi tiết từng bước).\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.1:** Phần I, Câu 7 (mã ck20221-le-06), đề Lẻ: kịch bản phổ biến được mô tả ở mục nào.\n- **Wikipedia — Use case:** https://en.wikipedia.org/wiki/Use_case — đặc tả ca sử dụng gồm basic flow/main success scenario và các luồng thay thế/ngoại lệ.\n- **Visual Paradigm — What is Use Case Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/ — cấu trúc đặc tả ca sử dụng (basic flow, alternative flow).",
+     "images": [
+      {
+       "id": "ck20221-le-06-src",
+       "src": "images/pttkht/ck20221-le-06-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "uml-usecase"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20221-le-07",
+    "type": "single_choice",
+    "question": {
+     "text": "Cho biết trường hợp ghép nối nào được đánh giá phức tạp nhất trong các trường hợp sau?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "1 đối tượng truy cập trực tiếp thuộc tính ẩn của 1 đối tượng thuộc 1 lớp khác"
+     },
+     {
+      "id": "B",
+      "text": "2 phương thức cùng sử dụng chung 1 đối tượng toàn cục"
+     },
+     {
+      "id": "C",
+      "text": "1 đối tượng gọi 1 phương thức công khai của 1 đối tượng khác"
+     },
+     {
+      "id": "D",
+      "text": "1 đối tượng thuộc lớp con gọi 1 phương thức được định nghĩa trong lớp cha"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. 1 đối tượng truy cập trực tiếp thuộc tính ẩn của 1 đối tượng thuộc 1 lớp khác**\n\n### Lời giải từng bước\nMức ghép nối (coupling) được xếp từ thấp/tốt đến cao/xấu: không ghép nối, dữ liệu, dấu ấn, điều khiển, toàn cục, nội dung. Truy cập trực tiếp vào thuộc tính ẩn (private) của lớp khác phá vỡ đóng gói thông tin và là dạng ghép nối nội dung (content coupling) - mức phức tạp nhất. Dùng chung một đối tượng toàn cục là ghép nối toàn cục (common coupling), còn gọi phương thức công khai hay gọi phương thức lớp cha là các dạng ghép nối thấp hơn nhiều.\n\n### Phân tích từng lựa chọn\n- **A. 1 đối tượng truy cập trực tiếp thuộc tính ẩn của 1 đối tượng thuộc 1 lớp khác** — **Đúng**: ghép nối nội dung (content coupling), phức tạp nhất vì vi phạm che giấu thông tin.\n- **B. 2 phương thức cùng sử dụng chung 1 đối tượng toàn cục** — **Sai**: ghép nối toàn cục (common coupling), phức tạp nhưng thấp hơn ghép nối nội dung.\n- **C. 1 đối tượng gọi 1 phương thức công khai của 1 đối tượng khác** — **Sai**: giao tiếp qua giao diện công khai là dạng ghép nối thấp, được khuyến khích.\n- **D. 1 đối tượng thuộc lớp con gọi 1 phương thức được định nghĩa trong lớp cha** — **Sai**: quan hệ kế thừa/kế thừa phương thức là ghép nối thấp.\n\n### Điểm dễ nhầm\nNhớ thứ tự \"nội dung > toàn cục > điều khiển > dấu ấn > dữ liệu\"; dấu hiệu của ghép nối nội dung là truy cập trực tiếp thuộc tính ẩn hoặc mã của module khác.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.3:** Phần I, Câu 19 (mã ck20221-le-07), đề Lẻ: trường hợp ghép nối phức tạp nhất.\n- **Wikipedia — Coupling (computer programming):** https://en.wikipedia.org/wiki/Coupling_(computer_programming) — content coupling (cao nhất) khi một module dùng mã/chi tiết nội bộ của module khác; common coupling là dùng chung dữ liệu toàn cục.\n- **GeeksforGeeks — Coupling and Cohesion:** https://www.geeksforgeeks.org/software-engineering-coupling-and-cohesion/ — thứ hạng các mức ghép nối từ thấp đến cao.",
+     "images": [
+      {
+       "id": "ck20221-le-07-src",
+       "src": "images/pttkht/ck20221-le-07-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "design-principles"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20221-le-08",
+    "type": "single_choice",
+    "question": {
+     "text": "Xét 1 phương thức tìm kiếm (TimKiem) của 1 lớp được thiết kế để lưu 1 danh sách người\ndùng. Giả sử TimKiem nhận 3 tham số đầu vào là tên, email, và số điện thoại, và trả về 1 danh sách\nđối tượng người dùng có tên hoặc email hoặc số điện thoại khớp với các tham số đầu vào. Như vậy\ntính thống nhất của phương thức TimKiem có khả năng cao nhất được đánh giá ở mức nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Chức năng"
+     },
+     {
+      "id": "B",
+      "text": "Tuần tự"
+     },
+     {
+      "id": "C",
+      "text": "Lô-gic"
+     },
+     {
+      "id": "D",
+      "text": "Ngẫu nhiên"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Lô-gic**\n\n### Lời giải từng bước\nTính thống nhất (cohesion) xếp từ thấp đến cao: ngẫu nhiên, lô-gic, thời gian, tuần tự, truyền thông, chức năng. Phương thức TimKiem gộp ba kiểu tìm kiếm cùng loại (theo tên, theo email, theo số điện thoại) trong một phương thức, lựa chọn/kết hợp theo các tham số đầu vào (tên hoặc email hoặc số điện thoại). Các phần của phương thức được nhóm theo cùng một loại công việc nhưng khác nhau về bản chất dữ liệu, nên mức thống nhất phù hợp nhất là lô-gic. Phương thức không đạt mức chức năng vì không chỉ phục vụ một nhiệm vụ đơn nhất mà chứa nhiều biến thể tìm kiếm; cũng không phải tuần tự vì các tiêu chí là lựa chọn \"hoặc\", không có dữ liệu ra của bước này làm đầu vào cho bước kia.\n\n### Phân tích từng lựa chọn\n- **A. Chức năng** — **Sai**: thống nhất chức năng đòi hỏi mọi phần của phương thức cùng phục vụ một nhiệm vụ đơn, xác định; ở đây có ba biến thể tìm kiếm theo tên/email/số điện thoại.\n- **B. Tuần tự** — **Sai**: không có chuỗi bước mà đầu ra bước trước là đầu vào bước sau; các tiêu chí là \"hoặc\".\n- **C. Lô-gic** — **Đúng**: phương thức thực hiện nhóm thao tác tìm kiếm tương tự nhau (tên, email, số điện thoại) được phân biệt/xử lý theo tham số.\n- **D. Ngẫu nhiên** — **Sai**: các thao tác tìm kiếm không rời rạc vô nghĩa mà cùng thuộc nhóm tìm kiếm người dùng.\n\n### Điểm dễ nhầm\nTên \"TimKiem\" nghe như một chức năng duy nhất, nhưng việc gộp tìm theo tên HOẶC email HOẶC số điện thoại là nhiều thao tác cùng loại trong một phương thức → mức lô-gic, không phải mức chức năng.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.3:** Phần I, Câu 20 (mã ck20221-le-08), đề Lẻ: mức thống nhất của phương thức TimKiem.\n- **Wikipedia — Cohesion (computer science):** https://en.wikipedia.org/wiki/Cohesion_(computer_science) — logical cohesion: các phần được nhóm vì cùng loại công việc dù khác bản chất; functional cohesion: cùng phục vụ một nhiệm vụ đơn xác định.\n- **GeeksforGeeks — Coupling and Cohesion:** https://www.geeksforgeeks.org/software-engineering-coupling-and-cohesion/ — phân loại các mức cohesion.",
+     "images": [
+      {
+       "id": "ck20221-le-08-src",
+       "src": "images/pttkht/ck20221-le-08-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "design-principles"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "ck20221-le-09",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong số các phương pháp phát triển hệ thống được liệt kê phương pháp nào được cho là\nlựa chọn tốt nhất trong điều kiện Yêu cầu không chắc chắn?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Thác nước"
+     },
+     {
+      "id": "B",
+      "text": "Song song"
+     },
+     {
+      "id": "C",
+      "text": "Chia pha"
+     },
+     {
+      "id": "D",
+      "text": "Nguyên mẫu thiết kế"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Nguyên mẫu thiết kế**\n\n### Lời giải từng bước\nKhi yêu cầu không chắc chắn/chưa được hiểu rõ, phương pháp nguyên mẫu (prototyping) cho phép nhóm phát triển xây dựng nhanh một bản mẫu để người dùng trải nghiệm và phản hồi, từ đó làm rõ và tinh chỉnh yêu cầu trước khi phát triển chính thức. Mô hình thác nước đòi hỏi yêu cầu rõ ràng, ổn định ngay từ đầu; mô hình song song và chia pha giả định đã biết yêu cầu và chủ yếu giải quyết bài toán tiến độ/phân phối hệ thống. Vì vậy trong điều kiện \"Yêu cầu không chắc chắn\", Nguyên mẫu thiết kế là lựa chọn tốt nhất.\n\n### Phân tích từng lựa chọn\n- **A. Thác nước** — **Sai**: yêu cầu phải rõ ràng, ổn định và được chốt trước khi thiết kế; không phù hợp khi yêu cầu chưa chắc chắn.\n- **B. Song song** — **Sai**: chia hệ thống thành các phân hệ phát triển đồng thời; vẫn giả định yêu cầu đã được xác định.\n- **C. Chia pha** — **Sai**: chia hệ thống thành các pha/phiên bản để giao dần; không phải công cụ chính để làm rõ yêu cầu mơ hồ.\n- **D. Nguyên mẫu thiết kế** — **Đúng**: bản mẫu giúp người dùng phản hồi và làm rõ yêu cầu khi yêu cầu chưa chắc chắn.\n\n### Điểm dễ nhầm\n\"Yêu cầu không chắc chắn\" là dấu hiệu kinh điển để chọn nguyên mẫu; đừng nhầm với điều kiện \"đảm bảo đúng thời hạn\" (trong đề Chẵn) vốn ưu tiên phương pháp nén tiến độ.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.3:** Phần I, Câu 24 (mã ck20221-le-09), đề Lẻ: phương pháp tốt nhất khi yêu cầu không chắc chắn.\n- **Wikipedia — Software prototyping:** https://en.wikipedia.org/wiki/Software_prototyping — nguyên mẫu dùng để làm rõ yêu cầu khi người dùng chưa xác định được yêu cầu.\n- **Wikipedia — Waterfall model:** https://en.wikipedia.org/wiki/Waterfall_model — mô hình thác nước đòi hỏi yêu cầu được xác định rõ từ sớm.",
+     "images": [
+      {
+       "id": "ck20221-le-09-src1",
+       "src": "images/pttkht/ck20221-le-09-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20221-le-09-src2",
+       "src": "images/pttkht/ck20221-le-09-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "sdlc-models"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20221-chan-01",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại biểu đồ nào không thuộc nhóm mô hình cấu trúc?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Biểu đồ đối tượng"
+     },
+     {
+      "id": "B",
+      "text": "Biểu đồ gói"
+     },
+     {
+      "id": "C",
+      "text": "Biểu đồ lớp"
+     },
+     {
+      "id": "D",
+      "text": "Biểu đồ ca sử dụng"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Biểu đồ ca sử dụng**\n\n### Lời giải từng bước\nNhóm mô hình cấu trúc mô tả các phần tĩnh của hệ thống: biểu đồ lớp, biểu đồ đối tượng, biểu đồ gói, biểu đồ thành phần, biểu đồ triển khai... Biểu đồ đối tượng, biểu đồ gói và biểu đồ lớp đều thuộc nhóm này. Biểu đồ ca sử dụng mô tả chức năng hệ thống và tương tác giữa tác nhân với hệ thống nên thuộc nhóm mô hình hành vi, không thuộc nhóm mô hình cấu trúc.\n\n### Phân tích từng lựa chọn\n- **A. Biểu đồ đối tượng** — **Sai**: biểu đồ cấu trúc thể hiện các đối tượng và quan hệ của chúng tại một thời điểm.\n- **B. Biểu đồ gói** — **Sai**: biểu đồ cấu trúc dùng để nhóm các phần tử mô hình thành gói.\n- **C. Biểu đồ lớp** — **Sai**: biểu đồ cấu trúc điển hình mô tả lớp, thuộc tính, phương thức và quan hệ.\n- **D. Biểu đồ ca sử dụng** — **Đúng**: biểu đồ hành vi mô tả chức năng và tương tác tác nhân–hệ thống.\n\n### Điểm dễ nhầm\nBiểu đồ gói hay bị nhầm là biểu đồ \"tổ chức/hành vi\", nhưng package diagram vẫn là biểu đồ cấu trúc; biểu đồ ca sử dụng mới thuộc nhóm hành vi.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.5:** Phần I, Câu 1 (mã ck20221-chan-01), đề Chẵn: loại biểu đồ không thuộc nhóm mô hình cấu trúc.\n- **Wikipedia — Package diagram:** https://en.wikipedia.org/wiki/Package_diagram — biểu đồ gói mô tả nhóm các phần tử mô hình (cấu trúc).\n- **Wikipedia — Use case diagram:** https://en.wikipedia.org/wiki/Use_case_diagram — biểu đồ ca sử dụng thuộc mô hình hành vi.",
+     "images": [
+      {
+       "id": "ck20221-chan-01-src",
+       "src": "images/pttkht/ck20221-chan-01-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 5 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "general"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20221-chan-02",
+    "type": "single_choice",
+    "question": {
+     "text": "Tạo nguyên mẫu giao diện là hoạt động trong pha nào trong SDLC?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Lập kế hoạch"
+     },
+     {
+      "id": "B",
+      "text": "Phân tích"
+     },
+     {
+      "id": "C",
+      "text": "Thiết kế"
+     },
+     {
+      "id": "D",
+      "text": "Thực thi"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Thiết kế**\n\n### Lời giải từng bước\nTạo nguyên mẫu giao diện là hoạt động thiết kế giao diện người dùng: chuyển các yêu cầu đã phân tích thành bố cục màn hình, thành phần giao diện và luồng điều hướng để người dùng hình dung và góp ý. Hoạt động này thuộc pha Thiết kế (design) của SDLC, cùng nhóm với vẽ nguyên mẫu giao diện, thiết kế sơ đồ điều hướng cửa sổ, biên soạn quy chuẩn giao diện. Pha thực thi mới là nơi lập trình giao diện và pha phân tích tập trung vào yêu cầu chức năng.\n\n### Phân tích từng lựa chọn\n- **A. Lập kế hoạch** — **Sai**: pha này xác định phạm vi, lịch trình, nguồn lực, không thiết kế giao diện.\n- **B. Phân tích** — **Sai**: pha này thu thập/mô hình hóa yêu cầu; chưa tạo nguyên mẫu giao diện chi tiết.\n- **C. Thiết kế** — **Đúng**: tạo nguyên mẫu giao diện là hoạt động thiết kế giao diện trong pha Thiết kế.\n- **D. Thực thi** — **Sai**: pha này lập trình, kiểm thử và triển khai hệ thống.\n\n### Điểm dễ nhầm\nNguyên mẫu cũng có thể được dùng trong phân tích để làm rõ yêu cầu, nhưng theo học phần hoạt động \"tạo nguyên mẫu giao diện\" được xếp vào pha Thiết kế.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.5:** Phần I, Câu 2 (mã ck20221-chan-02), đề Chẵn: tạo nguyên mẫu giao diện thuộc pha nào trong SDLC.\n- **Wikipedia — Systems development life cycle:** https://en.wikipedia.org/wiki/Systems_development_life_cycle — các pha SDLC gồm planning, analysis, design, implementation.\n- **Phân tích thiết kế hệ thống - tổng ôn 1.pdf tr.17:** Question 20 cho thấy \"Làm nguyên mẫu giao diện\" không thuộc thiết kế lưu trữ cố định mà thuộc nhóm hoạt động thiết kế giao diện.",
+     "images": [
+      {
+       "id": "ck20221-chan-02-src",
+       "src": "images/pttkht/ck20221-chan-02-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 5 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "sdlc-models"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "ck20221-chan-09",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong số các phương pháp phát triển hệ thống được liệt kê phương pháp nào được cho là\nlựa chọn tốt nhất trong điều kiện Đảm bảo đúng thời hạn có vai trò rất quan trọng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Thác nước"
+     },
+     {
+      "id": "B",
+      "text": "Song song"
+     },
+     {
+      "id": "C",
+      "text": "Chia pha"
+     },
+     {
+      "id": "D",
+      "text": "Nguyên mẫu thiết kế"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Song song**\n\n### Lời giải từng bước\nTrong bốn phương pháp phát triển hệ thống: Thác nước thực hiện tuần tự các pha, phù hợp khi yêu cầu đã rõ và ổn định; Song song chia hệ thống thành các phân hệ được thiết kế và phát triển đồng thời rồi tích hợp, nhờ đó rút ngắn thời gian phát triển và phù hợp khi việc đảm bảo đúng thời hạn là rất quan trọng; Chia pha giao hệ thống theo từng phiên bản/pha để người dùng sớm có một phần chức năng; Nguyên mẫu dùng khi yêu cầu chưa chắc chắn. Vì vậy với điều kiện \"Đảm bảo đúng thời hạn có vai trò rất quan trọng\", phương pháp Song song là lựa chọn tốt nhất.\n\n### Phân tích từng lựa chọn\n- **A. Thác nước** — **Sai**: các pha nối tiếp tuần tự, thời gian phát triển dài, khó co giãn khi thời hạn gấp.\n- **B. Song song** — **Đúng**: phát triển đồng thời các phân hệ giúp nén tiến độ, đáp ứng thời hạn.\n- **C. Chia pha** — **Sai**: chia phiên bản để đưa một phần chức năng vào sử dụng sớm; không phải lựa chọn tối ưu để đảm bảo thời hạn của toàn dự án.\n- **D. Nguyên mẫu thiết kế** — **Sai**: dùng để làm rõ yêu cầu chưa chắc chắn, không đảm bảo tiến độ.\n\n### Điểm dễ nhầm\nPhân biệt \"Song song\" (nén thời gian nhờ làm nhiều phân hệ đồng thời) với \"Chia pha\" (giao dần từng phần theo phiên bản) và \"Nguyên mẫu\" (làm rõ yêu cầu); điều kiện \"đúng thời hạn\" thuộc về Song song.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - cuối kì 20221.pdf tr.7:** Phần I, Câu 24 (mã ck20221-chan-09), đề Chẵn: phương pháp tốt nhất khi đảm bảo đúng thời hạn rất quan trọng.\n- **Wikipedia — Concurrent engineering:** https://en.wikipedia.org/wiki/Concurrent_engineering — song song hóa các công việc để rút ngắn thời gian đưa sản phẩm ra thị trường.\n- **Wikipedia — Incremental build model:** https://en.wikipedia.org/wiki/Incremental_build_model — mô hình chia pha/giao từng phần, phân biệt với phát triển song song.\n- **Wikipedia — Software prototyping:** https://en.wikipedia.org/wiki/Software_prototyping — nguyên mẫu dùng khi yêu cầu chưa rõ ràng.",
+     "images": [
+      {
+       "id": "ck20221-chan-09-src1",
+       "src": "images/pttkht/ck20221-chan-09-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 7 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "ck20221-chan-09-src2",
+       "src": "images/pttkht/ck20221-chan-09-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - cuối kì 20221.pdf, trang 7 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-ck20221",
+     "sdlc-models"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "tt20241-001",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại sơ đồ nào thuộc nhóm hành vi?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Sơ đồ triển khai"
+     },
+     {
+      "id": "B",
+      "text": "Sơ đồ lớp"
+     },
+     {
+      "id": "C",
+      "text": "Sơ đồ đối tượng"
+     },
+     {
+      "id": "D",
+      "text": "Sơ đồ tuần tự"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Sơ đồ tuần tự**\n\n### Lời giải từng bước\nTrong UML, các sơ đồ được chia thành hai nhóm lớn: sơ đồ cấu trúc (lớp, đối tượng, thành phần, triển khai...) mô tả phần tĩnh của hệ thống, và sơ đồ hành vi (ca sử dụng, tuần tự, cộng tác/giao tiếp, máy trạng thái, hoạt động...) mô tả cách hệ thống hành xử và biến đổi theo thời gian. Sơ đồ tuần tự (sequence diagram) là sơ đồ tương tác thuộc nhóm hành vi: nó biểu diễn thứ tự trao đổi thông điệp giữa các đối tượng dọc theo trục thời gian. Ba phương án còn lại là sơ đồ triển khai, sơ đồ lớp và sơ đồ đối tượng đều thuộc nhóm cấu trúc. Vì vậy đáp án là D.\n\n### Phân tích từng lựa chọn\n- **A.** Sơ đồ triển khai — **Sai**: deployment diagram thuộc nhóm cấu trúc, mô tả node phần cứng và artifact phần mềm được triển khai.\n- **B.** Sơ đồ lớp — **Sai**: class diagram thuộc nhóm cấu trúc, mô tả lớp, thuộc tính, phương thức và quan hệ giữa các lớp.\n- **C.** Sơ đồ đối tượng — **Sai**: object diagram là biến thể của sơ đồ lớp, thuộc nhóm cấu trúc, chụp các thể hiện tại một thời điểm.\n- **D.** Sơ đồ tuần tự — **Đúng**: sequence diagram là sơ đồ tương tác thuộc nhóm hành vi, biểu diễn thứ tự thông điệp theo thời gian.\n\n### Điểm dễ nhầm\nDễ xếp sơ đồ đối tượng vào nhóm hành vi vì nó gắn với các đối tượng cụ thể, nhưng theo UML nó vẫn là sơ đồ cấu trúc; nhóm hành vi gồm ca sử dụng, tuần tự, cộng tác/giao tiếp, trạng thái và hoạt động.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20241.pdf tr.1:** Câu 1 (tt20241-001) hỏi loại sơ đồ nào thuộc nhóm hành vi.\n- **Visual Paradigm — UML Diagram Types:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-diagram-types/ — phân loại sơ đồ cấu trúc và sơ đồ hành vi.\n- **Wikipedia — Unified Modeling Language:** https://en.wikipedia.org/wiki/Unified_Modeling_Language — các sơ đồ hành vi trong UML gồm use case, sequence, activity, state machine.",
+     "images": [
+      {
+       "id": "tt20241-001-src",
+       "src": "images/pttkht/tt20241-001-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20241.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20241",
+     "general"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20241-002",
+    "type": "single_choice",
+    "question": {
+     "text": "Mô hình hóa chức năng là hoạt động tiêu biểu trong pha nào trong SDLC?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Lập kế hoạch"
+     },
+     {
+      "id": "B",
+      "text": "Phân tích"
+     },
+     {
+      "id": "C",
+      "text": "Thiết kế"
+     },
+     {
+      "id": "D",
+      "text": "Thực thi"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Phân tích**\n\n### Lời giải từng bước\nMô hình hóa chức năng (functional modeling) tập trung trả lời câu hỏi hệ thống phải làm gì từ góc nhìn người dùng: xác định các chức năng, ca sử dụng và sự kiện kích hoạt chúng. Trong SDLC, các chức năng hệ thống phải cung cấp được xác định trong pha Phân tích (analysis), trước khi chuyển sang pha Thiết kế (design) và Thực thi (implementation). Pha Lập kế hoạch chỉ xác định phạm vi, mục tiêu, nguồn lực và lịch trình. Vì vậy mô hình hóa chức năng là hoạt động tiêu biểu của pha Phân tích, đáp án B.\n\n### Phân tích từng lựa chọn\n- **A.** Lập kế hoạch — **Sai**: pha lập kế hoạch xác định mục tiêu, phạm vi và kế hoạch dự án, chưa mô hình hóa chức năng chi tiết.\n- **B.** Phân tích — **Đúng**: pha phân tích xác định yêu cầu chức năng/chức năng hệ thống phải cung cấp thông qua mô hình hóa chức năng.\n- **C.** Thiết kế — **Sai**: pha thiết kế biến yêu cầu đã phân tích thành cấu trúc/kiến trúc và chi tiết kỹ thuật, không phải nơi chủ yếu xác định chức năng.\n- **D.** Thực thi — **Sai**: pha thực thi là lập trình, kiểm thử và triển khai dựa trên thiết kế đã có.\n\n### Điểm dễ nhầm\nDễ nhầm pha Phân tích với pha Thiết kế; mẹo nhớ: mô hình hóa chức năng chỉ nói hệ thống \"làm gì\" (phân tích), còn thiết kế nói hệ thống \"làm như thế nào\".\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20241.pdf tr.1:** Câu 2 (tt20241-002) hỏi mô hình hóa chức năng là hoạt động tiêu biểu trong pha nào của SDLC.\n- **Phân tích thiết kế hệ thống - tổng ôn 1.pdf tr.3:** câu hỏi tương đương \"Các chức năng hệ thống phải cung cấp được xác định trong giai đoạn nào trong SDLC?\" có đáp án là Phân tích.\n- **Wikipedia — Systems development life cycle:** https://en.wikipedia.org/wiki/Systems_development_life_cycle — các pha planning, analysis, design, implementation trong SDLC.\n- **Wikipedia — Requirements analysis:** https://en.wikipedia.org/wiki/Requirements_analysis — pha phân tích xác định các chức năng/yêu cầu của hệ thống.",
+     "images": [
+      {
+       "id": "tt20241-002-src",
+       "src": "images/pttkht/tt20241-002-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20241.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20241",
+     "software-process"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20241-003",
+    "type": "multiple_choice",
+    "question": {
+     "text": "Các thành phần nào được tập trung làm rõ trong mô hình hóa chức năng? (chọn tất cả)",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Các bên liên quan và mối quan tâm"
+     },
+     {
+      "id": "B",
+      "text": "Sự kiện kích hoạt ca sử dụng"
+     },
+     {
+      "id": "C",
+      "text": "Công nghệ lưu trữ dữ liệu"
+     },
+     {
+      "id": "D",
+      "text": "Công nghệ tương tác người-máy"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A",
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Các bên liên quan và mối quan tâm**\n**B. Sự kiện kích hoạt ca sử dụng**\n\n### Lời giải từng bước\nMô hình hóa chức năng nhìn hệ thống như một hộp đen và tập trung làm rõ các bên liên quan (stakeholders) cùng mối quan tâm của họ, đồng thời xác định các sự kiện kích hoạt ca sử dụng để biết hệ thống phải cung cấp chức năng gì. Công nghệ lưu trữ dữ liệu và công nghệ tương tác người-máy là các quyết định kỹ thuật thuộc pha thiết kế/cài đặt, không thuộc mô hình chức năng. Vì vậy chỉ có A và B đúng.\n\n### Phân tích từng lựa chọn\n- **A.** Các bên liên quan và mối quan tâm — **Đúng**: mô hình hóa chức năng xác định các bên liên quan và mối quan tâm của họ đối với hệ thống.\n- **B.** Sự kiện kích hoạt ca sử dụng — **Đúng**: các sự kiện nghiệp vụ kích hoạt ca sử dụng là đầu vào để xác định chức năng hệ thống.\n- **C.** Công nghệ lưu trữ dữ liệu — **Sai**: đây là quyết định về công nghệ/kiến trúc dữ liệu ở pha thiết kế, không phải nội dung mô hình hóa chức năng.\n- **D.** Công nghệ tương tác người-máy — **Sai**: công nghệ giao diện/HCI thuộc thiết kế giao diện và cài đặt, ngoài phạm vi mô hình hóa chức năng.\n\n### Điểm dễ nhầm\nMô hình hóa chức năng chỉ trả lời \"hệ thống làm gì cho ai\", không trả lời \"làm bằng công nghệ gì\"; mọi phương án nêu công nghệ lưu trữ hay tương tác đều bị loại.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20241.pdf tr.1:** Câu 3 (tt20241-003) hỏi các thành phần được tập trung làm rõ trong mô hình hóa chức năng (chọn tất cả).\n- **Wikipedia — Use case diagram:** https://en.wikipedia.org/wiki/Use_case_diagram — ca sử dụng mô tả chức năng hệ thống qua tương tác với tác nhân.\n- **Visual Paradigm — What is Use Case Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/ — sơ đồ ca sử dụng thể hiện tác nhân, ca sử dụng và quan hệ giữa chúng.",
+     "images": [
+      {
+       "id": "tt20241-003-src",
+       "src": "images/pttkht/tt20241-003-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20241.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20241",
+     "requirements"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "tt20241-004",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong sơ đồ ca sử dụng quan hệ nào có nghĩa khi kết nối tác nhân và CSD?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Tương tác"
+     },
+     {
+      "id": "B",
+      "text": "Bao gồm"
+     },
+     {
+      "id": "C",
+      "text": "Triển khai"
+     },
+     {
+      "id": "D",
+      "text": "Kế thừa"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Tương tác**\n\n### Lời giải từng bước\nTrong sơ đồ ca sử dụng, tác nhân và ca sử dụng (CSD) được nối với nhau bằng quan hệ tương tác — đường liên kết nét liền (association) thể hiện tác nhân tham gia vào ca sử dụng đó. Quan hệ Bao gồm (include) chỉ dùng giữa hai ca sử dụng, còn quan hệ Kế thừa (generalization) dùng giữa các tác nhân với nhau hoặc giữa các ca sử dụng với nhau. Triển khai (realization) không phải quan hệ của sơ đồ ca sử dụng. Vì vậy khi kết nối tác nhân và CSD, quan hệ có nghĩa là Tương tác.\n\n### Phân tích từng lựa chọn\n- **A.** Tương tác — **Đúng**: quan hệ liên kết/tương tác nối tác nhân với ca sử dụng mà tác nhân tham gia.\n- **B.** Bao gồm — **Sai**: quan hệ include nối ca sử dụng cơ sở với ca sử dụng được bao gồm, không nối tác nhân với CSD.\n- **C.** Triển khai — **Sai**: realization dùng trong sơ đồ lớp/thành phần (lớp thực hiện giao diện), không có trong sơ đồ ca sử dụng.\n- **D.** Kế thừa — **Sai**: generalization dùng giữa các tác nhân hoặc giữa các ca sử dụng, không nối tác nhân với CSD.\n\n### Điểm dễ nhầm\nChỉ có đường liên kết (tương tác) mới nối tác nhân với ca sử dụng; include/extend thuộc quan hệ giữa các ca sử dụng, còn kế thừa thuộc cùng loại phần tử (tác nhân–tác nhân hoặc CSD–CSD).\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20241.pdf tr.1:** Câu 5 (tt20241-004) hỏi quan hệ có nghĩa khi kết nối tác nhân và CSD trong sơ đồ ca sử dụng.\n- **Wikipedia — Use case diagram:** https://en.wikipedia.org/wiki/Use_case_diagram — association thể hiện tác nhân tham gia ca sử dụng; include/extend giữa các ca sử dụng.\n- **Visual Paradigm — What is Use Case Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/ — đường liên kết giữa actor và use case.",
+     "images": [
+      {
+       "id": "tt20241-004-src",
+       "src": "images/pttkht/tt20241-004-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20241.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20241",
+     "uml-usecase"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20241-005",
+    "type": "multiple_choice",
+    "question": {
+     "text": "Những thành phần nào có trong SSD? (chọn tất cả)",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Hệ thống"
+     },
+     {
+      "id": "B",
+      "text": "CSDL"
+     },
+     {
+      "id": "C",
+      "text": "Tác Nhân"
+     },
+     {
+      "id": "D",
+      "text": "Giao diện"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A",
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Hệ thống**\n**C. Tác Nhân**\n\n### Lời giải từng bước\nSSD (System Sequence Diagram — sơ đồ tuần tự mức hệ thống) coi hệ thống đang phát triển là một hộp đen duy nhất. Vì vậy SSD chỉ có hai loại thành phần tương tác: các tác nhân bên ngoài (Tác Nhân) và bản thân hệ thống (Hệ thống), trao đổi với nhau qua các thông điệp. CSDL và giao diện là các thành phần nội bộ chỉ xuất hiện ở mức thiết kế chi tiết, không có trong SSD. Do đó chọn A và C.\n\n### Phân tích từng lựa chọn\n- **A.** Hệ thống — **Đúng**: hệ thống được biểu diễn như một lifeline hộp đen trong SSD.\n- **B.** CSDL — **Sai**: cơ sở dữ liệu là thành phần lưu trữ nội bộ, không xuất hiện trên SSD mức hệ thống.\n- **C.** Tác Nhân — **Đúng**: tác nhân bên ngoài tương tác với hệ thống và có mặt trên SSD.\n- **D.** Giao diện — **Sai**: giao diện người dùng là lớp nội bộ thuộc thiết kế, không thuộc SSD.\n\n### Điểm dễ nhầm\nSSD không phải sơ đồ tuần tự thiết kế chi tiết; không thêm lớp giao diện, CSDL hay lớp điều khiển vào SSD — chỉ có tác nhân và một hệ thống hộp đen.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20241.pdf tr.1:** Câu 6 (tt20241-005) hỏi những thành phần nào có trong SSD (chọn tất cả).\n- **Wikipedia — System sequence diagram:** https://en.wikipedia.org/wiki/System_sequence_diagram — SSD gồm tác nhân và một lifeline hệ thống, coi hệ thống là hộp đen.\n- **Visual Paradigm — What is System Sequence Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-system-sequence-diagram/ — mô tả thành phần của SSD.",
+     "images": [
+      {
+       "id": "tt20241-005-src",
+       "src": "images/pttkht/tt20241-005-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20241.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20241",
+     "uml-sequence"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20241-006",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong sơ đồ tuần tự đường kẻ đứt nét thẳng đứng gắn với đối tượng biểu diễn thông\ntin gì?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Trục thời gian, thời gian sống"
+     },
+     {
+      "id": "B",
+      "text": "Trang trí cho đẹp, không có chức năng gì"
+     },
+     {
+      "id": "C",
+      "text": "Liên kết với hệ thống"
+     },
+     {
+      "id": "D",
+      "text": "Liên kết với các đối tượng khác"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Trục thời gian, thời gian sống**\n\n### Lời giải từng bước\nTrong sơ đồ tuần tự, mỗi đối tượng được gắn với một đường thẳng đứng nét đứt gọi là lifeline (đường sống). Đường này biểu diễn trục thời gian chạy từ trên xuống và khoảng thời gian đối tượng tồn tại trong tương tác; các thông điệp được vẽ lần lượt theo thời gian dọc theo đường sống. Hình chữ nhật mỏng phủ trên đường sống là activation/execution specification, còn đường sống không dùng để trang trí hay biểu diễn liên kết với hệ thống/đối tượng khác. Vì vậy đáp án là A.\n\n### Phân tích từng lựa chọn\n- **A.** Trục thời gian, thời gian sống — **Đúng**: lifeline nét đứt dọc biểu diễn thời gian sống của đối tượng, thời gian đi từ trên xuống.\n- **B.** Trang trí cho đẹp, không có chức năng gì — **Sai**: đường sống mang ý nghĩa ngữ nghĩa (thời gian tồn tại của đối tượng), không phải trang trí.\n- **C.** Liên kết với hệ thống — **Sai**: đường sống không biểu diễn liên kết của đối tượng với hệ thống.\n- **D.** Liên kết với các đối tượng khác — **Sai**: tương tác giữa các đối tượng được biểu diễn bằng các mũi tên thông điệp, không phải bằng đường sống.\n\n### Điểm dễ nhầm\nPhân biệt lifeline (đường nét đứt dọc — trục thời gian/thời gian sống) với activation bar (hình chữ nhật mỏng — thời gian phương thức đang thực thi) và với mũi tên thông điệp.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20241.pdf tr.1:** Câu 7 (tt20241-006) hỏi đường kẻ đứt nét thẳng đứng gắn với đối tượng biểu diễn thông tin gì.\n- **Wikipedia — Sequence diagram:** https://en.wikipedia.org/wiki/Sequence_diagram — lifeline là đường nét đứt thẳng đứng, thời gian chạy từ trên xuống.\n- **Visual Paradigm — What is Sequence Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/ — lifeline và thông điệp trong sơ đồ tuần tự.",
+     "images": [
+      {
+       "id": "tt20241-006-src",
+       "src": "images/pttkht/tt20241-006-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20241.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20241",
+     "uml-sequence"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20241-007",
+    "type": "single_choice",
+    "question": {
+     "text": "Khi giản lược biểu diễn lớp thành phần nào không thể lược bỏ?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Thuộc tính"
+     },
+     {
+      "id": "B",
+      "text": "Phương Thức"
+     },
+     {
+      "id": "C",
+      "text": "A và B"
+     },
+     {
+      "id": "D",
+      "text": "Tên lớp"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Tên lớp**\n\n### Lời giải từng bước\nTrong ký hiệu lớp UML, khung lớp gồm tối đa ba ngăn: ngăn tên lớp, ngăn thuộc tính và ngăn phương thức. Khi giản lược biểu diễn lớp, người ta có thể ẩn hoặc bỏ ngăn thuộc tính và ngăn phương thức, nhưng tên lớp là thành phần định danh bắt buộc phải có để nhận diện lớp. Vì vậy không thể lược bỏ tên lớp; phương án \"A và B\" sai vì cả thuộc tính lẫn phương thức đều có thể lược bỏ. Đáp án là D.\n\n### Phân tích từng lựa chọn\n- **A.** Thuộc tính — **Sai**: ngăn thuộc tính có thể được ẩn/bỏ khi giản lược biểu diễn lớp.\n- **B.** Phương Thức — **Sai**: ngăn phương thức cũng có thể được ẩn/bỏ khi giản lược.\n- **C.** A và B — **Sai**: cả thuộc tính và phương thức đều không bắt buộc, nên đây không phải thành phần không thể lược bỏ.\n- **D.** Tên lớp — **Đúng**: tên lớp là bắt buộc trong mọi biểu diễn lớp, không thể lược bỏ.\n\n### Điểm dễ nhầm\nNhiều bạn nhầm rằng lớp phải có thuộc tính hoặc phương thức; thực tế UML cho phép bỏ cả hai ngăn, chỉ tên lớp là bắt buộc.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20241.pdf tr.1:** Câu 9 (tt20241-007) hỏi khi giản lược biểu diễn lớp, thành phần nào không thể lược bỏ.\n- **Wikipedia — Class diagram:** https://en.wikipedia.org/wiki/Class_diagram — khung lớp gồm tên lớp, thuộc tính và phương thức; tên lớp là thành phần chính.\n- **StarUML Documentation — Class Diagram:** https://docs.staruml.io/working-with-uml-diagrams/class-diagram — ký hiệu lớp và các ngăn của lớp trong UML.",
+     "images": [
+      {
+       "id": "tt20241-007-src",
+       "src": "images/pttkht/tt20241-007-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20241.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20241",
+     "uml-class"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20241-008",
+    "type": "single_choice",
+    "question": {
+     "text": "Khi giản lược sơ đồ lớp trong mô hình hóa lĩnh vực thành phần nào trong các thành phần\nđược liệt kê được ưu tiên giữ lại cuối cùng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Kiểu dữ liệu thuộc tính"
+     },
+     {
+      "id": "B",
+      "text": "Mã định danh đối tượng"
+     },
+     {
+      "id": "C",
+      "text": "Tên thuộc tính có giá trị nghiệp vụ"
+     },
+     {
+      "id": "D",
+      "text": "Phương thức tạo và hủy đối tượng"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Tên thuộc tính có giá trị nghiệp vụ**\n\n### Lời giải từng bước\nKhi giản lược sơ đồ lớp trong mô hình hóa lĩnh vực, người phân tích loại bỏ dần các chi tiết không mang giá trị nghiệp vụ ở giai đoạn phân tích như kiểu dữ liệu thuộc tính, mã định danh đối tượng (id) hay phương thức tạo và hủy đối tượng. Thành phần được ưu tiên giữ lại đến cuối cùng — tức quan trọng nhất — là tên thuộc tính có giá trị nghiệp vụ, vì chính những thuộc tính này thể hiện thông tin mà hệ thống cần quản lý. Vì vậy đáp án là C.\n\n### Phân tích từng lựa chọn\n- **A.** Kiểu dữ liệu thuộc tính — **Sai**: kiểu dữ liệu (String, int...) là chi tiết kỹ thuật, có thể bỏ khi giản lược ở giai đoạn phân tích lĩnh vực.\n- **B.** Mã định danh đối tượng — **Sai**: mã định danh (id) là chi tiết cài đặt, thường được bỏ khỏi mô hình lĩnh vực ở bước phân tích.\n- **C.** Tên thuộc tính có giá trị nghiệp vụ — **Đúng**: đây là thành phần được ưu tiên giữ lại cuối cùng vì mang ngữ nghĩa nghiệp vụ cốt lõi.\n- **D.** Phương thức tạo và hủy đối tượng — **Sai**: constructor/destructor là chi tiết thiết kế/cài đặt, có thể lược bỏ.\n\n### Điểm dễ nhầm\nCụm \"ưu tiên giữ lại cuối cùng\" nghĩa là được giữ đến tận cùng khi loại dần các chi tiết khác (ưu tiên cao nhất), không phải \"bị loại cuối cùng\"; hãy nhớ giữ tên thuộc tính nghiệp vụ, bỏ id/kiểu dữ liệu/phương thức tạo–hủy.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20241.pdf tr.2:** Câu 12 (tt20241-008) hỏi thành phần được ưu tiên giữ lại cuối cùng khi giản lược sơ đồ lớp trong mô hình hóa lĩnh vực.\n- **Phân tích thiết kế hệ thống - tổng ôn 1.pdf tr.2:** Câu hỏi tương đương \"ưu tiên giữ lại ở mức cao nhất\" có đáp án là \"Tên thuộc tính có giá trị nghiệp vụ\".\n- **Wikipedia — Domain model:** https://en.wikipedia.org/wiki/Domain_model — mô hình lĩnh vực tập trung các khái niệm và thuộc tính mang ngữ nghĩa nghiệp vụ.\n- **Visual Paradigm — What is Class Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/ — cấu trúc lớp gồm tên, thuộc tính, phương thức; cho thấy các ngăn có thể được lược bỏ.",
+     "images": [
+      {
+       "id": "tt20241-008-src",
+       "src": "images/pttkht/tt20241-008-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20241.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20241",
+     "uml-class"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "tt20241-009",
+    "type": "multiple_choice",
+    "question": {
+     "text": "Chọn các nhận xét đúng về đối tượng gửi thông điệp? (chọn tất cả)",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Chỉ có thể là tác nhân"
+     },
+     {
+      "id": "B",
+      "text": "Không bắt buộc"
+     },
+     {
+      "id": "C",
+      "text": "Được gắn với gốc mũi tên"
+     },
+     {
+      "id": "D",
+      "text": "Được gắn với ngọn mũi tên"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B",
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Không bắt buộc**\n**C. Được gắn với gốc mũi tên**\n\n### Lời giải từng bước\nTrong sơ đồ tuần tự, mỗi thông điệp là một mũi tên đi từ đối tượng gửi (sender) đến đối tượng nhận (receiver): đối tượng gửi được gắn với gốc (đuôi) mũi tên, còn đối tượng nhận gắn với ngọn (đầu) mũi tên. Đối tượng gửi thông điệp không bắt buộc phải là tác nhân — nó có thể là hệ thống, một đối tượng nội bộ hoặc một tác nhân khác. Vì vậy nhận xét \"Chỉ có thể là tác nhân\" sai, còn hai nhận xét đúng là B và C.\n\n### Phân tích từng lựa chọn\n- **A.** Chỉ có thể là tác nhân — **Sai**: hệ thống và các đối tượng nội bộ cũng có thể gửi thông điệp, không chỉ tác nhân.\n- **B.** Không bắt buộc — **Đúng**: đối tượng gửi thông điệp không bắt buộc phải là tác nhân.\n- **C.** Được gắn với gốc mũi tên — **Đúng**: gốc (đuôi) mũi tên là phía đối tượng gửi thông điệp.\n- **D.** Được gắn với ngọn mũi tên — **Sai**: ngọn (đầu) mũi tên là phía đối tượng nhận thông điệp, không phải bên gửi.\n\n### Điểm dễ nhầm\nPhân biệt gốc mũi tên = bên gửi, ngọn mũi tên = bên nhận; đồng thời đừng đồng nhất \"đối tượng gửi\" với \"tác nhân\" — bên gửi có thể là hệ thống hoặc đối tượng nội bộ.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20241.pdf tr.2:** Câu 14 (tt20241-009) hỏi các nhận xét đúng về đối tượng gửi thông điệp (chọn tất cả).\n- **Wikipedia — Sequence diagram:** https://en.wikipedia.org/wiki/Sequence_diagram — thông điệp được vẽ bằng mũi tên giữa các lifeline, bên gửi ở đuôi mũi tên.\n- **Visual Paradigm — What is Sequence Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/ — ký hiệu thông điệp và hướng mũi tên trong sơ đồ tuần tự.",
+     "images": [
+      {
+       "id": "tt20241-009-src",
+       "src": "images/pttkht/tt20241-009-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20241.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20241",
+     "uml-sequence"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "tt20221-001",
+    "type": "single_choice",
+    "question": {
+     "text": "Mục nào không phải là 1 đặc điểm cơ bản của OOSAD?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Dẫn dắt bởi ca sử dụng"
+     },
+     {
+      "id": "B",
+      "text": "Kiến trúc khung"
+     },
+     {
+      "id": "C",
+      "text": "Dựa trên MVC"
+     },
+     {
+      "id": "D",
+      "text": "Lặp và tăng dần"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Dựa trên MVC**\n\n### Lời giải từng bước\nOOSAD (phân tích và thiết kế hệ thống hướng đối tượng) có ba đặc điểm cơ bản gắn với quy trình Unified Process: dẫn dắt bởi ca sử dụng (use-case driven), lấy kiến trúc làm trung tâm (architecture-centric) và phát triển lặp, tăng dần (iterative and incremental). Mỗi vòng lặp hoàn thiện dần hệ thống theo các ca sử dụng được ưu tiên, nên ba phương án A, B, D đều là đặc điểm cơ bản. MVC (Model-View-Controller) chỉ là một mẫu kiến trúc tổ chức giao diện/thành phần, không phải đặc điểm định nghĩa OOSAD. Vì vậy mục không phải đặc điểm cơ bản của OOSAD là \"Dựa trên MVC\".\n\n### Phân tích từng lựa chọn\n- **A.** Dẫn dắt bởi ca sử dụng — **Sai**: đây là đặc trưng use-case driven của OOSAD, mỗi vòng phát triển xoay quanh các ca sử dụng ưu tiên.\n- **B.** Kiến trúc khung — **Sai**: tương ứng đặc trưng architecture-centric, dùng kiến trúc để tổ chức và dẫn dắt quá trình phát triển.\n- **C.** Dựa trên MVC — **Đúng**: MVC là mẫu kiến trúc giao diện phổ biến nhưng không nằm trong ba đặc điểm cơ bản của OOSAD.\n- **D.** Lặp và tăng dần — **Sai**: đây là đặc trưng iterative and incremental của OOSAD/Unified Process.\n\n### Điểm dễ nhầm\nBa từ khóa cần nhớ của OOSAD là use-case driven, architecture-centric, iterative and incremental; MVC là mẫu thiết kế giao diện nên chỉ là distractor.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.1:** Câu 1 (mã tt20221-001) hỏi mục không phải đặc điểm cơ bản của OOSAD, với các lựa chọn use-case driven, architecture-centric, MVC và lặp/tăng dần.\n- **Wikipedia — Unified Process:** https://en.wikipedia.org/wiki/Unified_Process — ba đặc trưng iterative and incremental, architecture-centric, use case driven.\n- **Wikipedia — Object-oriented analysis and design:** https://en.wikipedia.org/wiki/Object-oriented_analysis_and_design — OOAD được thực hiện lặp và tăng dần theo Unified Process.",
+     "images": [
+      {
+       "id": "tt20221-001-src",
+       "src": "images/pttkht/tt20221-001-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "general"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20221-002",
+    "type": "single_choice",
+    "question": {
+     "text": "Mục nào không phải là 1 khung nhìn kiến trúc hệ thống?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Khung nhìn chức năng"
+     },
+     {
+      "id": "B",
+      "text": "Khung nhìn cấu trúc"
+     },
+     {
+      "id": "C",
+      "text": "Khung nhìn hành vi"
+     },
+     {
+      "id": "D",
+      "text": "Khung nhìn biểu đồ"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Khung nhìn biểu đồ**\n\n### Lời giải từng bước\nKiến trúc hệ thống thường được mô tả qua các khung nhìn (view) gắn với những khía cạnh khác nhau của hệ thống: khung nhìn chức năng cho biết hệ thống làm gì, khung nhìn cấu trúc mô tả các thành phần và quan hệ giữa chúng, khung nhìn hành vi mô tả tương tác/động học. Các khung nhìn chuẩn như trong mô hình 4+1 của Kruchten gồm logical, process, development, physical và scenarios. \"Khung nhìn biểu đồ\" không phải là một khung nhìn kiến trúc: biểu đồ chỉ là phương tiện trực quan để biểu diễn một khung nhìn. Vì vậy mục không phải khung nhìn kiến trúc hệ thống là D.\n\n### Phân tích từng lựa chọn\n- **A.** Khung nhìn chức năng — **Sai**: đây là khung nhìn kiến trúc mô tả chức năng/nhiệm vụ của hệ thống.\n- **B.** Khung nhìn cấu trúc — **Sai**: đây là khung nhìn kiến trúc mô tả các thành phần/phần tử và quan hệ cấu thành.\n- **C.** Khung nhìn hành vi — **Sai**: đây là khung nhìn kiến trúc mô tả hành vi, tương tác động giữa các thành phần.\n- **D.** Khung nhìn biểu đồ — **Đúng**: biểu đồ là cách vẽ mô hình chứ không phải một khung nhìn kiến trúc chuẩn.\n\n### Điểm dễ nhầm\nPhân biệt \"khung nhìn\" (view — góc nhìn kiến trúc) với \"biểu đồ\" (diagram — hình vẽ minh họa); biểu đồ có thể dùng để vẽ nhiều khung nhìn khác nhau nhưng bản thân không phải một khung nhìn.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.1:** Câu 2 (mã tt20221-002) hỏi mục không phải khung nhìn kiến trúc hệ thống.\n- **Wikipedia — Systems architecture:** https://en.wikipedia.org/wiki/Systems_architecture — kiến trúc hệ thống mô tả cấu trúc, hành vi và các khung nhìn của hệ thống.\n- **Wikipedia — 4+1 architectural view model:** https://en.wikipedia.org/wiki/4%2B1_architectural_view_model — các khung nhìn chuẩn gồm logical, process, development, physical và scenarios, không có \"diagram view\".",
+     "images": [
+      {
+       "id": "tt20221-002-src",
+       "src": "images/pttkht/tt20221-002-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "architecture"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20221-003",
+    "type": "single_choice",
+    "question": {
+     "text": "Mục nào không phải tên 1 loại biểu đồ UML?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Biểu đồ ca sử dụng"
+     },
+     {
+      "id": "B",
+      "text": "Biểu đồ lớp"
+     },
+     {
+      "id": "C",
+      "text": "Biểu đồ tuần tự"
+     },
+     {
+      "id": "D",
+      "text": "Biểu đồ luồng dữ liệu"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Biểu đồ luồng dữ liệu**\n\n### Lời giải từng bước\nUML (Unified Modeling Language) định nghĩa các loại biểu đồ như biểu đồ ca sử dụng, biểu đồ lớp, biểu đồ tuần tự, biểu đồ hoạt động, biểu đồ trạng thái, biểu đồ thành phần, biểu đồ triển khai... Ba phương án A, B, C đều là biểu đồ UML. Biểu đồ luồng dữ liệu (DFD) thuộc phương pháp phân tích có cấu trúc (structured analysis), không phải ký hiệu/biểu đồ của UML. Do đó mục không phải tên một loại biểu đồ UML là D.\n\n### Phân tích từng lựa chọn\n- **A.** Biểu đồ ca sử dụng — **Sai**: Use Case Diagram là một trong các biểu đồ hành vi của UML.\n- **B.** Biểu đồ lớp — **Sai**: Class Diagram là biểu đồ cấu trúc cơ bản của UML.\n- **C.** Biểu đồ tuần tự — **Sai**: Sequence Diagram là biểu đồ tương tác thuộc UML.\n- **D.** Biểu đồ luồng dữ liệu — **Đúng**: DFD là công cụ của phân tích có cấu trúc, không thuộc bộ biểu đồ UML.\n\n### Điểm dễ nhầm\nDFD trông giống một loại biểu đồ nhưng thuộc trường phái phân tích hướng chức năng/có cấu trúc; UML không có \"biểu đồ luồng dữ liệu\" (luồng trong UML là activity/sequence/communication diagram).\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.1:** Câu 3 (mã tt20221-003) hỏi mục không phải tên một loại biểu đồ UML.\n- **Wikipedia — Data-flow diagram:** https://en.wikipedia.org/wiki/Data-flow_diagram — DFD gắn với phân tích có cấu trúc/structured analysis.\n- **Wikipedia — Unified Modeling Language:** https://en.wikipedia.org/wiki/Unified_Modeling_Language — danh sách các loại biểu đồ UML (use case, class, sequence, activity, state...).",
+     "images": [
+      {
+       "id": "tt20221-003-src",
+       "src": "images/pttkht/tt20221-003-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "general"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20221-004",
+    "type": "single_choice",
+    "question": {
+     "text": "Những công việc mà hệ thống phải làm được quy định trong nhóm yêu cầu nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Yêu cầu chức năng"
+     },
+     {
+      "id": "B",
+      "text": "Yêu cầu vận hành"
+     },
+     {
+      "id": "C",
+      "text": "Yêu cầu hiệu năng"
+     },
+     {
+      "id": "D",
+      "text": "Yêu cầu bảo mật"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Yêu cầu chức năng**\n\n### Lời giải từng bước\nYêu cầu phần mềm được chia thành yêu cầu chức năng và yêu cầu phi chức năng. Yêu cầu chức năng mô tả những công việc/chức năng mà hệ thống phải thực hiện được, tức hành vi đầu vào - đầu ra và chức năng nghiệp vụ của hệ thống. Các yêu cầu vận hành, hiệu năng, bảo mật đều là yêu cầu phi chức năng (chất lượng/ràng buộc về cách thức hoạt động). Vì vậy \"những công việc mà hệ thống phải làm được\" được quy định trong nhóm yêu cầu chức năng.\n\n### Phân tích từng lựa chọn\n- **A.** Yêu cầu chức năng — **Đúng**: mô tả các chức năng/công việc hệ thống phải thực hiện.\n- **B.** Yêu cầu vận hành — **Sai**: là yêu cầu phi chức năng về môi trường vận hành, cách thức hoạt động.\n- **C.** Yêu cầu hiệu năng — **Sai**: là yêu cầu phi chức năng về tốc độ, thời gian đáp ứng, thông lượng.\n- **D.** Yêu cầu bảo mật — **Sai**: là yêu cầu phi chức năng về an toàn thông tin, không phải danh sách công việc chức năng.\n\n### Điểm dễ nhầm\n\"Làm được gì\" là yêu cầu chức năng; \"làm tốt/hoạt động như thế nào\" (vận hành, hiệu năng, bảo mật, khả dụng) là yêu cầu phi chức năng.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.1:** Câu 4 (mã tt20221-004) hỏi nhóm yêu cầu quy định những công việc hệ thống phải làm được.\n- **Wikipedia — Functional requirement:** https://en.wikipedia.org/wiki/Functional_requirement — yêu cầu chức năng mô tả hành vi/chức năng hệ thống phải thực hiện.",
+     "images": [
+      {
+       "id": "tt20221-004-src",
+       "src": "images/pttkht/tt20221-004-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "requirements"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20221-005",
+    "type": "single_choice",
+    "question": {
+     "text": "Đặc tả chi tiết ca sử dụng có thể được xếp vào nhóm mô hình nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Văn bản"
+     },
+     {
+      "id": "B",
+      "text": "Hình vẽ"
+     },
+     {
+      "id": "C",
+      "text": "Toán học"
+     },
+     {
+      "id": "D",
+      "text": "A, B, C đều sai"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Văn bản**\n\n### Lời giải từng bước\nĐặc tả chi tiết ca sử dụng (fully dressed use case) là một tài liệu mô tả bằng ngôn ngữ tự nhiên/có cấu trúc: tác nhân, điều kiện trước, điều kiện sau, luồng chính, các luồng thay thế/ngoại lệ... Dù ca sử dụng thường được đặt tên cạnh biểu đồ ca sử dụng, phần đặc tả chi tiết của nó là văn bản chứ không phải hình vẽ hay công thức toán học. Vì vậy đặc tả chi tiết ca sử dụng được xếp vào nhóm mô hình văn bản.\n\n### Phân tích từng lựa chọn\n- **A.** Văn bản — **Đúng**: đặc tả ca sử dụng chi tiết là tài liệu văn bản mô tả luồng sự kiện và quy tắc xử lý.\n- **B.** Hình vẽ — **Sai**: biểu đồ ca sử dụng chỉ tóm tắt quan hệ tác nhân - ca sử dụng, không phải phần đặc tả chi tiết.\n- **C.** Toán học — **Sai**: đặc tả ca sử dụng không dùng ký hiệu toán học hình thức như mô hình toán học.\n- **D.** A, B, C đều sai — **Sai**: vì A đúng.\n\n### Điểm dễ nhầm\nBiểu đồ ca sử dụng là hình vẽ, nhưng \"đặc tả chi tiết ca sử dụng\" là văn bản mô tả luồng sự kiện; đừng đồng nhất ca sử dụng với biểu đồ ca sử dụng.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.1:** Câu 5 (mã tt20221-005) hỏi đặc tả chi tiết ca sử dụng thuộc nhóm mô hình nào.\n- **Wikipedia — Use case:** https://en.wikipedia.org/wiki/Use_case — ca sử dụng chi tiết (fully dressed) gồm tác nhân, điều kiện trước/sau, luồng chính và luồng thay thế, mô tả bằng văn bản.\n- **Wikipedia — Software requirements specification:** https://en.wikipedia.org/wiki/Software_requirements_specification — đặc tả yêu cầu là tài liệu văn bản.",
+     "images": [
+      {
+       "id": "tt20221-005-src",
+       "src": "images/pttkht/tt20221-005-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "requirements"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20221-006",
+    "type": "single_choice",
+    "question": {
+     "text": "Loại quan hệ nào gắn kết tác nhân và ca sử dụng trong biểu đồ ca sử dụng?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Bao gồm"
+     },
+     {
+      "id": "B",
+      "text": "Mở rộng"
+     },
+     {
+      "id": "C",
+      "text": "Tương tác"
+     },
+     {
+      "id": "D",
+      "text": "Kế thừa"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Tương tác**\n\n### Lời giải từng bước\nTrong biểu đồ ca sử dụng, tác nhân (actor) nằm ngoài ranh giới hệ thống và được nối với ca sử dụng bằng quan hệ liên kết/tương tác (association) — đường nét liền, có thể có mũi tên chỉ chiều tác nhân khởi phát ca sử dụng. Quan hệ \"Bao gồm\" (include) và \"Mở rộng\" (extend) chỉ dùng giữa các ca sử dụng với nhau; \"Kế thừa\" (generalization) dùng giữa các tác nhân hoặc giữa các ca sử dụng. Vì vậy loại quan hệ gắn kết tác nhân và ca sử dụng là \"Tương tác\".\n\n### Phân tích từng lựa chọn\n- **A.** Bao gồm — **Sai**: quan hệ include gắn ca sử dụng này với ca sử dụng bắt buộc được gọi kèm, không gắn tác nhân với ca sử dụng.\n- **B.** Mở rộng — **Sai**: quan hệ extend gắn ca sử dụng mở rộng với ca sử dụng cơ sở trong điều kiện nhất định.\n- **C.** Tương tác — **Đúng**: quan hệ association (liên kết/tương tác) nối tác nhân với ca sử dụng mà tác nhân tham gia.\n- **D.** Kế thừa — **Sai**: generalization dùng giữa các tác nhân hoặc các ca sử dụng, không phải giữa tác nhân và ca sử dụng.\n\n### Điểm dễ nhầm\nInclude/extend là quan hệ giữa hai ca sử dụng; tác nhân với ca sử dụng chỉ nối bằng association (tương tác/liên kết), còn kế thừa tác nhân dùng để tác nhân chuyên biệt hóa tác nhân chung.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.1:** Câu 7 (mã tt20221-006) hỏi loại quan hệ gắn kết tác nhân và ca sử dụng trong biểu đồ ca sử dụng.\n- **Wikipedia — Use case diagram:** https://en.wikipedia.org/wiki/Use_case_diagram — biểu đồ ca sử dụng gồm tác nhân, ca sử dụng và quan hệ association giữa chúng.\n- **TutorialsPoint — UML Use Case Diagram:** https://www.tutorialspoint.com/uml/uml_use_case_diagram.htm — tác nhân là tác nhân bên ngoài tham gia vào ca sử dụng và được nối với ca sử dụng trong biểu đồ.",
+     "images": [
+      {
+       "id": "tt20221-006-src",
+       "src": "images/pttkht/tt20221-006-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "uml-usecase"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20221-007",
+    "type": "single_choice",
+    "question": {
+     "text": "Sự kiện Số lượng hàng trong kho đã giảm xuống dưới ngưỡng thuộc nhóm sự\nkiện nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Sự kiện ngoại"
+     },
+     {
+      "id": "B",
+      "text": "Sự kiện thời gian"
+     },
+     {
+      "id": "C",
+      "text": "Sự kiện trạng thái"
+     },
+     {
+      "id": "D",
+      "text": "A, B, C đều sai"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Sự kiện trạng thái**\n\n### Lời giải từng bước\nTrong mô hình hóa sự kiện, sự kiện được phân loại theo nguồn kích hoạt: sự kiện ngoại do tác nhân bên ngoài khởi phát, sự kiện thời gian do mốc thời gian định trước, và sự kiện trạng thái do thay đổi trạng thái bên trong hệ thống tạo ra. \"Số lượng hàng trong kho đã giảm xuống dưới ngưỡng\" là thay đổi trạng thái dữ liệu nội bộ mà hệ thống tự theo dõi và phát hiện, không xuất phát từ tác nhân bên ngoài hay mốc thời gian. Vì vậy sự kiện này thuộc nhóm sự kiện trạng thái.\n\n### Phân tích từng lựa chọn\n- **A.** Sự kiện ngoại — **Sai**: sự kiện ngoại phải do tác nhân bên ngoài hệ thống khởi phát (khách hàng, nhà cung cấp...), không phải từ tồn kho nội bộ.\n- **B.** Sự kiện thời gian — **Sai**: sự kiện thời gian xảy ra theo mốc thời gian/lịch định trước, không phải theo ngưỡng tồn kho.\n- **C.** Sự kiện trạng thái — **Đúng**: tồn kho giảm xuống dưới ngưỡng là thay đổi trạng thái bên trong hệ thống, kích hoạt xử lý cảnh báo/đặt hàng.\n- **D.** A, B, C đều sai — **Sai**: vì C đúng.\n\n### Điểm dễ nhầm\nTồn kho dưới ngưỡng không phải sự kiện do người dùng gửi tới cũng không phải đến hạn theo giờ, mà là thay đổi trạng thái nội bộ — nên là sự kiện trạng thái (state event).\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.1:** Câu 9 (mã tt20221-007) hỏi nhóm sự kiện của \"số lượng hàng trong kho đã giảm xuống dưới ngưỡng\".\n- **Wikipedia — Event (computing):** https://en.wikipedia.org/wiki/Event_(computing) — sự kiện là thay đổi trạng thái/hành động được phần mềm nhận biết và xử lý.\n- **Wikipedia — Event-driven architecture:** https://en.wikipedia.org/wiki/Event-driven_architecture — sự kiện là thay đổi trạng thái có ý nghĩa mà hệ thống cần phát hiện.",
+     "images": [
+      {
+       "id": "tt20221-007-src",
+       "src": "images/pttkht/tt20221-007-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "requirements"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "tt20221-008",
+    "type": "single_choice",
+    "question": {
+     "text": "Luồng sự kiện cùng với các phương tiện cụ thể được sử dụng để thực hiện các\nhoạt động được tập trung mô tả trong ca sử dụng thuộc loại nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Thiết yếu, Khái quát"
+     },
+     {
+      "id": "B",
+      "text": "Thiết yếu, Chi tiết"
+     },
+     {
+      "id": "C",
+      "text": "Thực tế, Khái quát"
+     },
+     {
+      "id": "D",
+      "text": "Thực tế, Chi tiết"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Thực tế, Chi tiết**\n\n### Lời giải từng bước\nMô tả ca sử dụng có hai trục phân loại: thiết yếu (essential) mô tả mục đích công việc, bỏ qua công nghệ/giao diện cụ thể; thực tế (real) mô tả luồng công việc cùng các phương tiện cụ thể được sử dụng (màn hình, nút bấm, thiết bị...). Về mức độ, khái quát (high-level/brief) chỉ tóm tắt, còn chi tiết (detailed/fully dressed) tập trung mô tả đầy đủ các hoạt động/hành động của luồng sự kiện. Câu hỏi nêu rõ \"luồng sự kiện cùng với các phương tiện cụ thể được sử dụng để thực hiện các hoạt động\" nên là thực tế và chi tiết. Đáp án \"Thực tế, Chi tiết\" cũng được tổng ôn 1 ghi là đáp án chính thức cho câu hỏi trùng nguyên văn.\n\n### Phân tích từng lựa chọn\n- **A.** Thiết yếu, Khái quát — **Sai**: thiết yếu là mô tả ý định không gắn phương tiện cụ thể, khái quát là tóm tắt — trái với mô tả trong câu.\n- **B.** Thiết yếu, Chi tiết — **Sai**: chi tiết đúng nhưng thiết yếu thì không nêu các phương tiện cụ thể.\n- **C.** Thực tế, Khái quát — **Sai**: thực tế đúng nhưng khái quát thì không tập trung mô tả đầy đủ các hoạt động.\n- **D.** Thực tế, Chi tiết — **Đúng**: có các phương tiện cụ thể (thực tế) và tập trung mô tả đầy đủ hoạt động (chi tiết).\n\n### Điểm dễ nhầm\nNhớ cặp khái niệm: essential/thiết yếu = chỉ nói ý định (hộp đen), real/thực tế = nói cả cách làm cụ thể (hộp trắng); brief/khái quát vs detailed/chi tiết là trục thứ hai.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.1:** Câu 10 (mã tt20221-008) về luồng sự kiện cùng phương tiện cụ thể trong ca sử dụng.\n- **Phân tích thiết kế hệ thống - tổng ôn 1.pdf tr.15:** Question 17 trùng nguyên văn câu hỏi; \"The correct answer is: Thực tế, Chi tiết\".\n- **Wikipedia — Use case:** https://en.wikipedia.org/wiki/Use_case — phân biệt mô tả ca sử dụng theo mức chi tiết (brief/casual/fully dressed) và essential use case mô tả ý định thay vì cơ chế cụ thể.",
+     "images": [
+      {
+       "id": "tt20221-008-src1",
+       "src": "images/pttkht/tt20221-008-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "tt20221-008-src2",
+       "src": "images/pttkht/tt20221-008-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 1 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "uml-usecase"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "tt20221-009",
+    "type": "single_choice",
+    "question": {
+     "text": "Thành phần nào trong mô tả thông điệp được đặt trong cặp dấu []?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Tên thông điệp"
+     },
+     {
+      "id": "B",
+      "text": "Điều kiện bảo vệ"
+     },
+     {
+      "id": "C",
+      "text": "Danh sách tham số"
+     },
+     {
+      "id": "D",
+      "text": "A, B, C đều sai"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "B"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**B. Điều kiện bảo vệ**\n\n### Lời giải từng bước\nTrong biểu đồ tuần tự UML, nhãn thông điệp thường được viết theo dạng [điều kiện bảo vệ] tên_thông_điệp(danh sách tham số). Cặp dấu ngoặc vuông [] dùng để bao điều kiện bảo vệ (guard condition) — điều kiện quyết định thông điệp có được gửi hay không; cặp ngoặc tròn () dùng cho danh sách tham số; tên thông điệp đứng sau guard và trước danh sách tham số. Vì vậy thành phần trong cặp dấu [] là \"Điều kiện bảo vệ\".\n\n### Phân tích từng lựa chọn\n- **A.** Tên thông điệp — **Sai**: tên thông điệp là định danh của message, không đặt trong dấu [].\n- **B.** Điều kiện bảo vệ — **Đúng**: guard condition được viết trong cặp ngoặc vuông trước nhãn thông điệp.\n- **C.** Danh sách tham số — **Sai**: danh sách tham số được đặt trong cặp ngoặc tròn (), không phải [].\n- **D.** A, B, C đều sai — **Sai**: vì B đúng.\n\n### Điểm dễ nhầm\nNhớ quy ước UML: [] là guard/điều kiện, () là danh sách tham số; tên thông điệp không dùng cặp dấu bao nào.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.2:** Câu 15 (mã tt20221-009) hỏi thành phần trong mô tả thông điệp được đặt trong cặp dấu [].\n- **TutorialsPoint — UML Sequence Diagram:** https://www.tutorialspoint.com/uml/uml_sequence_diagram.htm — guard (điều kiện bảo vệ) dùng để mô hình điều kiện giới hạn luồng thông điệp.\n- **Visual Paradigm — Sequence Diagram:** https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/ — guard là điều kiện gắn với thông điệp/khối tương tác trong biểu đồ tuần tự.",
+     "images": [
+      {
+       "id": "tt20221-009-src",
+       "src": "images/pttkht/tt20221-009-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 2 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "uml-sequence"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "tt20221-010",
+    "type": "single_choice",
+    "question": {
+     "text": "Mục nào không phải là tên 1 thao tác trong thao tác CRUD?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Tạo"
+     },
+     {
+      "id": "B",
+      "text": "Đọc"
+     },
+     {
+      "id": "C",
+      "text": "Sử dụng"
+     },
+     {
+      "id": "D",
+      "text": "Xóa"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Sử dụng**\n\n### Lời giải từng bước\nCRUD là bốn thao tác cơ bản trên dữ liệu/đối tượng: Create (Tạo), Read (Đọc), Update (Cập nhật/Sửa) và Delete (Xóa). Bốn tên này thường dùng để kiểm tra độ phủ của một lớp/ma trận CRUD đối với các ca sử dụng. \"Sử dụng\" không phải là một thao tác trong CRUD. Vì vậy mục không phải tên một thao tác CRUD là C.\n\n### Phân tích từng lựa chọn\n- **A.** Tạo — **Sai**: là Create (C) trong CRUD.\n- **B.** Đọc — **Sai**: là Read (R) trong CRUD.\n- **C.** Sử dụng — **Đúng**: không thuộc bốn thao tác Create/Read/Update/Delete.\n- **D.** Xóa — **Sai**: là Delete (D) trong CRUD.\n\n### Điểm dễ nhầm\nCRUD gồm Create - Read - Update - Delete; \"Sử dụng\" chỉ là từ chung chung, còn \"Cập nhật\" (Update) mới là thao tác còn lại dù không xuất hiện trong các lựa chọn.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.3:** Câu 18 (mã tt20221-010) hỏi mục không phải tên một thao tác trong CRUD.\n- **Wikipedia — CRUD:** https://en.wikipedia.org/wiki/CRUD — CRUD gồm Create, Read, Update, Delete.",
+     "images": [
+      {
+       "id": "tt20221-010-src",
+       "src": "images/pttkht/tt20221-010-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "general"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20221-011",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong chiến lược thiết kế nào đội thực hiện dự án tự lập trình hệ thống mới?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Phát triển riêng"
+     },
+     {
+      "id": "B",
+      "text": "Sử dụng gói phần mềm"
+     },
+     {
+      "id": "C",
+      "text": "Tích hợp hệ thống"
+     },
+     {
+      "id": "D",
+      "text": "Gia công phần mềm"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Phát triển riêng**\n\n### Lời giải từng bước\nCác chiến lược tạo lập hệ thống thường gồm: phát triển riêng (in-house/custom development) do đội dự án tự lập trình hệ thống mới; sử dụng gói phần mềm (mua/nhận phần mềm đóng gói COTS); tích hợp hệ thống (ghép nối các hệ thống/gói có sẵn); gia công phần mềm (outsourcing — thuê bên ngoài phát triển). Câu hỏi nêu \"đội thực hiện dự án tự lập trình hệ thống mới\", đúng với chiến lược phát triển riêng. Vì vậy đáp án là A.\n\n### Phân tích từng lựa chọn\n- **A.** Phát triển riêng — **Đúng**: tổ chức/đội dự án tự viết mã và xây dựng hệ thống mới.\n- **B.** Sử dụng gói phần mềm — **Sai**: dùng phần mềm đóng gói sẵn có thay vì tự lập trình.\n- **C.** Tích hợp hệ thống — **Sai**: tập trung kết nối/tích hợp các hệ thống hoặc thành phần đã có.\n- **D.** Gia công phần mềm — **Sai**: thuê bên ngoài (outsourcing) phát triển, không phải đội dự án tự lập trình.\n\n### Điểm dễ nhầm\n\"Phát triển riêng\" nhấn mạnh tự làm in-house; \"gia công phần mềm\" cũng là phát triển nhưng do bên ngoài thực hiện nên là đáp án dễ nhầm.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.3:** Câu 19 (mã tt20221-011) hỏi chiến lược thiết kế mà đội dự án tự lập trình hệ thống mới.\n- **Wikipedia — In-house software:** https://en.wikipedia.org/wiki/In-house_software — phần mềm nội bộ do chính tổ chức tự phát triển để dùng trong tổ chức.\n- **Wikipedia — Outsourcing:** https://en.wikipedia.org/wiki/Outsourcing — gia công/chuyển công việc cho bên ngoài thực hiện, khác với tự phát triển nội bộ.",
+     "images": [
+      {
+       "id": "tt20221-011-src",
+       "src": "images/pttkht/tt20221-011-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "general"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20221-012",
+    "type": "single_choice",
+    "question": {
+     "text": "Trường hợp tương tác mà trong đó phương thức gọi truyền cho phương thức\nđược gọi 1 đối tượng bao gồm nhiều thuộc tính, đồng thời phương thức được gọi sử\ndụng hết các thuộc tính của tham số thuộc mức ghép nối nào trong các mức sau?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Dấu ấn"
+     },
+     {
+      "id": "B",
+      "text": "Toàn cục"
+     },
+     {
+      "id": "C",
+      "text": "Nội dung"
+     },
+     {
+      "id": "D",
+      "text": "Dữ liệu"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "D"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**D. Dữ liệu**\n\n### Lời giải từng bước\nCác mức ghép nối (coupling) từ thấp đến cao thường là: dữ liệu (data) → dấu ấn (stamp) → điều khiển (control) → toàn cục/chung (common) → nội dung (content). Ghép nối dấu ấn xảy ra khi truyền một cấu trúc dữ liệu/đối tượng gồm nhiều thuộc tính nhưng phương thức được gọi chỉ sử dụng một phần các thuộc tính. Trong câu hỏi, phương thức được gọi \"sử dụng hết các thuộc tính của tham số\", tức mọi dữ liệu truyền qua đều cần thiết — đặc trưng của ghép nối dữ liệu. Ghép nối toàn cục dùng dữ liệu toàn cục dùng chung; ghép nối nội dung truy cập trực tiếp phần cài đặt bên trong của module khác. Vì vậy đáp án là \"Dữ liệu\".\n\n### Phân tích từng lựa chọn\n- **A.** Dấu ấn — **Sai**: stamp coupling là truyền đối tượng/cấu trúc nhưng chỉ dùng một phần thuộc tính; ở đây dùng hết nên không phải.\n- **B.** Toàn cục — **Sai**: common/global coupling là dùng chung biến/đối tượng toàn cục, không phải truyền tham số.\n- **C.** Nội dung — **Sai**: content coupling là module này truy cập/sửa trực tiếp dữ liệu nội bộ của module khác.\n- **D.** Dữ liệu — **Đúng**: tham số được truyền qua giao diện và mọi thuộc tính đều được sử dụng, đúng nghĩa ghép nối dữ liệu.\n\n### Điểm dễ nhầm\nChỉ cần nhớ: truyền cả object nhưng chỉ dùng một phần → dấu ấn; dùng toàn bộ các thuộc tính cần thiết → dữ liệu; truy cập thẳng vào bên trong → nội dung.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.3:** Câu 20 (mã tt20221-012) mô tả truyền đối tượng nhiều thuộc tính và phương thức được gọi dùng hết các thuộc tính.\n- **Wikipedia — Coupling (computer programming):** https://en.wikipedia.org/wiki/Coupling_(computer_programming) — data coupling là chia sẻ dữ liệu qua tham số; stamp coupling là chia sẻ cấu trúc dữ liệu tổng hợp nhưng chỉ dùng một phần.",
+     "images": [
+      {
+       "id": "tt20221-012-src",
+       "src": "images/pttkht/tt20221-012-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "design-principles"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "tt20221-013",
+    "type": "single_choice",
+    "question": {
+     "text": "Tạo cho lớp con 1 bảng để lưu các thuộc tính riêng đồng thời thiết lập quan hệ\n1-1 với bảng tương ứng với cha là kỹ thuật xử lý quan hệ kế thừa nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Lớp con đầy đủ"
+     },
+     {
+      "id": "B",
+      "text": "Làm phẳng cây kế thừa"
+     },
+     {
+      "id": "C",
+      "text": "Mô phỏng kế thừa"
+     },
+     {
+      "id": "D",
+      "text": "A, B, C đều sai"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Mô phỏng kế thừa**\n\n### Lời giải từng bước\nKhi ánh xạ cây kế thừa hướng đối tượng sang cơ sở dữ liệu quan hệ, có các kỹ thuật điển hình: làm phẳng cây kế thừa (dồn thuộc tính về một bảng), lớp con đầy đủ (mỗi lớp cụ thể có bảng riêng chứa cả thuộc tính kế thừa), và mô phỏng/giả lập kế thừa (mỗi lớp có một bảng; bảng lớp con chỉ lưu thuộc tính riêng và liên kết 1-1 với bảng lớp cha qua khóa chính/khóa ngoại). Mô tả \"tạo cho lớp con 1 bảng để lưu các thuộc tính riêng đồng thời thiết lập quan hệ 1-1 với bảng tương ứng với cha\" chính là kỹ thuật mô phỏng kế thừa (class table inheritance). Vì vậy đáp án là C; tổng ôn 1 cũng ghi đáp án \"Giả lập kế thừa\" cho dạng câu hỏi tương ứng.\n\n### Phân tích từng lựa chọn\n- **A.** Lớp con đầy đủ — **Sai**: kỹ thuật này tạo bảng cho lớp con chứa đầy đủ cả thuộc tính kế thừa từ lớp cha, không cần quan hệ 1-1 với bảng cha.\n- **B.** Làm phẳng cây kế thừa — **Sai**: dồn toàn bộ thuộc tính của cây kế thừa vào một bảng (kèm cột phân biệt loại), không tạo bảng riêng cho từng lớp con.\n- **C.** Mô phỏng kế thừa — **Đúng**: mỗi lớp một bảng, lớp con lưu thuộc tính riêng và nối 1-1 với bảng lớp cha.\n- **D.** A, B, C đều sai — **Sai**: vì C đúng.\n\n### Điểm dễ nhầm\nPhân biệt ba cách: \"làm phẳng\" = một bảng chung; \"lớp con đầy đủ\" = bảng con chứa cả thuộc tính cha (không join để lấy thuộc tính cha); \"mô phỏng kế thừa\" = bảng con chỉ chứa thuộc tính riêng và join 1-1 với bảng cha.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.3:** Câu 22 (mã tt20221-013) mô tả tạo bảng lớp con lưu thuộc tính riêng và quan hệ 1-1 với bảng cha.\n- **Phân tích thiết kế hệ thống - tổng ôn 1.pdf tr.15:** Question 18 dạng tương tự về ánh xạ kế thừa sang quan hệ; \"The correct answer is: Giả lập kế thừa\".\n- **Martin Fowler — Class Table Inheritance:** https://martinfowler.com/eaaCatalog/classTableInheritance.html — biểu diễn cây kế thừa bằng một bảng cho mỗi lớp, bảng lớp con liên kết với bảng lớp cha.",
+     "images": [
+      {
+       "id": "tt20221-013-src",
+       "src": "images/pttkht/tt20221-013-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "uml-class"
+    ],
+    "difficulty": "medium"
+   },
+   {
+    "id": "tt20221-014",
+    "type": "single_choice",
+    "question": {
+     "text": "Trong thiết kế giao diện quy chuẩn giao diện giữ vai trò nào?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Đảm bảo yêu cầu hiệu năng"
+     },
+     {
+      "id": "B",
+      "text": "Đảm bảo hiệu quả sử dụng"
+     },
+     {
+      "id": "C",
+      "text": "Đảm bảo tính nhất quán"
+     },
+     {
+      "id": "D",
+      "text": "Đảm bảo tính bảo mật"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "C"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**C. Đảm bảo tính nhất quán**\n\n### Lời giải từng bước\nTrong thiết kế giao diện, quy chuẩn giao diện (UI standard/style guide) quy định thống nhất các yếu tố như bố cục, màu sắc, phông chữ, nút bấm, thuật ngữ, thông báo lỗi... cho mọi màn hình của hệ thống. Vai trò trực tiếp của nó là đảm bảo tính nhất quán giữa các giao diện, giúp người dùng không phải học lại cách thao tác ở từng màn hình. Hiệu năng và bảo mật do kiến trúc/giải pháp kỹ thuật quyết định, còn hiệu quả sử dụng là mục tiêu tổng thể được hỗ trợ nhờ quy chuẩn nhất quán. Vì vậy đáp án là C; tổng ôn 1 cũng xác nhận bước \"Biên soạn quy chuẩn giao diện\" nhằm đảm bảo tính nhất quán.\n\n### Phân tích từng lựa chọn\n- **A.** Đảm bảo yêu cầu hiệu năng — **Sai**: hiệu năng phụ thuộc kiến trúc, thuật toán, tài nguyên hệ thống, không phải vai trò của quy chuẩn giao diện.\n- **B.** Đảm bảo hiệu quả sử dụng — **Sai**: hiệu quả sử dụng là mục tiêu chung; quy chuẩn góp phần gián tiếp nhưng vai trò trực tiếp được hỏi là tính nhất quán.\n- **C.** Đảm bảo tính nhất quán — **Đúng**: quy chuẩn giao diện tạo sự thống nhất giữa các màn hình/thành phần giao diện.\n- **D.** Đảm bảo tính bảo mật — **Sai**: bảo mật giao diện do cơ chế xác thực, phân quyền, kiểm soát dữ liệu, không phải quy chuẩn giao diện.\n\n### Điểm dễ nhầm\nQuy chuẩn giao diện (style guide) gắn trực tiếp với \"tính nhất quán\" (consistency), còn hiệu quả sử dụng/usability là kết quả tổng hợp của nhiều yếu tố thiết kế.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.3:** Câu 23 (mã tt20221-014) hỏi vai trò của quy chuẩn giao diện trong thiết kế giao diện.\n- **Phân tích thiết kế hệ thống - tổng ôn 1.pdf tr.9:** Question 10 xác nhận \"Biên soạn quy chuẩn giao diện\" là bước đảm bảo tính nhất quán giữa các giao diện trong hệ thống.\n- **Wikipedia — Style guide:** https://en.wikipedia.org/wiki/Style_guide — quy chuẩn đặt ra yêu cầu thống nhất nhằm đảm bảo tính nhất quán.\n- **Wikipedia — User interface design:** https://en.wikipedia.org/wiki/User_interface_design — tính nhất quán với mong đợi người dùng là một tiêu chí thiết kế giao diện.",
+     "images": [
+      {
+       "id": "tt20221-014-src",
+       "src": "images/pttkht/tt20221-014-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "design-principles"
+    ],
+    "difficulty": "easy"
+   },
+   {
+    "id": "tt20221-015",
+    "type": "single_choice",
+    "question": {
+     "text": "Mô hình SDLC nào thuộc nhóm phát triển có cấu trúc?",
+     "images": []
+    },
+    "choices": [
+     {
+      "id": "A",
+      "text": "Mô hình chia pha"
+     },
+     {
+      "id": "B",
+      "text": "Nguyên mẫu hệ thống"
+     },
+     {
+      "id": "C",
+      "text": "Nguyên mẫu thiết kế"
+     },
+     {
+      "id": "D",
+      "text": "Phát triển song song"
+     }
+    ],
+    "answer": {
+     "correctChoiceIds": [
+      "A"
+     ]
+    },
+    "explanation": {
+     "text": "### Đáp án\n**A. Mô hình chia pha**\n\n### Lời giải từng bước\nCác mô hình SDLC thường được nhóm theo mức độ cấu trúc của quy trình: nhóm phát triển có cấu trúc gồm các mô hình tuần tự, chia công việc thành các pha rõ ràng (khảo sát, phân tích, thiết kế, xây dựng, kiểm thử, triển khai) như thác nước và mô hình chia pha. Nguyên mẫu hệ thống và nguyên mẫu thiết kế thuộc nhóm phát triển nguyên mẫu/tiến hóa (bán cấu trúc), dùng khi yêu cầu hoặc thiết kế chưa chắc chắn. \"Phát triển song song\" chia dự án thành các hệ con làm đồng thời rồi tích hợp, là biến thể rút ngắn thời gian chứ không phải mô hình chia pha tuần tự có cấu trúc. Vì vậy trong các lựa chọn, mô hình thuộc nhóm phát triển có cấu trúc là \"Mô hình chia pha\".\n\n### Phân tích từng lựa chọn\n- **A.** Mô hình chia pha — **Đúng**: SDLC được chia thành các pha tuần tự có đầu vào/đầu ra rõ ràng, thuộc nhóm phát triển có cấu trúc.\n- **B.** Nguyên mẫu hệ thống — **Sai**: xây bản mẫu chạy được để làm rõ yêu cầu, thuộc nhóm phát triển nguyên mẫu/tiến hóa.\n- **C.** Nguyên mẫu thiết kế — **Sai**: tạo nguyên mẫu để kiểm chứng thiết kế rồi bỏ, cũng thuộc nhóm nguyên mẫu/tiến hóa.\n- **D.** Phát triển song song — **Sai**: chia hệ thống thành các phần phát triển song song rồi tích hợp, không phải mô hình chia pha tuần tự có cấu trúc.\n\n### Điểm dễ nhầm\nHai lựa chọn \"chia pha\" và \"phát triển song song\" đều có vẻ truyền thống; từ khóa \"có cấu trúc\" trong học phần gắn với mô hình chia pha tuần tự theo các pha, còn nguyên mẫu là nhóm tiến hóa/bán cấu trúc.\n\n### Nguồn\n- **Phân tích thiết kế hệ thống - thi thử kì 20221.pdf tr.3:** Câu 24 (mã tt20221-015) hỏi mô hình SDLC thuộc nhóm phát triển có cấu trúc.\n- **Wikipedia — Systems development life cycle:** https://en.wikipedia.org/wiki/Systems_development_life_cycle — SDLC chia công việc thành các pha tuần tự.\n- **Wikipedia — Waterfall model:** https://en.wikipedia.org/wiki/Waterfall_model — mô hình tuần tự theo pha, yêu cầu được xác định sớm.\n- **Wikipedia — Software prototyping:** https://en.wikipedia.org/wiki/Software_prototyping — nguyên mẫu là tiếp cận tiến hóa dùng khi yêu cầu chưa rõ.",
+     "images": [
+      {
+       "id": "tt20221-015-src1",
+       "src": "images/pttkht/tt20221-015-src.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      },
+      {
+       "id": "tt20221-015-src2",
+       "src": "images/pttkht/tt20221-015-src2.png",
+       "alt": "Trích nguồn: Phân tích thiết kế hệ thống - thi thử kì 20221.pdf, trang 3 — câu hỏi trong bản in gốc"
+      }
+     ]
+    },
+    "tags": [
+     "pttkht",
+     "pt-tt20221",
+     "sdlc-models"
+    ],
+    "difficulty": "medium"
    }
   ]
  }
